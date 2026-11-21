@@ -16,7 +16,7 @@
         "q.bedrock('krayoi', 'water_idle')"
       ],
       "namedAnimations": {
-        "cry": "q.bedrock_primary('krayoi', 'cry', q.curve('one'))"
+        "cry": "q.bedrock_stateful('krayoi', 'cry')"
       },
       "quirks": [
         "q.bedrock_quirk('krayoi', 'blink')"
@@ -31,7 +31,10 @@
       ],
       "quirks": [
         "q.bedrock_quirk('krayoi', 'blink')"
-      ]
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('krayoi', 'cry')"
+      }
     },
     "swimming": {
       "poseTypes": ["SWIM", "WALK"],

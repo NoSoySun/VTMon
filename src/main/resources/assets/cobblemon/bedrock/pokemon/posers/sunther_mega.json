@@ -26,7 +26,7 @@
         "q.bedrock('sunther', 'battle_idle')"
       ],
       "namedAnimations": {
-        "cry": "q.bedrock_primary('sunther', 'battle_cry', q.curve('one'))"
+        "cry": "q.bedrock_stateful('sunther', 'cry_test')"
       },
       "quirks": [
         "q.bedrock_quirk('sunther', 'blink')"
@@ -46,7 +46,10 @@
       ],
       "quirks": [
         "q.bedrock_quirk('sunther', 'blink')"
-      ]
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('sunther', 'cry_test')"
+      }
     },
     "walking": {
       "poseTypes": [

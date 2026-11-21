@@ -1,6 +1,9 @@
 {
   "variants": {
-    "": {
+    "snowy=false": {
+      "model": "vtmon:block/blighted_grass_block"
+    },
+    "snowy=true": {
       "model": "vtmon:block/blighted_grass_block"
     }
   }

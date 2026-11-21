@@ -16,7 +16,7 @@
             "q.bedrock('nancuache', 'battle_idle')"
           ],
           "namedAnimations": {
-              "cry": "q.bedrock_primary('nancuache', 'cry', q.curve('one'))"
+              "cry": "q.bedrock_stateful('nancuache', 'cry')"
             },
           "quirks": ["q.bedrock_quirk('nancuache', 'blink')"]
         },
@@ -29,7 +29,10 @@
         ],
         "quirks": [
           "q.bedrock_quirk('nancuache', 'blink')"
-        ]
+        ],
+        "namedAnimations": {
+          "cry": "q.bedrock_stateful('nancuache', 'cry')"
+        }
       },
       "walking": {
         "poseTypes": ["WALK"],

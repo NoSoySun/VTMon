@@ -9,8 +9,14 @@
         "unlockForms": [
           "Normal"
         ]
+      },
+      {
+        "displayForm": "Mega",
+        "unlockForms": [
+          "Mega"
+        ]
       }
     ],
     "variations": []
   }
-  
+

@@ -3,6 +3,7 @@ package com.nosoysun.vtmon.item;
 import com.github.yajatkaul.mega_showdown.components.MegaShowdownDataComponents;
 import com.nosoysun.vtmon.VTMon;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
+import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.component.DataComponentTypes;
 import net.minecraft.component.type.AttributeModifierSlot;
 import net.minecraft.component.type.AttributeModifiersComponent;
@@ -143,6 +144,36 @@ public class ModItems {
             }
     );
 
+    public static final Item NENEVAMPITE = registerItem(
+            "nenevampite",
+            new Item(new Item.Settings()
+                    .rarity(Rarity.UNCOMMON)
+                    .component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
+                    .component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(), Identifier.of("vtmon", "nenevampite"))
+            ) {
+                @Override
+                public void appendTooltip(ItemStack stack, TooltipContext context, List<Text> tooltip, TooltipType type) {
+                    tooltip.add(Text.translatable("tooltip.vtmon.nenevampite.tooltip"));
+                    super.appendTooltip(stack, context, tooltip, type);
+                }
+            }
+    );
+
+    public static final Item NENEBRISITE = registerItem(
+            "nenebrisite",
+            new Item(new Item.Settings()
+                    .rarity(Rarity.UNCOMMON)
+                    .component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
+                    .component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(), Identifier.of("vtmon", "nenebrisite"))
+            ) {
+                @Override
+                public void appendTooltip(ItemStack stack, TooltipContext context, List<Text> tooltip, TooltipType type) {
+                    tooltip.add(Text.translatable("tooltip.vtmon.nenebrisite.tooltip"));
+                    super.appendTooltip(stack, context, tooltip, type);
+                }
+            }
+    );
+
     public static final Item MEIKIUM_Z = registerItem(
             "meikium_z",
             new Item(new Item.Settings()
@@ -206,12 +237,9 @@ public class ModItems {
             }
     );
 
-    public static final Item EMERALD_KNIFE = registerItem(
-            "emerald_knife",
-            new SwordItem(ModToolMaterials.EMERALD, new Item.Settings()
-                    .rarity(Rarity.RARE)
-                    .attributeModifiers(SwordItem.createAttributeModifiers(ModToolMaterials.EMERALD, 1, 2.0F)))
-    );
+    public static final Item EMERALD_SPEAR = registerEmeraldSpearIfAvailable();
+
+    public static final Item EMERALD_KNIFE = registerEmeraldKnifeIfAvailable();
 
     public static final Item EMERALD_PICKAXE = registerItem(
             "emerald_pickaxe",
@@ -317,6 +345,64 @@ public class ModItems {
         return Registry.register(Registries.ITEM, Identifier.of(VTMon.MOD_ID, name), item);
     }
 
+    private static Item registerEmeraldKnifeIfAvailable() {
+        if (!FabricLoader.getInstance().isModLoaded("farmersdelight")) {
+            return null;
+        }
+
+        return registerItem(
+                "emerald_knife",
+                new SwordItem(ModToolMaterials.EMERALD, new Item.Settings()
+                        .rarity(Rarity.RARE)
+                        .attributeModifiers(SwordItem.createAttributeModifiers(ModToolMaterials.EMERALD, 1, 2.0F)))
+        );
+    }
+
+    private static Item registerEmeraldSpearIfAvailable() {
+        if (!FabricLoader.getInstance().isModLoaded("vanillabackport")) {
+            return null;
+        }
+
+        try {
+            Class<?> spearItemClass = Class.forName(
+                    "com.blackgear.vanillabackport.common.level.items.spear.SpearItem");
+            Item.Settings settings = new Item.Settings().rarity(Rarity.EPIC);
+
+            for (java.lang.reflect.Constructor<?> constructor : spearItemClass.getConstructors()) {
+                Class<?>[] parameterTypes = constructor.getParameterTypes();
+                if (parameterTypes.length != 11
+                        || !parameterTypes[0].isInstance(ModToolMaterials.EMERALD)
+                        || !parameterTypes[10].isInstance(settings)) {
+                    continue;
+                }
+
+                boolean hasSpearParameters = true;
+                for (int i = 1; i <= 9; i++) {
+                    if (parameterTypes[i] != float.class) {
+                        hasSpearParameters = false;
+                        break;
+                    }
+                }
+                if (!hasSpearParameters) {
+                    continue;
+                }
+
+                Item spear = (Item) constructor.newInstance(new Object[]{
+                        ModToolMaterials.EMERALD,
+                        1.05F, 1.075F, 0.5F,
+                        3.0F, 7.5F, 6.5F, 5.1F, 10.0F, 4.6F,
+                        settings
+                });
+                return registerItem("emerald_spear", spear);
+            }
+
+            throw new NoSuchMethodException("Vanilla Backport SpearItem constructor was not found");
+        } catch (ReflectiveOperationException | LinkageError | ClassCastException exception) {
+            VTMon.LOGGER.warn("Vanilla Backport is present, but its spear API is unavailable; Emerald Spear was not registered.", exception);
+        }
+        return null;
+    }
+
     public static void registerModItems() {
 
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.TOOLS).register(entries -> {
@@ -324,12 +410,14 @@ public class ModItems {
             entries.add(EMERALD_PICKAXE);
             entries.add(EMERALD_SHOVEL);
             entries.add(EMERALD_HOE);
-            entries.add(EMERALD_KNIFE);
+            if (EMERALD_KNIFE != null) entries.add(EMERALD_KNIFE);
+            if (EMERALD_SPEAR != null) entries.add(EMERALD_SPEAR);
         });
 
         ItemGroupEvents.modifyEntriesEvent(ItemGroups.COMBAT).register(entries -> {
             entries.add(EMERALD_SWORD);
-            entries.add(EMERALD_KNIFE);
+            if (EMERALD_SPEAR != null) entries.add(EMERALD_SPEAR);
+            if (EMERALD_KNIFE != null) entries.add(EMERALD_KNIFE);
             entries.add(EMERALD_AXE);
             entries.add(EMERALD_MACE);
             entries.add(EMERALD_HELMET);

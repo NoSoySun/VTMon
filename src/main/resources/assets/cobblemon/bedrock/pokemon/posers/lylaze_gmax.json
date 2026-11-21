@@ -5,7 +5,7 @@
   "profileTranslation": [0, 0.5, 0],
   "animations": {
     "faint": "q.bedrock_primary('lylaze', 'faint', q.curve('one'))",
-    "cry": "q.bedrock_stateful('lylaze_gamx', 'cry')"
+    "cry": "q.bedrock_stateful('lylaze_gmax', 'cry')"
   },
   "poses": {
       "battle-standing": {
@@ -16,7 +16,7 @@
           "q.bedrock('lylaze_gmax', 'battle_idle')"
         ],
         "namedAnimations": {
-            "cry": "q.bedrock_primary('lylaze_gmax', 'battle_cry', q.curve('one'))"
+            "cry": "q.bedrock_stateful('lylaze_gmax', 'cry')"
           },
         "quirks": ["q.bedrock_quirk('lylaze_gmax', 'blink')"]
       },
@@ -29,7 +29,10 @@
       ],
       "quirks": [
         "q.bedrock_quirk('lylaze_gmax', 'blink')"
-      ]
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('lylaze_gmax', 'cry')"
+      }
     }
   }
  }

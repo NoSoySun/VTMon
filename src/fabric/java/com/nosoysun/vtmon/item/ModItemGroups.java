@@ -25,12 +25,15 @@ public class ModItemGroups {
                         entries.add(ModItems.KRETSUNITE);
                         entries.add(ModItems.SCHLANGHITE);
                         entries.add(ModItems.SUNTHERITE);
+                        entries.add(ModItems.NENEVAMPITE);
+                        entries.add(ModItems.NENEBRISITE);
                         entries.add(ModItems.EMERALD_HELMET);
                         entries.add(ModItems.EMERALD_CHESTPLATE);
                         entries.add(ModItems.EMERALD_LEGGINGS);
                         entries.add(ModItems.EMERALD_BOOTS);
                         entries.add(ModItems.EMERALD_SWORD);
-                        entries.add(ModItems.EMERALD_KNIFE);
+                        if (ModItems.EMERALD_SPEAR != null) entries.add(ModItems.EMERALD_SPEAR);
+                        if (ModItems.EMERALD_KNIFE != null) entries.add(ModItems.EMERALD_KNIFE);
                         entries.add(ModItems.EMERALD_SHOVEL);
                         entries.add(ModItems.EMERALD_AXE);
                         entries.add(ModItems.EMERALD_PICKAXE);

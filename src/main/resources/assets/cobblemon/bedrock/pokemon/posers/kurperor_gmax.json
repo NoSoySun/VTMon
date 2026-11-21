@@ -16,7 +16,7 @@
           "q.bedrock('kurperor_gmax', 'ground_idle')"
         ],
         "namedAnimations": {
-            "cry": "q.bedrock_primary('kurperor_gmax', 'cry', q.curve('one'))"
+            "cry": "q.bedrock_stateful('kurperor_gmax', 'cry')"
           },
         "quirks": ["q.bedrock_quirk('kurperor_gmax', 'blink')"]
       },
@@ -27,7 +27,10 @@
         "q.look('head')",
         "q.bedrock('kurperor_gmax', 'ground_idle')"
       ],
-      "quirks": ["q.bedrock_quirk('kurperor_gmax', 'blink')"]
+      "quirks": ["q.bedrock_quirk('kurperor_gmax', 'blink')"],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('kurperor_gmax', 'cry')"
+      }
     },
     "walking": {
       "poseTypes": ["WALK"],
@@ -40,7 +43,8 @@
     "float": {
       "poseTypes": ["PORTRAIT", "PROFILE", "FLOAT"],
       "namedAnimations": {
-        "faint": "q.bedrock_primary('kurperor_gmax', 'faint', q.curve('one'))"
+        "faint": "q.bedrock_primary('kurperor_gmax', 'faint', q.curve('one'))",
+        "cry": "q.bedrock_stateful('kurperor_gmax', 'cry')"
       },
       "animations": ["q.look('head')", "q.bedrock('kurperor_gmax', 'water_idle')"],
       "quirks": ["q.bedrock_quirk('kurperor_gmax', 'blink')"]

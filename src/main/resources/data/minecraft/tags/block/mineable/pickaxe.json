@@ -59,6 +59,7 @@
     "vtmon:polished_distorted_basalt_slab",
     "vtmon:polished_distorted_basalt_wall",
     "vtmon:smooth_distorted_basalt_stairs",
-    "vtmon:smooth_distorted_basalt_slab"
+    "vtmon:smooth_distorted_basalt_slab",
+    "vtmon:corroded_ancient_debris"
   ]
 }

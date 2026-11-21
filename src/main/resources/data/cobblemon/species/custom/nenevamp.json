@@ -15,8 +15,11 @@
         "custom"
     ],
     "aspects": [],
+    "features": [
+        "mega_evolution"
+    ],
     "abilities": [
-        "bloodsucker",
+        "levitate",
         "h:bloodsucker"
     ],
     "eggGroups": [
@@ -308,6 +311,30 @@
         "1:nightslash",
         "35:suckerpunch",
         "42:hex"
+    ],
+    "forms": [
+        {
+            "name": "Mega",
+            "pokedex": [
+                "cobblemon.species.nenevamp_mega.desc1",
+                "cobblemon.species.nenevamp_mega.desc2"
+            ],
+            "primaryType": "fairy",
+            "labels": ["custom", "mega"],
+            "aspects": ["mega"],
+            "abilities": ["bloodsucker", "h:bloodsucker"],
+            "baseStats": {
+                "hp": 100,
+                "attack": 70,
+                "defence": 95,
+                "special_attack": 175,
+                "special_defence": 100,
+                "speed": 160
+            },
+            "evolutions": [],
+            "battleOnly": true,
+            "dynamaxBlocked": true
+        }
     ],
     "preEvolution": "nenevern"
 }

@@ -13,7 +13,7 @@ import java.util.function.Supplier;
 
 public enum ModToolMaterials implements Tier {
 	EMERALD(ModTags.Blocks.INCORRECT_FOR_EMERALD_TOOL,
-			1796, 20.0F, 3.5F, 20, () -> Ingredient.of(Items.EMERALD));
+			1796, 24.0F, 3.75F, 30, () -> Ingredient.of(Items.EMERALD));
 
 	private final TagKey<Block> incorrectBlocksForDrops;
 	private final int itemDurability;

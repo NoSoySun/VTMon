@@ -28,7 +28,10 @@
       ],
       "quirks": [
         "q.bedrock_quirk('lylaze', 'blink')"
-      ]
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('lylaze', 'cry')"
+      }
     },
     "battle-standing": {
       "poseTypes": [
@@ -43,7 +46,7 @@
         "q.bedrock_quirk('lylaze', 'blink')"
       ],
       "namedAnimations": {
-        "cry": "q.bedrock_primary('lylaze', 'cry', q.curve('symmetrical_wide'))",
+        "cry": "q.bedrock_stateful('lylaze', 'cry')",
         "faint": "q.bedrock_primary('lylaze', 'faint', q.curve('symmetrical_wide'))"
       }
     },
@@ -58,7 +61,10 @@
       ],
       "quirks": [
         "q.bedrock_quirk('lylaze', 'blink')"
-      ]
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('lylaze', 'cry')"
+      }
     },
     "fly": {
       "poseTypes": [
@@ -86,7 +92,10 @@
       ],
       "quirks": [
         "q.bedrock_quirk('lylaze', 'blink')"
-      ]
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('lylaze', 'cry')"
+      }
     }
   }
 }

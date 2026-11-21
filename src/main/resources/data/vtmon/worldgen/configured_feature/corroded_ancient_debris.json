@@ -6,7 +6,7 @@
     "targets": [
       {
         "state": {
-          "Name": "minecraft:ancient_debris"
+          "Name": "vtmon:corroded_ancient_debris"
         },
         "target": {
           "block": "vtmon:corroded_stone",

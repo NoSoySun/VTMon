@@ -16,7 +16,7 @@
         "q.bedrock('koirayon', 'water_idle')"
       ],
       "namedAnimations": {
-        "cry": "q.bedrock_primary('koirayon', 'cry', q.curve('one'))"
+        "cry": "q.bedrock_stateful('koirayon', 'cry')"
       },
       "quirks": [
         "q.bedrock_quirk('koirayon', 'blink')"
@@ -31,7 +31,10 @@
       ],
       "quirks": [
         "q.bedrock_quirk('koirayon', 'blink')"
-      ]
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('koirayon', 'cry')"
+      }
     },
     "swimming": {
       "poseTypes": ["SWIM", "WALK"],

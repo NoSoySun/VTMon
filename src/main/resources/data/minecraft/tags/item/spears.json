@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    {
+      "id": "vtmon:emerald_spear",
+      "required": false
+    }
+  ]
+}

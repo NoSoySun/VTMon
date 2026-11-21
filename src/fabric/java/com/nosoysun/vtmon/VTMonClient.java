@@ -14,6 +14,7 @@ import net.minecraft.client.render.RenderLayer;
 public class VTMonClient implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
+		BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.BLIGHTED_GRASS_BLOCK, RenderLayer.getCutoutMipped());
 		BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.INTERWORLD_PORTAL, RenderLayer.getTranslucent());
 		BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.DISTORTED_GLASS, RenderLayer.getTranslucent());
 		BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.DISTORTED_GLASS_PANE, RenderLayer.getTranslucent());

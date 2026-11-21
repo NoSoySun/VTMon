@@ -28,13 +28,16 @@ public class ModItemGroups {
 						entries.accept(ModItems.KRETSUNITE.get());
 						entries.accept(ModItems.SCHLANGHITE.get());
 						entries.accept(ModItems.SUNTHERITE.get());
+						entries.accept(ModItems.NENEVAMPITE.get());
+						entries.accept(ModItems.NENEBRISITE.get());
 						entries.accept(ModItems.GEM_FOSSIL.get());
 						entries.accept(ModItems.EMERALD_HELMET.get());
 						entries.accept(ModItems.EMERALD_CHESTPLATE.get());
 						entries.accept(ModItems.EMERALD_LEGGINGS.get());
 						entries.accept(ModItems.EMERALD_BOOTS.get());
 						entries.accept(ModItems.EMERALD_SWORD.get());
-						entries.accept(ModItems.EMERALD_KNIFE.get());
+						if (ModItems.EMERALD_SPEAR != null) entries.accept(ModItems.EMERALD_SPEAR.get());
+						if (ModItems.EMERALD_KNIFE != null) entries.accept(ModItems.EMERALD_KNIFE.get());
 						entries.accept(ModItems.EMERALD_SHOVEL.get());
 						entries.accept(ModItems.EMERALD_AXE.get());
 						entries.accept(ModItems.EMERALD_PICKAXE.get());

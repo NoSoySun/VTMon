@@ -13,7 +13,7 @@
   ],
   "rootBone": "body",
   "animations": {
-    "cry": "q.bedrock_primary('erien', 'cry', q.curve('symmetrical_wide'))"
+    "cry": "q.bedrock_stateful('erien', 'cry')"
   },
   "poses": {
     "standing": {
@@ -30,7 +30,10 @@
       ],
       "quirks": [
         "q.bedrock_quirk('erien', 'blink')"
-      ]
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('erien', 'cry')"
+      }
     },
     "walking": {
       "poseTypes": [

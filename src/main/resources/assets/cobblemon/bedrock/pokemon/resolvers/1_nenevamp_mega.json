@@ -1,0 +1,32 @@
+{
+  "species": "cobblemon:nenevamp",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["mega"],
+      "poser": "cobblemon:nenevamp_mega",
+      "model": "cobblemon:nenevamp_mega.geo",
+      "texture": "cobblemon:textures/pokemon/nenevamp/nenevamp_mega.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/nenevamp/nenevamp_mega_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": ["shiny", "mega"],
+      "texture": "cobblemon:textures/pokemon/nenevamp/nenevamp_mega_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/nenevamp/nenevamp_mega_shiny_emissive.png",
+          "translucent": true
+        }
+      ]
+    }
+  ]
+}

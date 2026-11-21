@@ -20,7 +20,7 @@
     },
 		category: "Special",
 		isNonstandard: "Past",
-		name: "Aureal Arrow",
+		name: "Aureal Arrowstorm",
 		pp: 1,
 		priority: 0,
 		flags: {},

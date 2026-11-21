@@ -16,7 +16,7 @@
         "q.bedrock('meiki', 'battle_idle')"
       ],
       "namedAnimations": {
-        "cry": "q.bedrock_primary('meiki', 'cry', q.curve('one'))"
+        "cry": "q.bedrock_stateful('meiki', 'cry')"
       },
       "quirks": [
         "q.bedrock_quirk('meiki', 'blink')"
@@ -29,6 +29,9 @@
         "q.look('head')",
         "q.bedrock('meiki', 'ground_idle')"
       ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('meiki', 'cry')"
+      },
       "quirks": [
         "q.bedrock_quirk('meiki', 'blink')"
       ]

@@ -7,10 +7,10 @@
   "rootBone": "aaiper_overcharge",
 
   "animations": {
-    "cry": "q.bedrock_primary('aaiper_overcharge', 'cry', q.curve('symmetrical_wide'))",
+    "cry": "q.bedrock_primary('aaiper', 'cry', q.curve('symmetrical_wide'))",
     "physical": "q.bedrock_primary('aaiper_overcharge', 'ground_idle', q.curve('symmetrical_wide'))",
     "special": "q.bedrock_primary('aaiper_overcharge', 'ground_idle', q.curve('symmetrical_wide'))",
-    "status": "q.bedrock_primary('aaiper_overcharge', 'cry', q.curve('symmetrical_wide'))",
+    "status": "q.bedrock_primary('aaiper', 'cry', q.curve('symmetrical_wide'))",
     "faint": "q.bedrock_primary('aaiper_overcharge', 'faint', q.curve('one'))"
   },
 
@@ -33,7 +33,7 @@
         "q.bedrock('aaiper_overcharge', 'ground_idle')"
       ],
       "namedAnimations": {
-        "cry": "q.bedrock_primary('aaiper_overcharge', 'cry', q.curve('symmetrical_wide'))"
+        "cry": "q.bedrock_primary('aaiper', 'cry', q.curve('symmetrical_wide'))"
       }
     },
 

@@ -5,7 +5,7 @@
 			"identifier": "cobblemon:campfire_smoke",
 			"basic_render_parameters": {
 				"material": "particles_alpha",
-				"texture": "textures/particle/vtmon/campfire_smoke"
+				"texture": "textures/particles/vtmon/campfire_smoke"
 			}
 		},
 		"curves": {

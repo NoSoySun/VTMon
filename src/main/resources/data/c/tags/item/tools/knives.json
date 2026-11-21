@@ -1,5 +1,8 @@
 {
   "values": [
-    "vtmon:emerald_knife"
+    {
+      "id": "vtmon:emerald_knife",
+      "required": false
+    }
   ]
 }

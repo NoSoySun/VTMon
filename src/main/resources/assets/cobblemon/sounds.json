@@ -115,5 +115,11 @@
   },
   "pokemon.nymphex.cry": {
     "sounds": [{"name": "cobblemon:pokemon/nympimp/nympimp_cry", "volume": 1.0}]
+  },
+  "pokemon.nenebris.cry": {
+    "sounds": [{"name": "cobblemon:pokemon/nenebris/nenebris_cry", "volume": 1.0}]
+  },
+  "pokemon.brawlony.cry": {
+    "sounds": [{"name": "cobblemon:pokemon/brawlony/brawlony_cry", "volume": 1.0}]
   }
 }

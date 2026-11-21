@@ -31,7 +31,8 @@
       "name": "Mega",
       "secondaryType": "dragon",
       "pokedex": [
-        "cobblemon.species.sunther_mega.desc"
+        "cobblemon.species.sunther_mega.desc1",
+        "cobblemon.species.sunther_mega.desc2"
       ],
       "labels": [
         "custom",

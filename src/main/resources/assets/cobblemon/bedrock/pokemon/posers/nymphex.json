@@ -16,7 +16,7 @@
         "q.bedrock('nymphex', 'ground_idle')"
       ],
       "namedAnimations": {
-        "cry": "q.bedrock_primary('nymphex', 'cry', q.curve('one'))"
+        "cry": "q.bedrock_stateful('nymphex', 'cry')"
       },
       "quirks": [
         "q.bedrock_quirk('nymphex', 'blink')"
@@ -31,7 +31,10 @@
       ],
       "quirks": [
         "q.bedrock_quirk('nymphex', 'blink')"
-      ]
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('nymphex', 'cry')"
+      }
     },
     "walking": {
       "poseTypes": ["WALK"],

@@ -25,6 +25,7 @@ import net.minecraft.world.item.TooltipFlag;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.component.ItemAttributeModifiers;
 import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.common.ItemAbility;
 import net.neoforged.neoforge.event.BuildCreativeModeTabContentsEvent;
 import net.neoforged.neoforge.registries.DeferredItem;
@@ -164,6 +165,9 @@ public class ModItems {
 	public static final DeferredItem<BlockItem> CORRODED_NETHER_QUARTZ_ORE = ITEMS.register(
 			"corroded_nether_quartz_ore", () -> new BlockItem(ModBlocks.CORRODED_NETHER_QUARTZ_ORE.get(), new Item.Properties())
 	);
+	public static final DeferredItem<BlockItem> CORRODED_ANCIENT_DEBRIS = ITEMS.register(
+			"corroded_ancient_debris", () -> new BlockItem(ModBlocks.CORRODED_ANCIENT_DEBRIS.get(), new Item.Properties())
+	);
 
 	public static final List<DeferredItem<BlockItem>> ADDITIONAL_VARIANT_ITEMS = registerAdditionalVariantItems();
 
@@ -290,6 +294,38 @@ public class ModItems {
 			}
 	);
 
+	public static final DeferredItem<Item> NENEVAMPITE = registerItem(
+			"nenevampite",
+			() -> new Item(new Item.Properties()
+					.rarity(Rarity.UNCOMMON)
+					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
+					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
+							ResourceLocation.fromNamespaceAndPath("vtmon", "nenevampite"))
+			) {
+				@Override
+				public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
+					tooltip.add(Component.translatable("tooltip.vtmon.nenevampite.tooltip"));
+					super.appendHoverText(stack, context, tooltip, flag);
+				}
+			}
+	);
+
+	public static final DeferredItem<Item> NENEBRISITE = registerItem(
+			"nenebrisite",
+			() -> new Item(new Item.Properties()
+					.rarity(Rarity.UNCOMMON)
+					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
+					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
+							ResourceLocation.fromNamespaceAndPath("vtmon", "nenebrisite"))
+			) {
+				@Override
+				public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
+					tooltip.add(Component.translatable("tooltip.vtmon.nenebrisite.tooltip"));
+					super.appendHoverText(stack, context, tooltip, flag);
+				}
+			}
+	);
+
 	public static final DeferredItem<Item> MEIKIUM_Z = registerItem(
 			"meikium_z",
 			() -> new Item(new Item.Properties()
@@ -358,21 +394,13 @@ public class ModItems {
 			}
 	);
 
+	public static final DeferredItem<Item> EMERALD_SPEAR = registerEmeraldSpearIfAvailable();
+
 	private static final ItemAbility KNIFE_DIG = ItemAbility.get("knife_dig");
 	private static final ItemAbility KNIFE_HARVEST = ItemAbility.get("knife_harvest");
 	private static final Set<ItemAbility> EMERALD_KNIFE_ABILITIES = Set.of(KNIFE_DIG, KNIFE_HARVEST);
 
-	public static final DeferredItem<Item> EMERALD_KNIFE = registerItem(
-			"emerald_knife",
-			() -> new SwordItem(ModToolMaterials.EMERALD, new Item.Properties()
-					.rarity(Rarity.RARE)
-					.attributes(SwordItem.createAttributes(ModToolMaterials.EMERALD, 1, 2.0F))) {
-				@Override
-				public boolean canPerformAction(ItemStack stack, ItemAbility itemAbility) {
-					return EMERALD_KNIFE_ABILITIES.contains(itemAbility) || super.canPerformAction(stack, itemAbility);
-				}
-			}
-	);
+	public static final DeferredItem<Item> EMERALD_KNIFE = registerEmeraldKnifeIfAvailable();
 
 	public static final DeferredItem<Item> EMERALD_PICKAXE = registerItem(
 			"emerald_pickaxe",
@@ -445,6 +473,80 @@ public class ModItems {
 				.build();
 	}
 
+	private static DeferredItem<Item> registerEmeraldSpearIfAvailable() {
+		if (!ModList.get().isLoaded("vanillabackport")) {
+			return null;
+		}
+
+		try {
+			findVanillaBackportSpearConstructor();
+		} catch (ReflectiveOperationException | LinkageError | ClassCastException exception) {
+			VTMon.LOGGER.warn("Vanilla Backport is present, but its spear API is unavailable; Emerald Spear was not registered.", exception);
+			return null;
+		}
+
+		return registerItem("emerald_spear", ModItems::createEmeraldSpear);
+	}
+
+	private static DeferredItem<Item> registerEmeraldKnifeIfAvailable() {
+		if (!ModList.get().isLoaded("farmersdelight")) {
+			return null;
+		}
+
+		return registerItem(
+				"emerald_knife",
+				() -> new SwordItem(ModToolMaterials.EMERALD, new Item.Properties()
+						.rarity(Rarity.RARE)
+						.attributes(SwordItem.createAttributes(ModToolMaterials.EMERALD, 1, 2.0F))) {
+					@Override
+					public boolean canPerformAction(ItemStack stack, ItemAbility itemAbility) {
+						return EMERALD_KNIFE_ABILITIES.contains(itemAbility) || super.canPerformAction(stack, itemAbility);
+					}
+				}
+		);
+	}
+
+	private static Item createEmeraldSpear() {
+		try {
+			return (Item) findVanillaBackportSpearConstructor().newInstance(new Object[]{
+					ModToolMaterials.EMERALD,
+					1.05F, 1.075F, 0.5F,
+					3.0F, 7.5F, 6.5F, 5.1F, 10.0F, 4.6F,
+					new Item.Properties().rarity(Rarity.EPIC)
+			});
+		} catch (ReflectiveOperationException | LinkageError | ClassCastException exception) {
+			throw new IllegalStateException("Vanilla Backport's spear API changed after Emerald Spear registration", exception);
+		}
+	}
+
+	private static java.lang.reflect.Constructor<?> findVanillaBackportSpearConstructor() throws ReflectiveOperationException {
+		Class<?> spearItemClass = Class.forName(
+				"com.blackgear.vanillabackport.common.level.items.spear.SpearItem");
+		Item.Properties properties = new Item.Properties();
+
+		for (java.lang.reflect.Constructor<?> constructor : spearItemClass.getConstructors()) {
+			Class<?>[] parameterTypes = constructor.getParameterTypes();
+			if (parameterTypes.length != 11
+					|| !parameterTypes[0].isInstance(ModToolMaterials.EMERALD)
+					|| !parameterTypes[10].isInstance(properties)) {
+				continue;
+			}
+
+			boolean hasSpearParameters = true;
+			for (int i = 1; i <= 9; i++) {
+				if (parameterTypes[i] != float.class) {
+					hasSpearParameters = false;
+					break;
+				}
+			}
+			if (hasSpearParameters) {
+				return constructor;
+			}
+		}
+
+		throw new NoSuchMethodException("Vanilla Backport SpearItem constructor was not found");
+	}
+
 	private static <T extends Item> DeferredItem<T> registerItem(String name, Supplier<T> item) {
 		return ITEMS.register(name, item);
 	}
@@ -497,6 +599,7 @@ public class ModItems {
 				event.accept(CORRODED_DIAMOND_ORE.get());
 				event.accept(CORRODED_EMERALD_ORE.get());
 				event.accept(CORRODED_NETHER_QUARTZ_ORE.get());
+				event.accept(CORRODED_ANCIENT_DEBRIS.get());
 			ADDITIONAL_VARIANT_ITEMS.forEach(event::accept);
 		}
 
@@ -505,12 +608,14 @@ public class ModItems {
 			event.accept(EMERALD_PICKAXE.get());
 			event.accept(EMERALD_SHOVEL.get());
 			event.accept(EMERALD_HOE.get());
-			event.accept(EMERALD_KNIFE.get());
+			if (EMERALD_KNIFE != null) event.accept(EMERALD_KNIFE.get());
+			if (EMERALD_SPEAR != null) event.accept(EMERALD_SPEAR.get());
 		}
 
 		if (event.getTabKey() == CreativeModeTabs.COMBAT) {
 			event.accept(EMERALD_SWORD.get());
-			event.accept(EMERALD_KNIFE.get());
+			if (EMERALD_SPEAR != null) event.accept(EMERALD_SPEAR.get());
+			if (EMERALD_KNIFE != null) event.accept(EMERALD_KNIFE.get());
 			event.accept(EMERALD_AXE.get());
 			event.accept(EMERALD_MACE.get());
 			event.accept(EMERALD_HELMET.get());

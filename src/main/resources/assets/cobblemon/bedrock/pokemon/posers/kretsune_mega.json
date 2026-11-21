@@ -16,7 +16,7 @@
         "q.bedrock('kretsune_mega', 'ground_idle')"
       ],
       "namedAnimations": {
-        "cry": "q.bedrock_primary('kretsune_mega', 'cry', q.curve('one'))"
+        "cry": "q.bedrock_stateful('kretsune_mega', 'cry')"
       },
       "quirks": []
     },
@@ -27,7 +27,10 @@
         "q.look('head')",
         "q.bedrock('kretsune_mega', 'ground_idle')"
       ],
-      "quirks": []
+      "quirks": [],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('kretsune_mega', 'cry')"
+      }
     },
     "walking": {
       "poseTypes": ["WALK"],

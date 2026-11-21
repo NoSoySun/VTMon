@@ -7,10 +7,10 @@
   "rootBone": "gotheneth",
 
   "animations": {
-    "cry": "q.bedrock_primary('gotheneth', 'cry', q.curve('symmetrical_wide'))",
+    "cry": "q.bedrock_stateful('gotheneth', 'cry')",
     "physical": "q.bedrock_primary('gotheneth', 'ground_idle', q.curve('symmetrical_wide'))",
     "special": "q.bedrock_primary('gotheneth', 'ground_idle', q.curve('symmetrical_wide'))",
-    "status": "q.bedrock_primary('gotheneth', 'cry', q.curve('symmetrical_wide'))"
+    "status": "q.bedrock_stateful('gotheneth', 'cry')"
   },
 
   "poses": {
@@ -21,7 +21,10 @@
       "animations": [
         "q.look('head')",
         "q.bedrock('gotheneth', 'ground_idle')"
-      ]
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('gotheneth', 'cry')"
+      }
     },
 
     "battle-standing": {
@@ -32,7 +35,7 @@
         "q.bedrock('gotheneth', 'ground_idle')"
       ],
       "namedAnimations": {
-        "cry": "q.bedrock_primary('gotheneth', 'cry', q.curve('symmetrical_wide'))"
+        "cry": "q.bedrock_stateful('gotheneth', 'cry')"
       }
     },
 
@@ -43,7 +46,10 @@
       "animations": [
         "q.look('head')",
         "q.bedrock('gotheneth', 'ground_idle')"
-      ]
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('gotheneth', 'cry')"
+      }
     },
 
     "walking": {
@@ -62,7 +68,10 @@
       "animations": [
         "q.look('head')",
         "q.bedrock('gotheneth', 'air_idle')"
-      ]
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('gotheneth', 'cry')"
+      }
     },
 
     "fly": {

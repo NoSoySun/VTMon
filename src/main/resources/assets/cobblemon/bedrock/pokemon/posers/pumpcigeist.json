@@ -16,7 +16,7 @@
         "q.bedrock('pumpcigeist', 'battle_idle')"
       ],
       "namedAnimations": {
-        "cry": "q.bedrock_primary('pumpcigeist', 'cry', q.curve('one'))"
+        "cry": "q.bedrock_stateful('pumpcigeist', 'cry')"
       },
       "quirks": ["q.bedrock_quirk('pumpcigeist', 'blink')"]
     },
@@ -27,7 +27,10 @@
         "q.look('head')",
         "q.bedrock('pumpcigeist', 'ground_idle')"
       ],
-      "quirks": ["q.bedrock_quirk('pumpcigeist', 'blink')"]
+      "quirks": ["q.bedrock_quirk('pumpcigeist', 'blink')"],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('pumpcigeist', 'cry')"
+      }
     },
     "walking": {
       "poseTypes": ["WALK"],

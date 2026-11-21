@@ -264,6 +264,13 @@ public final class ModBlocks {
 	public static final Item CORRODED_NETHER_QUARTZ_ORE_ITEM = registerBlockItem(
 			"corroded_nether_quartz_ore", CORRODED_NETHER_QUARTZ_ORE
 	);
+	public static final Block CORRODED_ANCIENT_DEBRIS = registerBlock(
+			"corroded_ancient_debris",
+			new Block(AbstractBlock.Settings.copy(Blocks.ANCIENT_DEBRIS))
+	);
+	public static final Item CORRODED_ANCIENT_DEBRIS_ITEM = registerBlockItem(
+			"corroded_ancient_debris", CORRODED_ANCIENT_DEBRIS
+	);
 
 	public static final Block DISTORTED_GLASS = registerVariant("distorted_glass", new ConnectedGlassBlock(AbstractBlock.Settings.copy(Blocks.GLASS).luminance(state -> 14)));
 	public static final Block DISTORTED_GLASS_PANE = registerVariant("distorted_glass_pane", new InterworldPaneBlock(AbstractBlock.Settings.copy(Blocks.GLASS_PANE).luminance(state -> 14)));
@@ -423,6 +430,7 @@ public final class ModBlocks {
 			entries.add(CORRODED_DIAMOND_ORE_ITEM);
 			entries.add(CORRODED_EMERALD_ORE_ITEM);
 			entries.add(CORRODED_NETHER_QUARTZ_ORE_ITEM);
+			entries.add(CORRODED_ANCIENT_DEBRIS_ITEM);
 			ADDITIONAL_VARIANT_ITEMS.forEach(entries::add);
 		});
 		VTMon.LOGGER.info("Registering Mod Blocks for " + VTMon.MOD_ID);

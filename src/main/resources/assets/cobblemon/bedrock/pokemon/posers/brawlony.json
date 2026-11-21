@@ -17,7 +17,7 @@
         "q.bedrock('brawlony', 'battle_idle')"
       ],
       "namedAnimations": {
-        "cry": "q.bedrock_primary('brawlony', 'cry', q.curve('one'))"
+        "cry": "q.bedrock_stateful('brawlony', 'cry')"
       },
       "quirks": ["q.bedrock_quirk('brawlony', 'blink')"]
     },
@@ -30,7 +30,10 @@
       ],
       "quirks": [
         "q.bedrock_quirk('brawlony', 'blink')"
-      ]
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('brawlony', 'cry')"
+      }
     },
     "walking": {
       "poseTypes": ["WALK"],

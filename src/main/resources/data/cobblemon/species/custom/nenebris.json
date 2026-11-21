@@ -14,6 +14,39 @@
   "labels": [
     "custom"
   ],
+  "features": [
+    "mega_evolution"
+  ],
+  "forms": [
+    {
+      "name": "Mega",
+      "pokedex": [
+        "cobblemon.species.nenebris_mega.desc1",
+        "cobblemon.species.nenebris_mega.desc2"
+      ],
+      "labels": [
+        "custom",
+        "mega"
+      ],
+      "aspects": [
+        "mega"
+      ],
+      "abilities": [
+        "shadowtag"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "attack": 70,
+        "defence": 80,
+        "special_attack": 150,
+        "special_defence": 85,
+        "speed": 135
+      },
+      "evolutions": [],
+      "dynamaxBlocked": true,
+      "battleOnly": true
+    }
+  ],
   "aspects": [],
   "riding": {
     "behaviours": {

@@ -7,10 +7,10 @@
   "rootBone": "fuestion",
 
   "animations": {
-    "cry": "q.bedrock_primary('fuestion', 'cry', q.curve('symmetrical_wide'))",
+    "cry": "q.bedrock_stateful('fuestion', 'cry')",
     "physical": "q.bedrock_primary('fuestion', 'air_idle', q.curve('symmetrical_wide'))",
     "special": "q.bedrock_primary('fuestion', 'air_idle', q.curve('symmetrical_wide'))",
-    "status": "q.bedrock_primary('fuestion', 'cry', q.curve('symmetrical_wide'))"
+    "status": "q.bedrock_stateful('fuestion', 'cry')"
   },
 
   "poses": {
@@ -21,7 +21,10 @@
       "animations": [
         "q.look('neck')",
         "q.bedrock('fuestion', 'air_idle')"
-      ]
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('fuestion', 'cry')"
+      }
     },
 
     "battle-hover": {
@@ -32,7 +35,7 @@
         "q.bedrock('fuestion', 'air_idle')"
       ],
       "namedAnimations": {
-        "cry": "q.bedrock_primary('fuestion', 'cry', q.curve('symmetrical_wide'))"
+        "cry": "q.bedrock_stateful('fuestion', 'cry')"
       }
     },
 
@@ -42,7 +45,10 @@
       "animations": [
         "q.look('neck')",
         "q.bedrock('fuestion', 'air_idle')"
-      ]
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('fuestion', 'cry')"
+      }
     },
 
     "fly": {

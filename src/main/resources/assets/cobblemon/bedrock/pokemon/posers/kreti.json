@@ -16,7 +16,7 @@
             "q.bedrock('kreti', 'battle_idle')"
           ],
           "namedAnimations": {
-              "cry": "q.bedrock_primary('kreti', 'battle_cry', q.curve('one'))"
+              "cry": "q.bedrock_stateful('kreti', 'cry')"
             },
           "quirks": []
         },
@@ -29,7 +29,10 @@
         ],
         "quirks": [
           
-        ]
+        ],
+        "namedAnimations": {
+          "cry": "q.bedrock_stateful('kreti', 'cry')"
+        }
       },
       "walking": {
         "poseTypes": ["WALK"],

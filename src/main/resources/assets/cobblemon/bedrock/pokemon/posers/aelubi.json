@@ -16,7 +16,7 @@
           "q.bedrock('aelubi', 'ground_idle')"
         ],
         "namedAnimations": {
-            "cry": "q.bedrock_primary('aelubi', 'cry', q.curve('one'))"
+            "cry": "q.bedrock_stateful('aelubi', 'cry')"
           },
         "quirks": []
       },
@@ -27,7 +27,10 @@
         "q.look('head')",
         "q.bedrock('aelubi', 'ground_idle')"
       ],
-      "quirks": []
+      "quirks": [],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('aelubi', 'cry')"
+      }
     },
     "walking": {
       "poseTypes": ["WALK"],
@@ -52,7 +55,10 @@
       "poseTypes": ["HOVER"],
       "isBattle": false,
       "animations": ["q.look('head')", "q.bedrock('aelubi', 'air_idle')"],
-      "quirks": []
+      "quirks": [],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('aelubi', 'cry')"
+      }
     },
     "fly": {
       "poseTypes": ["FLY"],

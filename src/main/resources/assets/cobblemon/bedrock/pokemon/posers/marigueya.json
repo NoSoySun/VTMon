@@ -16,7 +16,7 @@
             "q.bedrock('marigueya', 'battle_idle')"
           ],
           "namedAnimations": {
-              "cry": "q.bedrock_primary('marigueya', 'cry', q.curve('one'))"
+              "cry": "q.bedrock_stateful('marigueya', 'cry')"
             },
           "quirks": ["q.bedrock_quirk('marigueya', 'blink')"]
         },
@@ -29,7 +29,10 @@
         ],
         "quirks": [
           "q.bedrock_quirk('marigueya', 'blink')"
-        ]
+        ],
+        "namedAnimations": {
+          "cry": "q.bedrock_stateful('marigueya', 'cry')"
+        }
       },
       "walking": {
         "poseTypes": ["WALK"],

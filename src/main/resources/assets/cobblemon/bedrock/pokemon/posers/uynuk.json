@@ -12,8 +12,7 @@
     2.5
   ],
   "animations": {
-    "faint": "q.bedrock_primary('uynuk', 'faint', q.curve('one'))",
-    "cry": "q.bedrock_stateful('uynuk', 'cry')"
+    "faint": "q.bedrock_primary('uynuk', 'faint', q.curve('one'))"
   },
   "poses": {
     "standing": {

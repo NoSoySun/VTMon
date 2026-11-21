@@ -16,7 +16,7 @@
         "q.bedrock('nympimp', 'ground_idle')"
       ],
       "namedAnimations": {
-        "cry": "q.bedrock_primary('nympimp', 'cry', q.curve('one'))"
+        "cry": "q.bedrock_stateful('nympimp', 'cry')"
       },
       "quirks": [
         "q.bedrock_quirk('nympimp', 'blink')"
@@ -31,7 +31,10 @@
       ],
       "quirks": [
         "q.bedrock_quirk('nympimp', 'blink')"
-      ]
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('nympimp', 'cry')"
+      }
     },
     "walking": {
       "poseTypes": ["WALK", "SWIM"],

@@ -165,6 +165,10 @@ public final class ModBlocks {
 	public static final DeferredBlock<Block> CORRODED_NETHER_QUARTZ_ORE = registerCorrodedOre(
 			"corroded_nether_quartz_ore", Blocks.NETHER_QUARTZ_ORE, UniformInt.of(2, 5)
 	);
+	public static final DeferredBlock<Block> CORRODED_ANCIENT_DEBRIS = BLOCKS.register(
+			"corroded_ancient_debris",
+			() -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.ANCIENT_DEBRIS))
+	);
 
 	public static final List<DeferredBlock<Block>> ADDITIONAL_VARIANT_BLOCKS = new ArrayList<>();
 	public static final DeferredBlock<Block> DISTORTED_GLASS = registerVariant("distorted_glass", () -> new ConnectedGlassBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS).lightLevel(state -> 14)));

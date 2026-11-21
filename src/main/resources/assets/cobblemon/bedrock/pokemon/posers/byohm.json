@@ -16,7 +16,7 @@
             "q.bedrock('byohm', 'battle_idle')"
           ],
           "namedAnimations": {
-              "cry": "q.bedrock_primary('byohm', 'battle_cry', q.curve('one'))"
+              "cry": "q.bedrock_stateful('byohm', 'battle_cry')"
             },
           "quirks": ["q.bedrock_quirk('byohm', 'blink')"]
         },
@@ -29,7 +29,10 @@
         ],
         "quirks": [
           "q.bedrock_quirk('byohm', 'blink')"
-        ]
+        ],
+        "namedAnimations": {
+          "cry": "q.bedrock_stateful('byohm', 'cry')"
+        }
       },
       "walking": {
         "poseTypes": ["WALK"],

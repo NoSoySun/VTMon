@@ -16,7 +16,7 @@
             "q.bedrock('schlanghoul_mega', 'battle_idle')"
           ],
           "namedAnimations": {
-              "cry": "q.bedrock_primary('schlanghoul_mega', 'battle_cry', q.curve('one'))"
+              "cry": "q.bedrock_stateful('schlanghoul_mega', 'cry')"
             },
           "quirks": ["q.bedrock_quirk('schlanghoul_mega', 'blink')"]
         },
@@ -29,7 +29,10 @@
         ],
         "quirks": [
           "q.bedrock_quirk('schlanghoul_mega', 'blink')"
-        ]
+        ],
+        "namedAnimations": {
+          "cry": "q.bedrock_stateful('schlanghoul_mega', 'cry')"
+        }
       },
       "walking": {
         "poseTypes": ["WALK"],
