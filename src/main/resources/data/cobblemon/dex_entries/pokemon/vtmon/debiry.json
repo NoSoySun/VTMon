@@ -1,0 +1,13 @@
+{
+  "id": "cobblemon:debiry",
+  "speciesId": "cobblemon:debiry",
+  "displayAspects": [],
+  "conditionAspects": [],
+  "forms": [
+    {
+      "displayForm": "Normal",
+      "unlockForms": ["Normal"]
+    }
+  ],
+  "variations": []
+}

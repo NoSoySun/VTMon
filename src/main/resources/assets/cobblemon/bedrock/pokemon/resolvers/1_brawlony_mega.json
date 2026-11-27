@@ -1,0 +1,32 @@
+{
+  "species": "cobblemon:brawlony",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["mega"],
+      "poser": "cobblemon:brawlony",
+      "model": "cobblemon:brawlony_mega.geo",
+      "texture": "cobblemon:textures/pokemon/brawlony/brawlony_mega.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/brawlony/brawlony_mega_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": ["shiny", "mega"],
+      "texture": "cobblemon:textures/pokemon/brawlony/brawlony_shiny_mega.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/brawlony/brawlony_shiny_mega_emissive.png",
+          "translucent": true
+        }
+      ]
+    }
+  ]
+}

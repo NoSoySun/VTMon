@@ -15,7 +15,49 @@
   "labels": [
     "custom"
   ],
+  "features": [
+    "mega_evolution"
+  ],
+  "forms": [
+    {
+      "name": "Mega",
+  "secondaryType": "dark",
+      "pokedex": [
+        "cobblemon.species.brawlony_mega.desc1",
+        "cobblemon.species.brawlony_mega.desc2"
+      ],
+      "labels": [
+        "custom",
+        "mega"
+      ],
+      "aspects": [
+        "mega"
+      ],
+      "abilities": [
+        "ironfist"
+      ],
+      "baseStats": {
+        "hp": 92,
+        "attack": 150,
+        "defence": 107,
+        "special_attack": 98,
+        "special_defence": 83,
+        "speed": 105
+      },
+      "evolutions": [],
+      "dynamaxBlocked": true,
+      "battleOnly": true,
+      "lightingData": {
+        "lightLevel": 15,
+        "liquidGlowMode": "LAND"
+      }
+    }
+  ],
   "aspects": [],
+  "lightingData": {
+    "lightLevel": 15,
+    "liquidGlowMode": "LAND"
+  },
   "abilities": [
     "ironfist",
     "lightningrod",

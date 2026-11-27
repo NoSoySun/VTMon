@@ -1,0 +1,32 @@
+{
+  "species": "cobblemon:cretage",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["mega"],
+      "poser": "cobblemon:cretage",
+      "model": "cobblemon:cretage_mega.geo",
+      "texture": "cobblemon:textures/pokemon/cretage/cretage_mega.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/cretage/cretage_mega_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": ["shiny", "mega"],
+      "texture": "cobblemon:textures/pokemon/cretage/cretage_shiny_mega.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/cretage/cretage_shiny_mega_emissive.png",
+          "translucent": true
+        }
+      ]
+    }
+  ]
+}

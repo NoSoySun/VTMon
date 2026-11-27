@@ -108,7 +108,8 @@
           "SKILL": "70-100",
           "SPEED": "75-100",
           "STAMINA": "55-95"
-        }
+        },
+        "speed": "Math.clamp(q.entity.velocity.horizontal_magnitude + 0.33, 0, 1)"
       }
     },
     "seats": [
@@ -239,5 +240,6 @@
     "tutor:shadowclaw",
     "tutor:nightslash"
   ],
-  "preEvolution": "kreti"
+  "preEvolution": "kreti",
+  "behaviour": {"moving": {"walk": {"walkSpeed": 0.65}}}
 }

@@ -10,7 +10,6 @@ import net.minecraft.client.renderer.entity.EntityRendererProvider;
 import net.minecraft.client.renderer.texture.OverlayTexture;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.core.Direction;
-import net.minecraft.world.level.block.NetherPortalBlock;
 import net.minecraft.world.level.block.state.BlockState;
 
 public final class InterworldPortalEntityRenderer extends EntityRenderer<InterworldPortalEntity> {
@@ -25,7 +24,7 @@ public final class InterworldPortalEntityRenderer extends EntityRenderer<Interwo
 		poseStack.pushPose();
 		poseStack.mulPose(Axis.YP.rotationDegrees(entity.getYRot()));
 		BlockState baseState = ModBlocks.INTERWORLD_PORTAL.get().defaultBlockState()
-				.setValue(NetherPortalBlock.AXIS, Direction.Axis.X);
+				.setValue(InterworldPortalBlock.AXIS, Direction.Axis.Z);
 		for (int x = -1; x <= 0; x++) {
 			for (int y = 0; y < 3; y++) {
 				int segment = (2 - y) * 2 + (x + 1);
@@ -43,6 +42,6 @@ public final class InterworldPortalEntityRenderer extends EntityRenderer<Interwo
 
 	@Override
 	public ResourceLocation getTextureLocation(InterworldPortalEntity entity) {
-		return ResourceLocation.fromNamespaceAndPath("vtmon", "textures/block/interworld_wormhole_0.png");
+		return ResourceLocation.fromNamespaceAndPath("vtmon", "textures/block/interworld_portal.png");
 	}
 }

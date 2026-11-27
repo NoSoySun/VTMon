@@ -15,7 +15,48 @@
   "labels": [
     "custom"
   ],
+  "features": [
+    "mega_evolution"
+  ],
+  "forms": [
+    {
+      "name": "Mega",
+      "pokedex": [
+        "cobblemon.species.cretage_mega.desc1",
+        "cobblemon.species.cretage_mega.desc2"
+      ],
+      "labels": [
+        "custom",
+        "mega"
+      ],
+      "aspects": [
+        "mega"
+      ],
+      "abilities": [
+        "galvanize"
+      ],
+      "baseStats": {
+        "hp": 92,
+        "attack": 98,
+        "defence": 83,
+        "special_attack": 155,
+        "special_defence": 93,
+        "speed": 114
+      },
+      "evolutions": [],
+      "dynamaxBlocked": true,
+      "battleOnly": true,
+      "lightingData": {
+        "lightLevel": 15,
+        "liquidGlowMode": "LAND"
+      }
+    }
+  ],
   "aspects": [],
+  "lightingData": {
+    "lightLevel": 15,
+    "liquidGlowMode": "LAND"
+  },
   "abilities": [
     "static",
     "lightningrod",

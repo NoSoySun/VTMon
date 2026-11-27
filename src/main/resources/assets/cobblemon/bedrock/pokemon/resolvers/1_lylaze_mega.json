@@ -1,0 +1,32 @@
+{
+  "species": "cobblemon:lylaze",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["mega"],
+      "poser": "cobblemon:lylaze_mega",
+      "model": "cobblemon:lylaze_mega.geo",
+      "texture": "cobblemon:textures/pokemon/lylaze/lylaze_mega.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/lylaze/lylaze_mega_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": ["shiny", "mega"],
+      "texture": "cobblemon:textures/pokemon/lylaze/lylaze_shiny_mega.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/lylaze/lylaze_shiny_mega_emissive.png",
+          "translucent": true
+        }
+      ]
+    }
+  ]
+}

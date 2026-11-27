@@ -108,7 +108,7 @@
   "cobblemon.ability.corruptedsoul.desc": "ノーマルとゴーストタイプの技をあくタイプに変換し、威嚇とひるみ無効、毒タイプの技を強化する。",
 
   "cobblemon.ability.precise": "精密",
-  "cobblemon.ability.precise.desc": "多段攻撃のヒット数を必ず最大にし、結果としてより大きなダメージを与える。",
+  "cobblemon.ability.precise.desc": "連続技は必ず最大回数命中し、必ず急所に当たる。1回でも攻撃が失敗すると、使用者は混乱する。",
 
   "cobblemon.ability.illusiotype": "幻影タイプ",
   "cobblemon.ability.illusiotype.desc": "チーム内のポケモンの姿とタイプを完全に模倣する。",
@@ -259,6 +259,9 @@
   "cobblemon.species.erien.desc1": "宇宙から来たと推測されている。いつこの星に住み始めたのかは、誰にもわかっていない。",
   "cobblemon.species.erien.desc2": "星や宇宙と特別なつながりを持ち、流星群が起こる時期を予知できるほど感覚が鋭い。",
   "cobblemon.species.erien.desc3": "洞窟をすみかにすることが多いが、森で暮らしている姿も見られる。",
+  "cobblemon.species.debiry.name": "デビリー",
+  "cobblemon.species.debiry.desc1": "小さな体ながら、揺るぎない意志で激流に立ち向かう。いつか自分に定められた進化が待っていると信じている。",
+  "cobblemon.species.debiry.desc2": "勇敢な魚のポケモンとして知られ、小ささをものともせず、自分より強い水の流れに挑み続ける。",
   "cobblemon.ability.zerogravity": "ゼログラビティ",
   "cobblemon.ability.zerogravity.desc": "戦闘に出ると、5ターンの間じゅうりょく状態にする。",
 
@@ -271,16 +274,20 @@
   "cobblemon.species.cretage.name": "クレテージ",
   "cobblemon.species.cretage.desc1": "クレテージは、帯電した髭のような頭部から電気とサイコパワーを放ち、接近戦では強力な相手となる。",
   "cobblemon.species.cretage.desc2": "体の中で電気と思念が共鳴し、雷の一撃と超能力の衝撃を同時に放ち、相手を圧倒する。",
+  "cobblemon.species.cretage_mega.desc1": "メガシンカによって電気とサイコパワーが共鳴し、相手よりも速く思考し反応できる。",
+  "cobblemon.species.cretage_mega.desc2": "二つの力を頭の飾りに集中させると、相手をひるませる波動を放ち、念力で打ちのめす。",
   "cobblemon.species.brawlony.name": "ブロウロニー",
   "cobblemon.species.brawlony.desc1": "ブロウロニーは電気エネルギーを強力な格闘技に変換する。戦闘態勢に入ると頭のトサカが激しく輝く。",
   "cobblemon.species.brawlony.desc2": "ブロウロニーは電撃を帯びた一撃で岩を砕くことができると言われている。その闘志は決して揺るがない。",
 
-"cobblemon.species.chiboo.name": "チブー",
-"cobblemon.species.chiboo.desc1": "悲しげな遠吠えと落ち着かない眼差しで夜をさまよう幽霊のような犬。",
-"cobblemon.species.chiboo.desc2": "その霊体はろうそくの煙のように揺らめき、迷った旅人の匂いをたどって安全な場所へと導くと言われている。",
-"cobblemon.species.pookyuubi.name": "ポキュウビー",
-"cobblemon.species.pookyuubi.desc1": "成長すると、その霊体は九本の尾を持つ狐の姿になり、毛並みは今もろうそくの煙のように揺らめいている。",
-"cobblemon.species.pookyuubi.desc2": "迷った旅人の匂いを追う習性は変わらないが、今では光る尾で安全な道を照らし、さまよう霊を寄せつけない。",
+  "cobblemon.species.brawlony_mega.desc1": "メガシンカのエネルギーでトサカが過充電され、電気が拳に集まり、一撃の威力が大きく高まる。",
+  "cobblemon.species.brawlony_mega.desc2": "電気をまとった拳の轟音は遠くまで響き、最初の一撃に耐えられる相手はほとんどいない。",
+  "cobblemon.species.chiboo.name": "チブー",
+  "cobblemon.species.chiboo.desc1": "悲しげな遠吠えと落ち着かない眼差しで夜をさまよう幽霊のような犬。",
+  "cobblemon.species.chiboo.desc2": "その霊体はろうそくの煙のように揺らめき、迷った旅人の匂いをたどって安全な場所へと導くと言われている。",
+  "cobblemon.species.pookyuubi.name": "ポキュウビー",
+  "cobblemon.species.pookyuubi.desc1": "成長すると、その霊体は九本の尾を持つ狐の姿になり、毛並みは今もろうそくの煙のように揺らめいている。",
+  "cobblemon.species.pookyuubi.desc2": "迷った旅人の匂いを追う習性は変わらないが、今では光る尾で安全な道を照らし、さまよう霊を寄せつけない。",
   "cobblemon.species.meibloom.name": "メイブルーム",
   "cobblemon.species.meibloom.desc1": "庭では普通の若芽に見えるが、葉の間に結んだ緑のリボンが目印。",
   "cobblemon.species.meibloom.desc2": "庭の外の世界に興味津々で、曲がった茎で作った弓を使い、小さな種を的に当てる練習をしている。",
@@ -345,6 +352,17 @@
   "cobblemon.species.nenevamp_mega.desc2": "頭上に伸びる冠が吸血鬼の力を限界以上に引き上げる。トレーナーの生命力さえ吸い取ることがある。",
 
   "cobblemon.species.sunther_mega.desc1": "メガシンカのエネルギーが、復元された遺伝子の中に隠されていた力を解き放つ。",
-  "cobblemon.species.sunther_mega.desc2": "その力は、元のトレーナーの魂が宿していた潜在能力だったと言われている。"
+  "cobblemon.species.sunther_mega.desc2": "その力は、元のトレーナーの魂が宿していた潜在能力だったと言われている。",
+  "cobblemon.species.sunther.name": "Sunther",
+  "cobblemon.species.sunther.desc1": "Suntherは、古代の伝説のトレーナーの安定したDNAを用いた化石復元実験から生まれた。その並外れた力は、あらゆるタイプを支配できるほどだといわれている。",
+  "cobblemon.species.sunther.desc2": "Suntherの中に眠るDNAは、非常に強い正義感を呼び覚ました。危険にさらされた者を守るためなら、戦いで命を捧げることもいとわない。",
+  "cobblemon.species.sunther.desc3": "ひとつの思念で世界を創造し、破壊する力を持つといわれ、その力の本当の起源には謎が残されている。",
+  "cobblemon.move.emeraldwyrmslash": "輝くエメラルド",
+  "cobblemon.move.emeraldwyrmslash.desc": "「輝くエメラルド」は威力150のドラゴンタイプの技で、18タイプすべての相性を組み合わせる。必ず急所に当たり、防御側の能力上昇、「まもる」、「みがわり」を無視し、与えたダメージの75%を吸収する。相手の特防が防御より低ければ特殊技、防御が低ければ物理技となり、同値なら物理技となる。使用者の攻撃と特攻を1段階上げる。",
+  "cobblemon.ability.eternalflame": "永遠の炎",
+  "cobblemon.ability.eternalflame.desc": "自分にかかる能力変化をすべて反転する。ほのおタイプの技を受けると吸収し、最大HPの25%を回復してほのお技の威力を50%上げる。ほのお技はゴーストタイプの相性も適用され、使用者がゴーストタイプならSTABがさらに強化される。",
+  "cobblemon.ability.absoluteprecision": "絶対精度",
+  "cobblemon.ability.absoluteprecision.desc": "連続技は必ず最大回数命中し、急所に当たる。一部の単発技は3回攻撃になり、追加の攻撃は威力が20%になるが必ず急所に当たる。",
+  "cobblemon.ability.imperialpresence": "帝王の威圧",
+  "cobblemon.ability.imperialpresence.desc": "登場時、相手の攻撃と特攻を1段階下げ、始まりの海を発生させる。この強い雨は通常の天候で上書きできず、相手の優先度がプラスの技を妨げることがある。"
 }
-

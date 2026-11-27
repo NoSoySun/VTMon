@@ -18,7 +18,8 @@
   },
   "behaviour": {
     "moving": {
-      "canLook": true
+      "canLook": true,
+      "walk": {"walkSpeed": 0.65}
     }
   },
   "catchRate": 75,
@@ -37,7 +38,8 @@
           "SKILL": "55-80",
           "SPEED": "55-85",
           "STAMINA": "45-70"
-        }
+        },
+        "speed": "Math.clamp(q.entity.velocity.horizontal_magnitude + 0.33, 0, 1)"
       }
     },
     "seats": [
@@ -276,7 +278,7 @@
     "tm:worryseed",
     "tm:xscissor",
     "tm:zenheadbutt",
-    "tutor:bouce",
+    "tutor:bounce",
     "tutor:bulldoze",
     "tutor:calmmind",
     "tutor:chargebeam",

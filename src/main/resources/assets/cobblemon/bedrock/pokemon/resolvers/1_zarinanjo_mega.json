@@ -1,0 +1,18 @@
+{
+  "species": "cobblemon:zarinanjo",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["mega"],
+      "poser": "cobblemon:zarinanjo_mega",
+      "model": "cobblemon:zarinanjo_mega.geo",
+      "texture": "cobblemon:textures/pokemon/zarinanjo/zarinanjo_mega.png",
+      "layers": []
+    },
+    {
+      "aspects": ["shiny", "mega"],
+      "texture": "cobblemon:textures/pokemon/zarinanjo/zarinanjo_shiny_mega.png",
+      "layers": []
+    }
+  ]
+}

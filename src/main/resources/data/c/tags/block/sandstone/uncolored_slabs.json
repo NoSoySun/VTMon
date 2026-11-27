@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "vtmon:distorted_sandstone_slab",
+    "vtmon:cut_distorted_sandstone_slab",
+    "vtmon:smooth_distorted_sandstone_slab"
+  ]
+}

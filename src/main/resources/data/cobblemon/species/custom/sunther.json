@@ -12,10 +12,10 @@
   ],
   "baseStats": {
     "hp": 120,
-    "attack": 140,
-    "defence": 110,
-    "special_attack": 140,
-    "special_defence": 110,
+    "attack": 150,
+    "defence": 100,
+    "special_attack": 150,
+    "special_defence": 100,
     "speed": 100
   },
   "behaviour": {
@@ -47,10 +47,10 @@
       ],
       "baseStats": {
         "hp": 120,
-        "attack": 170,
-        "defence": 120,
-        "special_attack": 170,
-        "special_defence": 120,
+        "attack": 180,
+        "defence": 110,
+        "special_attack": 180,
+        "special_defence": 110,
         "speed": 120
       },
       "behaviour": {
@@ -84,7 +84,6 @@
     "1:shadowclaw",
     "1:dragonclaw",
     "1:emeraldslash",
-    "1:emeraldwyrmslash",
     "1:fairywind",
     "1:gust",
     "1:emeraldflame",

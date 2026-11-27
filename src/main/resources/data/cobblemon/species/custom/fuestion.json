@@ -56,7 +56,8 @@
           "SKILL": "20-55",
           "SPEED": "25-55",
           "STAMINA": "20-55"
-        }
+        },
+        "speed": "Math.clamp(q.entity.velocity.horizontal_magnitude + 0.33, 0, 1)"
       }
     },
     "seats": [
@@ -156,8 +157,7 @@
       "stepHeight": 1.661132813,
       "fly": {
         "canFly": true,
-        "flySpeedHorizontal": 0.6
-      },
+        "flySpeedHorizontal": 0.75},
       "walk": {
         "canWalk": false,
         "avoidsLand": true
@@ -211,7 +211,7 @@
     "35:nastyplot",
     "38:psyshock",
     "41:storedpower",
-    "44:futurevision",
+    "44:futuresight",
     "47:partingshot",
     "50:expandingforce",
     "53:psychicnoise",
@@ -244,7 +244,7 @@
     "tm:psychocut",
     "tm:expandingforce",
     "tm:storedpower",
-    "tm:futurevision",
+    "tm:futuresight",
     "tm:imprison",
     "tm:nightshade",
     "tm:hex",

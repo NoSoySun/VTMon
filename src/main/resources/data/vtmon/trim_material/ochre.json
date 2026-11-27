@@ -1,0 +1,9 @@
+{
+  "asset_name": "ochre",
+  "description": {
+    "color": "#D27D29",
+    "translate": "trim_material.vtmon.ochre"
+  },
+  "ingredient": "vtmon:ochre",
+  "item_model_index": 1.1
+}

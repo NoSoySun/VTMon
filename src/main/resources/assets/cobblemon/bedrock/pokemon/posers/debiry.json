@@ -1,0 +1,41 @@
+{
+  "portraitScale": 1.0,
+  "portraitTranslation": [0, 0.35, 0],
+  "profileScale": 0.8,
+  "profileTranslation": [0, 0.3, 0],
+  "rootBone": "body",
+  "animations": {
+    "cry": "q.bedrock_stateful('debiry', 'cry')"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": [
+        "q.look('segment1')",
+        "q.bedrock('debiry', 'water_idle')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('debiry', 'cry')"
+      }
+    },
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE", "FLOAT"],
+      "isBattle": false,
+      "animations": [
+        "q.look('segment1')",
+        "q.bedrock('debiry', 'water_idle')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_stateful('debiry', 'cry')"
+      }
+    },
+    "swimming": {
+      "poseTypes": ["SWIM", "WALK"],
+      "animations": [
+        "q.look('segment1')",
+        "q.bedrock('debiry', 'water_swim')"
+      ]
+    }
+  }
+}

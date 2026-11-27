@@ -40,7 +40,7 @@
 				},
 				"marigueya2": {
 					"position": [4.01334, 6.47249, -4],
-					"scale": 0.46875
+					"scale": "math.random(0.46875/1.5,0.46875/1.4625)"
 				},
 				"arm_left": {
 					"rotation": {
@@ -66,10 +66,11 @@
 				},
 				"marigueya": {
 					"position": [0, 0, -6],
-					"scale": 0.46875
+					"scale": "math.random(0.46875/1.5,0.46875/1.4625)"
 				}
 			}
-		},"animation.zarinanjo.battle_idle": {
+		},
+		"animation.zarinanjo.battle_idle": {
 			"loop": true,
 			"animation_length": 8,
 			"bones": {

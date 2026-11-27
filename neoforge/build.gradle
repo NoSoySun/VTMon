@@ -18,6 +18,7 @@ base {
 sourceSets {
 	main {
 		java.srcDir neoForgeJavaDir
+		java.srcDir rootProject.layout.projectDirectory.dir('src/main/java')
 		resources {
 			srcDir sharedResourcesDir
 			srcDir neoForgeResourcesDir

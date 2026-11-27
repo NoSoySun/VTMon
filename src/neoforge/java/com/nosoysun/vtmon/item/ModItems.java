@@ -38,6 +38,19 @@ import java.util.function.Supplier;
 public class ModItems {
 	public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(VTMon.MOD_ID);
 
+	public static final DeferredItem<Item> OCHRE = ITEMS.register(
+			"ochre",
+			() -> new Item(new Item.Properties())
+	);
+	public static final DeferredItem<BlockItem> IRON_CLAY = ITEMS.register(
+			"iron_clay",
+			() -> new BlockItem(ModBlocks.IRON_CLAY.get(), new Item.Properties())
+	);
+	public static final DeferredItem<BlockItem> OCHRE_BLOCK = ITEMS.register(
+			"ochre_block",
+			() -> new BlockItem(ModBlocks.OCHRE_BLOCK.get(), new Item.Properties())
+	);
+
 	public static final DeferredItem<BlockItem> DISTORTED_SAND = ITEMS.register(
 			"distorted_sand",
 			() -> new BlockItem(ModBlocks.DISTORTED_SAND.get(), new Item.Properties())
@@ -225,6 +238,17 @@ public class ModItems {
 			}
 	);
 
+	public static final DeferredItem<Item> KEIRIDOL_SILK = registerItem(
+			"keiridol_silk",
+			() -> new Item(new Item.Properties()){
+				@Override
+				public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
+					tooltip.add(Component.translatable("tooltip.vtmon.keiridol_silk.tooltip"));
+					super.appendHoverText(stack, context, tooltip, flag);
+				}
+			}
+	);
+
 	public static final DeferredItem<Item> KRETSUNITE = registerItem(
 			"kretsunite",
 			() -> new Item(new Item.Properties()
@@ -326,6 +350,68 @@ public class ModItems {
 			}
 	);
 
+	public static final DeferredItem<Item> BRAWLONITE = registerItem(
+			"brawlonite",
+			() -> new Item(new Item.Properties()
+					.rarity(Rarity.UNCOMMON)
+					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
+					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
+							ResourceLocation.fromNamespaceAndPath("vtmon", "brawlonite"))
+			) {
+				@Override
+				public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
+					tooltip.add(Component.translatable("tooltip.vtmon.brawlonite.tooltip"));
+					super.appendHoverText(stack, context, tooltip, flag);
+				}
+			}
+	);
+
+	public static final DeferredItem<Item> CRETAGITE = registerItem(
+			"cretagite",
+			() -> new Item(new Item.Properties()
+					.rarity(Rarity.UNCOMMON)
+					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
+					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
+							ResourceLocation.fromNamespaceAndPath("vtmon", "cretagite"))
+			) {
+				@Override
+				public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
+					tooltip.add(Component.translatable("tooltip.vtmon.cretagite.tooltip"));
+					super.appendHoverText(stack, context, tooltip, flag);
+				}
+			}
+	);
+
+	public static final DeferredItem<Item> LYLAZITE = registerItem(
+			"lylazite",
+			() -> new Item(new Item.Properties()
+					.rarity(Rarity.UNCOMMON)
+					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
+					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
+							ResourceLocation.fromNamespaceAndPath("vtmon", "lylazite"))
+			)
+	);
+
+	public static final DeferredItem<Item> ZARINANJITE = registerItem(
+			"zarinanjite",
+			() -> new Item(new Item.Properties()
+					.rarity(Rarity.UNCOMMON)
+					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
+					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
+							ResourceLocation.fromNamespaceAndPath("vtmon", "zarinanjite"))
+			)
+	);
+
+	public static final DeferredItem<Item> KURPERORITE = registerItem(
+			"kurperorite",
+			() -> new Item(new Item.Properties()
+					.rarity(Rarity.UNCOMMON)
+					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
+					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
+							ResourceLocation.fromNamespaceAndPath("vtmon", "kurperorite"))
+			)
+	);
+
 	public static final DeferredItem<Item> MEIKIUM_Z = registerItem(
 			"meikium_z",
 			() -> new Item(new Item.Properties()
@@ -373,6 +459,8 @@ public class ModItems {
 					ArmorItem.Type.LEGGINGS,
 					new Item.Properties().rarity(Rarity.EPIC).durability(ArmorItem.Type.LEGGINGS.getDurability(35)))
 	);
+
+	public static final DeferredItem<Item> KEIRIDOL_SKIRT = registerKeiridolSkirtIfAvailable();
 
 	public static final DeferredItem<Item> EMERALD_BOOTS = registerItem(
 			"emerald_boots",
@@ -497,12 +585,26 @@ public class ModItems {
 				"emerald_knife",
 				() -> new SwordItem(ModToolMaterials.EMERALD, new Item.Properties()
 						.rarity(Rarity.RARE)
-						.attributes(SwordItem.createAttributes(ModToolMaterials.EMERALD, 1, 2.0F))) {
+						.attributes(SwordItem.createAttributes(ModToolMaterials.EMERALD, 3, 1.2F))) {
 					@Override
 					public boolean canPerformAction(ItemStack stack, ItemAbility itemAbility) {
 						return EMERALD_KNIFE_ABILITIES.contains(itemAbility) || super.canPerformAction(stack, itemAbility);
 					}
 				}
+		);
+	}
+
+	private static DeferredItem<Item> registerKeiridolSkirtIfAvailable() {
+		if (!ModList.get().isLoaded("cobblemonarmory")) {
+			return null;
+		}
+
+		return registerItem(
+				"keiridol_skirt",
+				() -> new ArmorItem(ModArmorMaterials.KEIRIDOL_SILK_ARMOR_MATERIAL,
+						ArmorItem.Type.LEGGINGS,
+						new Item.Properties().rarity(Rarity.EPIC)
+								.durability(ArmorItem.Type.LEGGINGS.getDurability(35)))
 		);
 	}
 
@@ -621,6 +723,7 @@ public class ModItems {
 			event.accept(EMERALD_HELMET.get());
 			event.accept(EMERALD_CHESTPLATE.get());
 			event.accept(EMERALD_LEGGINGS.get());
+			if (KEIRIDOL_SKIRT != null) event.accept(KEIRIDOL_SKIRT.get());
 			event.accept(EMERALD_BOOTS.get());
 		}
 	}

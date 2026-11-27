@@ -25,31 +25,6 @@ public final class InterworldTravelState extends PersistentState {
 		return overworld.getPersistentStateManager().getOrCreate(TYPE, KEY);
 	}
 
-	public boolean hasTrip(UUID playerId) {
-		PlayerRecord record = players.get(playerId);
-		return record != null && record.enteredAt >= 0;
-	}
-
-	public long getEnteredAt(UUID playerId) {
-		PlayerRecord record = players.get(playerId);
-		return record == null ? -1 : record.enteredAt;
-	}
-
-	public void beginTrip(UUID playerId, long gameTime) {
-		PlayerRecord record = players.computeIfAbsent(playerId, ignored -> new PlayerRecord());
-		record.enteredAt = gameTime;
-		markDirty();
-	}
-
-	public void clearTrip(UUID playerId) {
-		PlayerRecord record = players.get(playerId);
-		if (record != null && record.enteredAt >= 0) {
-			record.enteredAt = -1;
-			removeIfEmpty(playerId, record);
-			markDirty();
-		}
-	}
-
 	public boolean hasOverworldRespawn(UUID playerId) {
 		PlayerRecord record = players.get(playerId);
 		return record != null && record.hasOverworldRespawn;
@@ -91,8 +66,10 @@ public final class InterworldTravelState extends PersistentState {
 		NbtCompound serializedPlayers = new NbtCompound();
 		for (Map.Entry<UUID, PlayerRecord> entry : players.entrySet()) {
 			PlayerRecord record = entry.getValue();
+			if (!record.hasOverworldRespawn) {
+				continue;
+			}
 			NbtCompound playerNbt = new NbtCompound();
-			playerNbt.putLong("entered_at", record.enteredAt);
 			playerNbt.putBoolean("has_overworld_respawn", record.hasOverworldRespawn);
 			if (record.hasOverworldRespawn) {
 				playerNbt.putInt("spawn_x", record.spawnX);
@@ -114,7 +91,6 @@ public final class InterworldTravelState extends PersistentState {
 				UUID playerId = UUID.fromString(key);
 				NbtCompound playerNbt = serializedPlayers.getCompound(key);
 				PlayerRecord record = new PlayerRecord();
-				record.enteredAt = playerNbt.getLong("entered_at");
 				record.hasOverworldRespawn = playerNbt.getBoolean("has_overworld_respawn");
 				if (record.hasOverworldRespawn) {
 					record.spawnX = playerNbt.getInt("spawn_x");
@@ -122,7 +98,7 @@ public final class InterworldTravelState extends PersistentState {
 					record.spawnZ = playerNbt.getInt("spawn_z");
 					record.spawnAngle = playerNbt.getFloat("spawn_angle");
 				}
-				if (record.enteredAt >= 0 || record.hasOverworldRespawn) {
+				if (record.hasOverworldRespawn) {
 					state.players.put(playerId, record);
 				}
 			} catch (IllegalArgumentException ignored) {
@@ -133,13 +109,12 @@ public final class InterworldTravelState extends PersistentState {
 	}
 
 	private void removeIfEmpty(UUID playerId, PlayerRecord record) {
-		if (record.enteredAt < 0 && !record.hasOverworldRespawn) {
+		if (!record.hasOverworldRespawn) {
 			players.remove(playerId);
 		}
 	}
 
 	private static final class PlayerRecord {
-		private long enteredAt = -1;
 		private boolean hasOverworldRespawn;
 		private int spawnX;
 		private int spawnY;

@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "vtmon:distorted_netherrack_brick_slab",
+    "vtmon:distorted_sandstone_slab",
+    "vtmon:cut_distorted_sandstone_slab",
+    "vtmon:smooth_distorted_sandstone_slab",
+    "vtmon:withered_mud_brick_slab",
+    "vtmon:corroded_stone_brick_slab",
+    "vtmon:polished_corroded_stone_slab",
+    "vtmon:polished_distorted_basalt_slab",
+    "vtmon:smooth_distorted_basalt_slab"
+  ]
+}

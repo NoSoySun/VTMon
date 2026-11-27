@@ -11,16 +11,14 @@
     "cobblemon.species.lylaze.desc1",
     "cobblemon.species.lylaze.desc2"
   ],
-  "labels": [
-    "custom",
-    "starter"
-  ],
+  "labels": ["custom", "starter"],
+  "features": ["mega_evolution"],
   "aspects": [],
   "lightingData": {
     "lightLevel": 15,
     "liquidGlowMode": "LAND"
   },
- "riding": {
+  "riding": {
     "behaviours": {
       "AIR": {
         "key": "cobblemon:air/hover",
@@ -53,7 +51,8 @@
           "SKILL": "82-120",
           "SPEED": "60-100",
           "STAMINA": "40-200"
-        }
+        },
+        "speed": "Math.clamp(q.entity.velocity.horizontal_magnitude + 0.33, 0, 1)"
       }
     },
     "seats": [
@@ -71,9 +70,7 @@
               "y": -1.6152971,
               "z": 0.35461712
             },
-            "poseTypes": [
-              "STAND"
-            ]
+            "poseTypes": ["STAND"]
           },
           {
             "offset": {
@@ -81,9 +78,7 @@
               "y": -1.7203209,
               "z": 0.12983066
             },
-            "poseTypes": [
-              "WALK"
-            ]
+            "poseTypes": ["WALK"]
           },
           {
             "offset": {
@@ -91,9 +86,7 @@
               "y": -2.4511793,
               "z": 0.10381147
             },
-            "poseTypes": [
-              "HOVER"
-            ]
+            "poseTypes": ["HOVER"]
           },
           {
             "offset": {
@@ -101,9 +94,7 @@
               "y": -1.6152971,
               "z": 0.35461712
             },
-            "poseTypes": [
-              "FLY"
-            ]
+            "poseTypes": ["FLY"]
           },
           {
             "offset": {
@@ -111,9 +102,7 @@
               "y": -0.7674751,
               "z": -0.27694723
             },
-            "poseTypes": [
-              "FLOAT"
-            ]
+            "poseTypes": ["FLOAT"]
           },
           {
             "offset": {
@@ -121,9 +110,7 @@
               "y": -1.7203209,
               "z": 0.12983066
             },
-            "poseTypes": [
-              "SWIM"
-            ]
+            "poseTypes": ["SWIM"]
           },
           {
             "offset": {
@@ -131,24 +118,17 @@
               "y": -1.6152971,
               "z": 0.35461712
             },
-            "poseTypes": [
-              "GLIDE"
-            ]
+            "poseTypes": ["GLIDE"]
           }
         ]
       }
     ]
-  },      
-  "abilities": [
-    "blaze",
-    "h:flashfire"
-  ],
-  "eggGroups": [
-    "field"
-  ],
+  },
+  "abilities": ["blaze", "h:flashfire"],
+  "eggGroups": ["field"],
   "baseStats": {
     "hp": 75,
-    "attack": 85,
+    "attack": 115,
     "defence": 75,
     "special_attack": 120,
     "special_defence": 85,
@@ -168,6 +148,23 @@
   "eggCycles": 20,
   "baseFriendship": 50,
   "forms": [
+    {
+      "name": "Mega",
+      "labels": ["custom", "mega"],
+      "aspects": ["mega"],
+      "abilities": ["eternalflame"],
+      "evolutions": [],
+      "dynamaxBlocked": true,
+      "battleOnly": true,
+      "baseStats": {
+        "hp": 75,
+        "attack": 145,
+        "defence": 80,
+        "special_attack": 145,
+        "special_defence": 90,
+        "speed": 110
+      }
+    },
     {
       "name": "Gmax",
       "height": 210,
@@ -196,11 +193,9 @@
       "wanderSpeed": 1.875,
       "fly": {
         "canFly": true,
-        "flySpeedHorizontal": 0.5625
-      },
+        "flySpeedHorizontal": 0.75},
       "walk": {
-        "walkSpeed": 0.525
-      },
+        "walkSpeed": 0.65},
       "swim": {
         "avoidsWater": true,
         "canSwimInLava": true,

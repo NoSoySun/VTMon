@@ -205,7 +205,8 @@
         },
         "moving": {
             "fly": {
-                "canFly": true
+                "canFly": true,
+              "flySpeedHorizontal": 0.75
             },
             "swim": {
                 "avoidsWater": true
@@ -267,7 +268,6 @@
         "egg:trick",
         "egg:embargo",
         "egg:thief",
-        "egg:draconiccurse",
         "egg:fairywind",
         "egg:disarmingvoice",
         "tm:protect",

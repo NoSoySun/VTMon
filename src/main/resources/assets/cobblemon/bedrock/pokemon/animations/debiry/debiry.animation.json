@@ -1,0 +1,79 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.debiry.water_idle": {
+			"loop": true,
+			"bones": {
+				"segment4": {
+					"rotation": [0, "-2.5*math.sin(q.anim_time*90*(2*(1+math.cos(q.anim_time)))-40)*8", 0]
+				},
+				"segment5": {
+					"rotation": [0, "-2.5*math.sin(q.anim_time*90*(2*(1+math.cos(q.anim_time)))-40)*8", 0]
+				},
+				"tail": {
+					"rotation": [0, "-2.5*math.sin(q.anim_time*90*(2*(1+math.cos(q.anim_time)))-40)*8", 0]
+				},
+				"left_fin": {
+					"rotation": [0, "-5*math.sin(q.anim_time*90*(2*(1+math.cos(q.anim_time)))-40)*8", 0]
+				},
+				"right_fin": {
+					"rotation": [0, "5*math.sin(q.anim_time*90*(2*(1+math.cos(q.anim_time)))-40)*8", 0]
+				}
+			}
+		},
+		"animation.debiry.water_swim": {
+			"loop": true,
+			"bones": {
+				"body": {
+					"rotation": ["-2.5*math.sin(q.anim_time*90*(2+(1-math.cos(q.anim_time)))-40)*8", 0, 0],
+					"position": [0, 0, "math.sin(q.anim_time*90*(2*(1+math.cos(q.anim_time)))-40)*8"]
+				},
+				"segment4": {
+					"rotation": [0, "-2.5*math.sin(q.anim_time*90*(2*(1+math.cos(q.anim_time)))-40)*8", 0]
+				},
+				"segment5": {
+					"rotation": [0, "-2.5*math.sin(q.anim_time*90*(2*(1+math.cos(q.anim_time)))-40)*8", 0]
+				},
+				"tail": {
+					"rotation": [0, "-2.5*math.sin(q.anim_time*90*(2*(1+math.cos(q.anim_time)))-40)*8", 0]
+				},
+				"left_fin": {
+					"rotation": [0, "-2.5*math.sin(q.anim_time*90*(2*(1+math.cos(q.anim_time)))-40)*8", 0]
+				},
+				"right_fin": {
+					"rotation": [0, "2.5*math.sin(q.anim_time*90*(2*(1+math.cos(q.anim_time)))-40)*8", 0]
+				}
+			}
+		},
+		"animation.debiry.cry": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 0.625,
+			"bones": {
+				"body": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.2917": [-180, 0, 0],
+						"0.625": [-360, 0, 0]
+					},
+					"position": {
+						"0.0": ["-(1+q.anim_time)*math.sin(90*(1+q.anim_time)*2-45)", 1, "(1+q.anim_time)*math.cos(90*(1+q.anim_time)*2-45)"],
+						"0.2917": ["-(1+q.anim_time)*math.sin(90*(1+q.anim_time)*2-45)", 10, "(1+q.anim_time)*math.cos(90*(1+q.anim_time)*2-45)"],
+						"0.625": ["-(1+q.anim_time)*math.sin(90*(1+q.anim_time)*2-45)", 1, "(1+q.anim_time)*math.cos(90*(1+q.anim_time)*2-45)"]
+					}
+				},
+				"mouth": {
+					"position": {
+						"0.0": [0, 0, -0.75],
+						"0.5833": [0, 0, -0.75],
+						"0.625": [0, 0, 0]
+					}
+				}
+			},
+			"sound_effects": {
+				"0.0": {
+					"effect": "pokemon.debiry.cry"
+				}
+			}
+		}
+	}
+}

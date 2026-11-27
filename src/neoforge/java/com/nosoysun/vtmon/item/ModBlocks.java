@@ -1,6 +1,7 @@
 package com.nosoysun.vtmon.item;
 
 import com.nosoysun.vtmon.VTMon;
+import com.nosoysun.vtmon.world.InterworldFrameBlock;
 import com.nosoysun.vtmon.world.InterworldPortalBlock;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.Blocks;
@@ -208,7 +209,18 @@ public final class ModBlocks {
 			"interworld_portal",
 			() -> new InterworldPortalBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.YELLOW_STAINED_GLASS)
 					.noOcclusion()
+					.lightLevel(state -> 10)
 					.strength(-1.0F))
+	);
+	public static final DeferredBlock<Block> IRON_CLAY = BLOCKS.register(
+			"iron_clay",
+			() -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.CLAY))
+	);
+	public static final DeferredBlock<Block> OCHRE_BLOCK = BLOCKS.register(
+			"ochre_block",
+			() -> new InterworldFrameBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.CLAY)
+					.strength(18.53F, 402.2F)
+					.requiresCorrectToolForDrops())
 	);
 
 	private ModBlocks() {

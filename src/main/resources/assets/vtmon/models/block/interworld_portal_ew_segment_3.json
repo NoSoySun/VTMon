@@ -4,13 +4,12 @@
 	"parent": "vtmon:block/interworld_portal_ew",
 	"ambientocclusion": false,
 	"textures": {
-		"particle": "vtmon:block/interworld_wormhole_3",
-		"portal": "vtmon:block/interworld_wormhole_3"
+		"particle": "vtmon:block/interworld_portal",
+		"portal": "vtmon:block/interworld_portal"
 	},
 	"elements": [
 		{
-			"from": [7, 0, 0],
-			"to": [9, 16, 16],
+			"from": [0, 0, 0], "to": [16, 16, 16],
 			"faces": {
 				"east": {"uv": [0, 0, 16, 16], "texture": "#portal"},
 				"west": {"uv": [16, 0, 0, 16], "texture": "#portal"}

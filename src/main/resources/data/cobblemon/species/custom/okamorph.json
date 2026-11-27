@@ -31,7 +31,8 @@
           "SKILL": "70-80",
           "SPEED": "40-90",
           "STAMINA": "60-90"
-        }
+        },
+        "speed": "Math.clamp(q.entity.velocity.horizontal_magnitude + 0.33, 0, 1)"
       }
     },
     "seats": [
@@ -162,8 +163,7 @@
       "wanderChance": 75,
       "wanderSpeed": 1.875,
       "walk": {
-        "walkSpeed": 0.525
-      }
+        "walkSpeed": 0.65}
     },
     "combat": {
       "willDefendSelf": true,

@@ -1,0 +1,52 @@
+{
+  "enabled": true,
+  "neededInstalledMods": [],
+  "neededUninstalledMods": [],
+  "spawns": [
+    {
+      "id": "debiry-freshwater",
+      "pokemon": "debiry",
+      "presets": ["water"],
+      "type": "pokemon",
+      "context": "submerged",
+      "bucket": "uncommon",
+      "level": "5-18",
+      "weight": 3.0,
+      "condition": {
+        "canSeeSky": true,
+        "biomes": ["#cobblemon:is_freshwater", "#minecraft:is_river"]
+      }
+    },
+    {
+      "id": "debiry-ocean",
+      "pokemon": "debiry",
+      "presets": ["water"],
+      "type": "pokemon",
+      "context": "submerged",
+      "bucket": "rare",
+      "level": "8-20",
+      "weight": 0.8,
+      "condition": {
+        "canSeeSky": true,
+        "biomes": ["#cobblemon:is_ocean"]
+      }
+    },
+    {
+      "id": "debiry-fishing",
+      "pokemon": "debiry",
+      "presets": ["water"],
+      "type": "pokemon",
+      "context": "fishing",
+      "bucket": "uncommon",
+      "level": "5-18",
+      "weight": 1.5,
+      "condition": {
+        "biomes": [
+          "#cobblemon:is_freshwater",
+          "#cobblemon:is_ocean",
+          "#minecraft:is_river"
+        ]
+      }
+    }
+  ]
+}

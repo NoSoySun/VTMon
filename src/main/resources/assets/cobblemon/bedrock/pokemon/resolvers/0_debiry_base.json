@@ -1,0 +1,18 @@
+{
+  "species": "cobblemon:debiry",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:debiry",
+      "model": "cobblemon:debiry.geo",
+      "texture": "cobblemon:textures/pokemon/debiry/debiry.png",
+      "layers": []
+    },
+    {
+      "aspects": ["shiny"],
+      "texture": "cobblemon:textures/pokemon/debiry/debiry_shiny.png",
+      "layers": []
+    }
+  ]
+}

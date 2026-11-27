@@ -1,5 +1,9 @@
 {
   "values": [
-    "vtmon:emerald_leggings"
+    "vtmon:emerald_leggings",
+    {
+      "id": "vtmon:keiridol_skirt",
+      "required": false
+    }
   ]
 }

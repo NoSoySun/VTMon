@@ -55,7 +55,8 @@
           "SKILL": "82-120",
           "SPEED": "60-100",
           "STAMINA": "40-200"
-        }
+        },
+        "speed": "Math.clamp(q.entity.velocity.horizontal_magnitude + 0.33, 0, 1)"
       }
     },
     "seats": [
@@ -146,8 +147,8 @@
       "canLook": true,
       "fly": {
         "canFly": true,
-        "flySpeedHorizontal": 0.5625
-      }
+        "flySpeedHorizontal": 0.75},
+      "walk": {"walkSpeed": 0.65}
     },
     "entityInteract": {
       "avoidedByPhantom": true

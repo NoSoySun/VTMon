@@ -113,7 +113,8 @@
                     "SKILL": "45-75",
                     "SPEED": "35-75",
                     "STAMINA": "15-30"
-                }
+                },
+              "speed": "Math.clamp(q.entity.velocity.horizontal_magnitude + 0.33, 0, 1)"
             }
         },
         "seats": [
@@ -228,11 +229,13 @@
         },
         "moving": {
             "fly": {
-                "canFly": true
+                "canFly": true,
+              "flySpeedHorizontal": 0.75
             },
             "swim": {
                 "avoidsWater": true
-            }
+            },
+          "walk": {"walkSpeed": 0.65}
         },
         "resting": {
             "drowsyChance": 0.0014,
@@ -282,7 +285,6 @@
         "egg:trick",
         "egg:embargo",
         "egg:thief",
-        "egg:draconiccurse",
         "egg:fairywind",
         "tm:protect",
         "tm:rest",
@@ -319,7 +321,7 @@
                 "cobblemon.species.nenevamp_mega.desc1",
                 "cobblemon.species.nenevamp_mega.desc2"
             ],
-            "primaryType": "fairy",
+            "secondaryType": "fairy",
             "labels": ["custom", "mega"],
             "aspects": ["mega"],
             "abilities": ["bloodsucker", "h:bloodsucker"],

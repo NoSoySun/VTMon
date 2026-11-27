@@ -1,0 +1,18 @@
+{
+  "species": "cobblemon:kurperor",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["mega"],
+      "poser": "cobblemon:kurperor",
+      "model": "cobblemon:kurperor_mega.geo",
+      "texture": "cobblemon:textures/pokemon/kurperor/kurperor_mega.png",
+      "layers": []
+    },
+    {
+      "aspects": ["shiny", "mega"],
+      "texture": "cobblemon:textures/pokemon/kurperor/kurperor_shiny_mega.png",
+      "layers": []
+    }
+  ]
+}

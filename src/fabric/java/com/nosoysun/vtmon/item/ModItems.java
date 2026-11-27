@@ -79,6 +79,17 @@ public class ModItems {
             }
     );
 
+    public static final Item KEIRIDOL_SILK = registerItem(
+            "keiridol_silk",
+            new Item(new Item.Settings().rarity(Rarity.UNCOMMON)) {
+                @Override
+                public void appendTooltip(ItemStack stack, TooltipContext context, List<Text> tooltip, TooltipType type) {
+                    tooltip.add(Text.translatable("tooltip.vtmon.keiridol_silk.tooltip"));
+                    super.appendTooltip(stack, context, tooltip, type);
+                }
+            }
+    );
+
     public static final Item KRETSUNITE = registerItem(
             "kretsunite",
             new Item(new Item.Settings()
@@ -174,6 +185,83 @@ public class ModItems {
             }
     );
 
+    public static final Item BRAWLONITE = registerItem(
+            "brawlonite",
+            new Item(new Item.Settings()
+                    .rarity(Rarity.UNCOMMON)
+                    .component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
+                    .component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(), Identifier.of("vtmon", "brawlonite"))
+            ) {
+                @Override
+                public void appendTooltip(ItemStack stack, TooltipContext context, List<Text> tooltip, TooltipType type) {
+                    tooltip.add(Text.translatable("tooltip.vtmon.brawlonite.tooltip"));
+                    super.appendTooltip(stack, context, tooltip, type);
+                }
+            }
+    );
+
+    public static final Item CRETAGITE = registerItem(
+            "cretagite",
+            new Item(new Item.Settings()
+                    .rarity(Rarity.UNCOMMON)
+                    .component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
+                    .component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(), Identifier.of("vtmon", "cretagite"))
+            ) {
+                @Override
+                public void appendTooltip(ItemStack stack, TooltipContext context, List<Text> tooltip, TooltipType type) {
+                    tooltip.add(Text.translatable("tooltip.vtmon.cretagite.tooltip"));
+                    super.appendTooltip(stack, context, tooltip, type);
+                }
+            }
+    );
+
+    public static final Item LYLAZITE = registerItem(
+            "lylazite",
+            new Item(new Item.Settings()
+                    .rarity(Rarity.UNCOMMON)
+                    .component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
+                    .component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(), Identifier.of("vtmon", "lylazite"))
+            ) {
+                @Override
+                public void appendTooltip(ItemStack stack, TooltipContext context, List<Text> tooltip, TooltipType type) {
+                    tooltip.add(Text.translatable("tooltip.vtmon.lylazite.tooltip"));
+                    super.appendTooltip(stack, context, tooltip, type);
+                }
+            }
+    );
+
+    public static final Item ZARINANJITE = registerItem(
+            "zarinanjite",
+            new Item(new Item.Settings()
+                    .rarity(Rarity.UNCOMMON)
+                    .component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
+                    .component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(), Identifier.of("vtmon", "zarinanjite"))
+            ) {
+                @Override
+                public void appendTooltip(ItemStack stack, TooltipContext context, List<Text> tooltip, TooltipType type) {
+                    tooltip.add(Text.translatable("tooltip.vtmon.zarinanjite.tooltip"));
+                    super.appendTooltip(stack, context, tooltip, type);
+                }
+            }
+    );
+
+    public static final Item KURPERORITE = registerItem(
+            "kurperorite",
+            new Item(new Item.Settings()
+                    .rarity(Rarity.UNCOMMON)
+                    .component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
+                    .component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(), Identifier.of("vtmon", "kurperorite"))
+            ) {
+                @Override
+                public void appendTooltip(ItemStack stack, TooltipContext context, List<Text> tooltip, TooltipType type) {
+                    tooltip.add(Text.translatable("tooltip.vtmon.kurperorite.tooltip"));
+                    super.appendTooltip(stack, context, tooltip, type);
+                }
+            }
+    );
+
+    public static final Item OCHRE = registerItem("ochre", new Item(new Item.Settings()));
+
     public static final Item MEIKIUM_Z = registerItem(
             "meikium_z",
             new Item(new Item.Settings()
@@ -215,6 +303,8 @@ public class ModItems {
                     ArmorItem.Type.LEGGINGS,
                     new Item.Settings().rarity(Rarity.EPIC).maxDamage(ArmorItem.Type.LEGGINGS.getMaxDamage(35)))
     );
+
+    public static final Item KEIRIDOL_SKIRT = registerKeiridolSkirtIfAvailable();
 
     public static final Item EMERALD_BOOTS = registerItem(
             "emerald_boots",
@@ -354,7 +444,21 @@ public class ModItems {
                 "emerald_knife",
                 new SwordItem(ModToolMaterials.EMERALD, new Item.Settings()
                         .rarity(Rarity.RARE)
-                        .attributeModifiers(SwordItem.createAttributeModifiers(ModToolMaterials.EMERALD, 1, 2.0F)))
+                        .attributeModifiers(SwordItem.createAttributeModifiers(ModToolMaterials.EMERALD, 3, 1.2F)))
+        );
+    }
+
+    private static Item registerKeiridolSkirtIfAvailable() {
+        if (!FabricLoader.getInstance().isModLoaded("cobblemonarmory")) {
+            return null;
+        }
+
+        return registerItem(
+                "keiridol_skirt",
+                new ArmorItem(ModArmorMaterials.KEIRIDOL_SILK_ARMOR_MATERIAL,
+                        ArmorItem.Type.LEGGINGS,
+                        new Item.Settings().rarity(Rarity.EPIC)
+                                .maxDamage(ArmorItem.Type.LEGGINGS.getMaxDamage(35)))
         );
     }
 
@@ -423,6 +527,7 @@ public class ModItems {
             entries.add(EMERALD_HELMET);
             entries.add(EMERALD_CHESTPLATE);
             entries.add(EMERALD_LEGGINGS);
+            if (KEIRIDOL_SKIRT != null) entries.add(KEIRIDOL_SKIRT);
             entries.add(EMERALD_BOOTS);
         });
 

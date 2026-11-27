@@ -36,7 +36,7 @@
   "catchRate": 45,
   "eggCycles": 20,
   "baseFriendship": 50,
-  "features": [],
+  "features": ["mega_evolution"],
   "baseScale": 1.5,
   "hitbox": {
     "width": 0.8,
@@ -52,9 +52,10 @@
           "ACCELERATION": "50-100",
           "JUMP": "40-70",
           "SKILL": "70-80",
-          "SPEED": "40-90",
+          "SPEED": "40-60",
           "STAMINA": "60-90"
-        }
+        },
+        "speed": "Math.clamp(q.entity.velocity.horizontal_magnitude + 0.33, 0, 1)"
       },
       "LIQUID": {
         "key": "cobblemon:liquid/dolphin",
@@ -68,11 +69,11 @@
           }
         ],
         "stats": {
-          "ACCELERATION": "90-165",
-          "JUMP": "60-120",
+          "ACCELERATION": "90-100",
+          "JUMP": "60-100",
           "SKILL": "80-100",
-          "SPEED": "60-120",
-          "STAMINA": "70-130"
+          "SPEED": "60-100",
+          "STAMINA": "70-100"
         }
       }
     },
@@ -134,13 +135,11 @@
   "behaviour": {
     "moving": {
       "walk": {
-        "walkSpeed": 0.35
-      },
+        "walkSpeed": 0.65},
       "swim": {
         "canSwimInWater": true,
         "canBreatheUnderwater": true,
-        "swimSpeed": 0.791015625
-      }
+        "swimSpeed": 1.7}
     }
   },
   "drops": {
@@ -165,6 +164,23 @@
     ]
   },
   "forms": [
+    {
+      "name": "Mega",
+      "labels": ["custom", "mega"],
+      "aspects": ["mega"],
+      "abilities": ["imperialpresence"],
+      "evolutions": [],
+      "dynamaxBlocked": true,
+      "battleOnly": true,
+      "baseStats": {
+        "hp": 95,
+        "attack": 125,
+        "defence": 115,
+        "special_attack": 110,
+        "special_defence": 115,
+        "speed": 90
+      }
+    },
     {
       "name": "Gmax",
       "primaryType": "water",

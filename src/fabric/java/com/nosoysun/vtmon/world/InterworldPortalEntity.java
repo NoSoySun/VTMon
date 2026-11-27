@@ -53,7 +53,7 @@ public final class InterworldPortalEntity extends Entity {
 			Box hitbox = getBoundingBox();
 			for (ServerPlayerEntity player : world.getServer().getPlayerManager().getPlayerList()) {
 				if (player.getWorld() == world && hitbox.intersects(player.getBoundingBox())) {
-					InterworldTravel.enter(player);
+					InterworldTravel.usePortal(player);
 				}
 			}
 		}

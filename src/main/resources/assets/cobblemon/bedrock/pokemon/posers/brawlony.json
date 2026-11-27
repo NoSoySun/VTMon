@@ -13,7 +13,7 @@
       "poseTypes": ["STAND"],
       "isBattle": true,
       "animations": [
-        "q.look('body')",
+        "q.look('head')",
         "q.bedrock('brawlony', 'battle_idle')"
       ],
       "namedAnimations": {
@@ -25,7 +25,7 @@
       "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
       "isBattle": false,
       "animations": [
-        "q.look('body')",
+        "q.look('head')",
         "q.bedrock('brawlony', 'ground_idle')"
       ],
       "quirks": [
@@ -38,7 +38,7 @@
     "walking": {
       "poseTypes": ["WALK"],
       "animations": [
-        "q.look('body')",
+        "q.look('head')",
         "q.bedrock('brawlony', 'ground_walk')"
       ],
       "quirks": ["q.bedrock_quirk('brawlony', 'blink')"]

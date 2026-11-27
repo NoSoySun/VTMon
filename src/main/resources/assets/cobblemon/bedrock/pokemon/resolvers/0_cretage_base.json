@@ -7,13 +7,28 @@
       "poser": "cobblemon:cretage",
       "model": "cobblemon:cretage.geo",
       "texture": "cobblemon:textures/pokemon/cretage/cretage.png",
-      "layers": []
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/cretage/cretage_emissive.png",
+          "translucent": true
+        }
+      ]
     },
     {
       "aspects": [
         "shiny"
       ],
-      "texture": "cobblemon:textures/pokemon/cretage/cretage_shiny.png"
+      "texture": "cobblemon:textures/pokemon/cretage/cretage_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/cretage/cretage_shiny_emissive.png",
+          "translucent": true
+        }
+      ]
     }
   ]
 }

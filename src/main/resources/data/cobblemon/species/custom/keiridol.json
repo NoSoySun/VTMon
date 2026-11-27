@@ -48,6 +48,15 @@
     "experienceGroup": "medium_fast",
     "eggCycles": 35,
     "eggGroups": ["field", "human_like"],
+    "drops": {
+      "amount": 1,
+      "entries": [
+        {
+          "item": "vtmon:keiridol_silk",
+          "percentage": 100.0
+        }
+      ]
+    },
     "moves": [
       "1:quickattack",
       "1:growl",

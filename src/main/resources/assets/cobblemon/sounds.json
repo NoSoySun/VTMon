@@ -121,5 +121,9 @@
   },
   "pokemon.brawlony.cry": {
     "sounds": [{"name": "cobblemon:pokemon/brawlony/brawlony_cry", "volume": 1.0}]
+  },
+  "pokemon.debiry.cry": {
+    "sounds": [{"name": "cobblemon:pokemon/debiry/debiry_cry", "volume": 1.0}]
   }
+
 }

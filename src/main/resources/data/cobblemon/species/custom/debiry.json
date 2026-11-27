@@ -1,0 +1,83 @@
+{
+  "implemented": true,
+  "nationalPokedexNumber": 4125,
+  "name": "Debiry",
+  "primaryType": "water",
+  "maleRatio": 0.5,
+  "height": 2,
+  "weight": 1.2,
+  "pokedex": [
+    "cobblemon.species.debiry.desc1",
+    "cobblemon.species.debiry.desc2"
+  ],
+  "labels": ["custom"],
+  "aspects": [],
+  "abilities": ["swiftswim", "lightningrod", "h:speedboost"],
+  "eggGroups": ["water_2"],
+  "baseStats": {
+    "hp": 45,
+    "attack": 40,
+    "defence": 40,
+    "special_attack": 35,
+    "special_defence": 35,
+    "speed": 45
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 1,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "baseExperienceYield": 40,
+  "experienceGroup": "fast",
+  "catchRate": 190,
+  "eggCycles": 20,
+  "baseFriendship": 50,
+  "baseScale": 0.55,
+  "hitbox": {
+    "width": 0.45,
+    "height": 0.35,
+    "fixed": false
+  },
+  "behaviour": {
+    "moving": {
+      "swim": {
+        "canSwimInWater": true,
+        "canBreatheUnderwater": true,
+        "swimSpeed": 0.5
+      }
+    }
+  },
+  "moves": [
+    "1:splash",
+    "1:tackle",
+    "5:watergun",
+    "9:flail",
+    "13:aquajet",
+    "17:waterpulse",
+    "21:brine",
+    "25:liquidation",
+    "29:hydropump",
+    "egg:aquajet",
+    "egg:flail",
+    "egg:mist",
+    "egg:waterpulse",
+    "tm:brine",
+    "tm:chillingwater",
+    "tm:flipturn",
+    "tm:liquidation",
+    "tm:protect",
+    "tm:raindance",
+    "tm:rest",
+    "tm:sleeptalk",
+    "tm:surf",
+    "tm:waterfall",
+    "tm:waterpulse",
+    "tm:whirlpool",
+    "tutor:aquajet",
+    "tutor:flipturn",
+    "tutor:waterpulse"
+  ]
+}

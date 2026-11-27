@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "vtmon:distorted_sandstone",
+    "vtmon:cut_distorted_sandstone",
+    "vtmon:smooth_distorted_sandstone",
+    "vtmon:chiseled_distorted_sandstone"
+  ]
+}

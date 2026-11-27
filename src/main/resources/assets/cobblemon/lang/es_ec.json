@@ -110,7 +110,7 @@
   "cobblemon.ability.corruptedsoul.desc": "Convierte sus movimientos de tipo Normal y Fantasma en tipo Siniestro, es inmune a Intimidación y retroceso, y potencia sus movimientos tipo Veneno.",
 
   "cobblemon.ability.precise": "Preciso",
-  "cobblemon.ability.precise.desc": "Garantiza la mayor cantidad de golpes de los ataques de golpe multiple, en consecuencia generando mayor daño.",
+  "cobblemon.ability.precise.desc": "Los movimientos de varios golpes siempre alcanzan el máximo de impactos y son críticos. Si falla algún golpe, el usuario queda confuso.",
 
   "cobblemon.ability.illusiotype": "Ilusiotipo",
   "cobblemon.ability.illusiotype.desc": "El Pokémon imita tanto la forma como el tipo de algún Pokémon del equipo.",
@@ -261,7 +261,10 @@
   "cobblemon.species.erien.desc1": "Algunos especulan que Erien proviene del espacio exterior. Nadie sabe con certeza cuándo esta especie comenzó a habitar nuestro planeta.",
   "cobblemon.species.erien.desc2": "Posee una conexión única con las estrellas y el cosmos, agudizando sus sentidos al punto de poder predecir cuándo ocurrirán las lluvias de estrellas.",
   "cobblemon.species.erien.desc3": "Los Erien suelen refugiarse en las cuevas, aunque también es posible encontrarlos habitando en los bosques.",
-  
+  "cobblemon.species.debiry.name": "Debiry",
+  "cobblemon.species.debiry.desc1": "Aunque es diminuto, Debiry se enfrenta a las corrientes con una voluntad inquebrantable, convencido de que le aguarda una evolución destinada para él.",
+  "cobblemon.species.debiry.desc2": "Conocido como el Pokémon Pez Audaz, no deja que su pequeño tamaño le impida desafiar aguas mucho más poderosas.",
+
   "cobblemon.ability.zerogravity": "Gravitas",
   "cobblemon.ability.zerogravity.desc": "Al entrar en combate, activa el efecto de Gravedad durante cinco turnos.",
 
@@ -271,19 +274,23 @@
   "cobblemon.species.sparknyk.name": "Sparknyk",
   "cobblemon.species.sparknyk.desc1": "Sparknyk puede almacenar energía en la cresta de su cabeza. Es extremadamente curioso y pasa horas observando aparatos electrónicos.",
   "cobblemon.species.sparknyk.desc2": "Cuando se emociona, su cola emite chispas en forma de pequeños relámpagos.",
-  
+
   "cobblemon.species.cretage.name": "Cretage",
   "cobblemon.species.cretage.desc1": "Cretage canaliza energía psíquica chispeante a través de su cresta electrificada, convirtiéndolo en un adversario formidable en combate cercano.",
   "cobblemon.species.cretage.desc2": "Su cuerpo zumba con electricidad y pensamiento a la vez, permitiéndole abrumar a sus rivales con ráfagas de trueno y fuerza telepática.",
-  
+
+  "cobblemon.species.cretage_mega.desc1": "La megaevolución hace resonar su electricidad y su poder psíquico, permitiéndole pensar y reaccionar antes que sus rivales.",
+  "cobblemon.species.cretage_mega.desc2": "Al concentrar ambas energías en su cresta, libera una onda que aturde a sus rivales y los golpea con fuerza telequinética.",
   "cobblemon.species.brawlony.name": "Brawlony",
   "cobblemon.species.brawlony.desc1": "Brawlony canaliza su energía eléctrica en potentes golpes de lucha. Su cresta brilla intensamente cuando está listo para el combate.",
   "cobblemon.species.brawlony.desc2": "Se dice que Brawlony puede partir una roca con un solo puñetazo cargado de electricidad. Su espíritu de lucha es inquebrantable.",
-  
+
+  "cobblemon.species.brawlony_mega.desc1": "La megaevolución sobrecarga su cresta y concentra la electricidad en sus puños, multiplicando la fuerza de cada golpe.",
+  "cobblemon.species.brawlony_mega.desc2": "El estruendo de sus puñetazos electrificados resuena a gran distancia; pocos se atreven a resistir el primer impacto.",
   "cobblemon.species.chiboo.name": "Chiboo",
   "cobblemon.species.chiboo.desc1": "Un canino espectral que vaga por la noche con un aullido lastimero y una mirada inquieta.",
   "cobblemon.species.chiboo.desc2": "Su cuerpo fantasmal parpadea como el humo de una vela, y se dice que guía a los viajeros perdidos de vuelta a un lugar seguro siguiendo su olor.",
-  
+
   "cobblemon.species.pookyuubi.name": "Pookyuubi",
   "cobblemon.species.pookyuubi.desc1": "Al crecer, su cuerpo fantasmal toma la forma de un zorro de nueve colas, y su pelaje aún parpadea como humo de vela.",
   "cobblemon.species.pookyuubi.desc2": "Aún sigue el rastro de los viajeros perdidos, pero ahora sus colas luminosas los guían hasta un lugar seguro y mantienen a raya a los espíritus errantes.",
@@ -291,7 +298,7 @@
   "cobblemon.species.meibloom.name": "Meibloom",
   "cobblemon.species.meibloom.desc1": "A menudo aparece en los jardines como un brote cualquiera, aunque el lazo verde que lleva entre sus hojas lo delata.",
   "cobblemon.species.meibloom.desc2": "Con ganas de conocer lo que hay más allá de su jardín, practica apuntar semillas diminutas con un arco hecho de tallos curvos.",
-  
+
   "cobblemon.species.meiki.name": "Meiki",
   "cobblemon.species.meiki.desc1": "Cuando gana confianza, deja atrás su jardín y viaja para descubrir nuevos lugares y hacer amigos.",
   "cobblemon.species.meiki.desc2": "Trenza un arco con enredaderas resistentes y dispara flechas con semillas brillantes. Una flor en forma de estrella resplandece cuando apunta.",
@@ -354,6 +361,15 @@
   "cobblemon.species.nenevamp_mega.desc2": "La corona que crece sobre su cabeza lleva sus poderes vampíricos más allá de todo límite. Incluso puede absorber la energía vital de su propio Entrenador.",
 
   "cobblemon.species.sunther_mega.desc1": "La energía de la megaevolución libera un poder que permanecía oculto entre sus genes restaurados.",
-  "cobblemon.species.sunther_mega.desc2": "Se dice que dicho poder era la fuerza latente que portaba el espíritu de su entrenador original."
+  "cobblemon.species.sunther_mega.desc2": "Se dice que dicho poder era la fuerza latente que portaba el espíritu de su entrenador original.",
+  "cobblemon.species.sunther.name": "Sunther",
+  "cobblemon.species.sunther.desc1": "Sunther nació de experimentos de resurrección fósil que usaron el ADN estable de un entrenador legendario de tiempos antiguos. Esto le otorgó un poder excepcional que, según se cree, le permite dominar todos los tipos elementales.",
+  "cobblemon.species.sunther.desc2": "El ADN latente de Sunther despertó en él un espíritu de justicia extraordinariamente fuerte. Por eso protege a cualquiera que esté en peligro, incluso si debe dar la vida en combate.",
+  "cobblemon.species.sunther.desc3": "Se dice que puede crear y destruir mundos enteros con solo pensarlo, lo que ha puesto en duda el verdadero origen de su poder.",
+  "cobblemon.ability.eternalflame": "Llama Eterna",
+  "cobblemon.ability.eternalflame.desc": "Invierte todos los cambios de estadísticas que le afecten. Absorbe movimientos de tipo Fuego para recuperar un 25% de sus PS máximos y potencia sus ataques de Fuego un 50%. Estos ataques también usan la efectividad del tipo Fantasma y reciben un STAB mayor si el usuario es de tipo Fantasma.",
+  "cobblemon.ability.absoluteprecision": "Precisión Absoluta",
+  "cobblemon.ability.absoluteprecision.desc": "Los movimientos de varios golpes siempre golpean el máximo de veces y asestan golpes críticos. Algunos movimientos de un solo golpe atacan tres veces; los golpes adicionales causan un 20% de daño y siempre son críticos.",
+  "cobblemon.ability.imperialpresence": "Presencia Imperial",
+  "cobblemon.ability.imperialpresence.desc": "Al entrar en combate, reduce un nivel el Ataque y el Ataque Especial de los rivales y desata un Diluvio Primigenio. Este clima extremo no puede ser reemplazado por el clima común y puede bloquear movimientos rivales con prioridad positiva."
 }
-

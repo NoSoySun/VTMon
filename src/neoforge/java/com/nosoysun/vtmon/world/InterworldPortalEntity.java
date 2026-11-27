@@ -53,7 +53,7 @@ public final class InterworldPortalEntity extends Entity {
 			AABB hitbox = this.getBoundingBox();
 			for (ServerPlayer player : level.getServer().getPlayerList().getPlayers()) {
 				if (player.level() == level && hitbox.intersects(player.getBoundingBox())) {
-					InterworldTravel.enter(player);
+					InterworldTravel.usePortal(player);
 				}
 			}
 		}

@@ -25,31 +25,6 @@ public final class InterworldTravelState extends SavedData {
 		return overworld.getDataStorage().computeIfAbsent(FACTORY, KEY);
 	}
 
-	public boolean hasTrip(UUID playerId) {
-		PlayerRecord record = players.get(playerId);
-		return record != null && record.enteredAt >= 0;
-	}
-
-	public long getEnteredAt(UUID playerId) {
-		PlayerRecord record = players.get(playerId);
-		return record == null ? -1 : record.enteredAt;
-	}
-
-	public void beginTrip(UUID playerId, long gameTime) {
-		PlayerRecord record = players.computeIfAbsent(playerId, ignored -> new PlayerRecord());
-		record.enteredAt = gameTime;
-		setDirty();
-	}
-
-	public void clearTrip(UUID playerId) {
-		PlayerRecord record = players.get(playerId);
-		if (record != null && record.enteredAt >= 0) {
-			record.enteredAt = -1;
-			removeIfEmpty(playerId, record);
-			setDirty();
-		}
-	}
-
 	public boolean hasOverworldRespawn(UUID playerId) {
 		PlayerRecord record = players.get(playerId);
 		return record != null && record.hasOverworldRespawn;
@@ -90,8 +65,10 @@ public final class InterworldTravelState extends SavedData {
 		CompoundTag serializedPlayers = new CompoundTag();
 		for (Map.Entry<UUID, PlayerRecord> entry : players.entrySet()) {
 			PlayerRecord record = entry.getValue();
+			if (!record.hasOverworldRespawn) {
+				continue;
+			}
 			CompoundTag playerTag = new CompoundTag();
-			playerTag.putLong("entered_at", record.enteredAt);
 			playerTag.putBoolean("has_overworld_respawn", record.hasOverworldRespawn);
 			if (record.hasOverworldRespawn) {
 				playerTag.putInt("spawn_x", record.spawnX);
@@ -113,7 +90,6 @@ public final class InterworldTravelState extends SavedData {
 				UUID playerId = UUID.fromString(key);
 				CompoundTag playerTag = serializedPlayers.getCompound(key);
 				PlayerRecord record = new PlayerRecord();
-				record.enteredAt = playerTag.getLong("entered_at");
 				record.hasOverworldRespawn = playerTag.getBoolean("has_overworld_respawn");
 				if (record.hasOverworldRespawn) {
 					record.spawnX = playerTag.getInt("spawn_x");
@@ -121,7 +97,7 @@ public final class InterworldTravelState extends SavedData {
 					record.spawnZ = playerTag.getInt("spawn_z");
 					record.spawnAngle = playerTag.getFloat("spawn_angle");
 				}
-				if (record.enteredAt >= 0 || record.hasOverworldRespawn) {
+				if (record.hasOverworldRespawn) {
 					state.players.put(playerId, record);
 				}
 			} catch (IllegalArgumentException ignored) {
@@ -132,13 +108,12 @@ public final class InterworldTravelState extends SavedData {
 	}
 
 	private void removeIfEmpty(UUID playerId, PlayerRecord record) {
-		if (record.enteredAt < 0 && !record.hasOverworldRespawn) {
+		if (!record.hasOverworldRespawn) {
 			players.remove(playerId);
 		}
 	}
 
 	private static final class PlayerRecord {
-		private long enteredAt = -1;
 		private boolean hasOverworldRespawn;
 		private int spawnX;
 		private int spawnY;

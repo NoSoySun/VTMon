@@ -4,7 +4,6 @@
 	"refmap": "vtmon.refmap.json",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
-		"ItemEntityMixin",
 		"FarmAndCharmCleaverEventsMixin"
 	],
 	"client": [

@@ -11,18 +11,11 @@
     "cobblemon.species.zarinanjo.desc1",
     "cobblemon.species.zarinanjo.desc2"
   ],
-  "labels": [
-    "custom",
-    "starter"
-  ],
+  "labels": ["custom", "starter"],
+  "features": ["mega_evolution"],
   "aspects": [],
-  "abilities": [
-    "overgrow",
-    "h:precise"
-  ],
-  "eggGroups": [
-    "field"
-  ],
+  "abilities": ["overgrow", "h:precise"],
+  "eggGroups": ["field"],
   "baseStats": {
     "hp": 85,
     "attack": 120,
@@ -41,22 +34,32 @@
   },
   "forms": [
     {
+      "name": "Mega",
+      "labels": ["custom", "mega"],
+      "aspects": ["mega"],
+      "abilities": ["absoluteprecision"],
+      "evolutions": [],
+      "dynamaxBlocked": true,
+      "battleOnly": true,
+      "baseStats": {
+        "hp": 85,
+        "attack": 155,
+        "defence": 85,
+        "special_attack": 115,
+        "special_defence": 85,
+        "speed": 125
+      }
+    },
+    {
       "name": "Gmax",
       "primaryType": "grass",
       "secondaryType": "fighting",
       "maleRatio": 0.5,
       "height": 210,
       "weight": 0,
-      "pokedex": [
-        "cobblemon.species.zarinanjo-gmax.desc"
-      ],
-      "labels": [
-        "custom",
-        "gmax"
-      ],
-      "aspects": [
-        "gmax"
-      ],
+      "pokedex": ["cobblemon.species.zarinanjo-gmax.desc"],
+      "labels": ["custom", "gmax"],
+      "aspects": ["gmax"],
       "dynamaxBlocked": true,
       "evolutions": [],
       "battleOnly": true
@@ -80,14 +83,12 @@
       "light": "0-4"
     }
   },
-    "ai": [
-        {
-            "type": "apply_behaviours",
-            "behaviours": [
-                "cobblemon:attack_hostile_mobs"
-            ]
-        }
-    ],
+  "ai": [
+    {
+      "type": "apply_behaviours",
+      "behaviours": ["cobblemon:attack_hostile_mobs"]
+    }
+  ],
   "drops": {
     "amount": 1,
     "entries": [

@@ -87,7 +87,8 @@
           "SKILL": "20-40",
           "SPEED": "25-45",
           "STAMINA": "20-35"
-        }
+        },
+        "speed": "Math.clamp(q.entity.velocity.horizontal_magnitude + 0.33, 0, 1)"
       }
     },
     "seats": [
@@ -212,11 +213,13 @@
   "behaviour": {
     "moving": {
       "fly": {
-        "canFly": true
+        "canFly": true,
+        "flySpeedHorizontal": 0.75
       },
       "swim": {
         "avoidsWater": true
-      }
+      },
+      "walk": {"walkSpeed": 0.65}
     },
     "resting": {
       "canSleep": true,

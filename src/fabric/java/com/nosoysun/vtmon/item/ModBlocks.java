@@ -1,6 +1,7 @@
 package com.nosoysun.vtmon.item;
 
 import com.nosoysun.vtmon.VTMon;
+import com.nosoysun.vtmon.world.InterworldFrameBlock;
 import com.nosoysun.vtmon.world.InterworldPortalBlock;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
 import net.minecraft.block.AbstractBlock;
@@ -310,8 +311,22 @@ public final class ModBlocks {
 			Identifier.of(VTMon.MOD_ID, "interworld_portal"),
 			new InterworldPortalBlock(AbstractBlock.Settings.copy(Blocks.YELLOW_STAINED_GLASS)
 					.nonOpaque()
+					.luminance(state -> 10)
 					.strength(-1.0F))
 	);
+
+	public static final Block IRON_CLAY = registerBlock(
+			"iron_clay",
+			new Block(AbstractBlock.Settings.copy(Blocks.CLAY))
+	);
+	public static final Item IRON_CLAY_ITEM = registerBlockItem("iron_clay", IRON_CLAY);
+	public static final Block OCHRE_BLOCK = registerBlock(
+			"ochre_block",
+			new InterworldFrameBlock(AbstractBlock.Settings.copy(Blocks.CLAY)
+					.strength(18.53F, 402.2F)
+					.requiresTool())
+	);
+	public static final Item OCHRE_BLOCK_ITEM = registerBlockItem("ochre_block", OCHRE_BLOCK);
 
 	private ModBlocks() {
 	}

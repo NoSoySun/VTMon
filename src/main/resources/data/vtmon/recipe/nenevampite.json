@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " # ",
+    "OWO",
+    " S "
+  ],
+  "key": {
+    "#": {
+      "item": "minecraft:dragon_breath"
+    },
+    "O": {
+      "item": "minecraft:ghast_tear"
+    },
+    "W": {
+      "item": "mega_showdown:mega_stone"
+    },
+    "S": {
+      "item": "minecraft:diamond"
+    }
+  },
+  "result": {
+    "id": "vtmon:nenevampite",
+    "count": 1
+  }
+}

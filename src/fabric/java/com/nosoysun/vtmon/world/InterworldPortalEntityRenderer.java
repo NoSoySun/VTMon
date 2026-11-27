@@ -2,7 +2,6 @@ package com.nosoysun.vtmon.world;
 
 import com.nosoysun.vtmon.item.ModBlocks;
 import net.minecraft.block.BlockState;
-import net.minecraft.block.NetherPortalBlock;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.render.OverlayTexture;
 import net.minecraft.client.render.VertexConsumerProvider;
@@ -27,7 +26,7 @@ public final class InterworldPortalEntityRenderer extends EntityRenderer<Interwo
 		matrices.multiply(RotationAxis.POSITIVE_Y.rotationDegrees(entity.getYaw()));
 		BlockRenderManager blockRenderer = MinecraftClient.getInstance().getBlockRenderManager();
 		BlockState baseState = ModBlocks.INTERWORLD_PORTAL.getDefaultState()
-				.with(NetherPortalBlock.AXIS, Direction.Axis.X);
+				.with(InterworldPortalBlock.AXIS, Direction.Axis.Z);
 
 		for (int x = -1; x <= 0; x++) {
 			for (int y = 0; y < 3; y++) {
@@ -46,6 +45,6 @@ public final class InterworldPortalEntityRenderer extends EntityRenderer<Interwo
 
 	@Override
 	public Identifier getTexture(InterworldPortalEntity entity) {
-		return Identifier.of("vtmon", "textures/block/interworld_wormhole_0.png");
+		return Identifier.of("vtmon", "textures/block/interworld_portal.png");
 	}
 }
