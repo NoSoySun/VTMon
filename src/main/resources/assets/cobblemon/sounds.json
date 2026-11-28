@@ -124,6 +124,9 @@
   },
   "pokemon.debiry.cry": {
     "sounds": [{"name": "cobblemon:pokemon/debiry/debiry_cry", "volume": 1.0}]
+  },
+  "pokemon.rinastyr.cry": {
+    "sounds": [{"name": "cobblemon:pokemon/rinastyr/rinastyr_cry", "volume": 1.0}]
   }
 
 }

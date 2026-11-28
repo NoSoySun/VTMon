@@ -1,0 +1,73 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.rinastyr.ground_idle": {
+			"loop": true,
+			"bones": {
+				"tail": {
+					"rotation": ["2.5*(5+math.sin(q.anim_time*90*0.5-40)*8)", "-5+2.5*(5+math.sin(q.anim_time*90*0.5-40)*8)", "-2.5*(5+math.cos(q.anim_time*90*0.5-40)*8)"]
+				},
+				"tail2": {
+					"rotation": ["2.5*(5+math.sin(q.anim_time*90*0.5-40)*8)", 0, 0]
+				},
+				"tail3": {
+					"rotation": ["2.5*(5+math.sin(q.anim_time*90*0.5-40)*8)", 0, 0]
+				},
+				"body": {
+					"scale": [1, "(1+(0.075/4)*math.sin(q.anim_time*90*0.5-40))", 1]
+				}
+			}
+		},
+		"animation.rinastyr.cry": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 1.5,
+			"bones": {
+				"head": {
+					"rotation": {
+						"0.0": [10, 0, 0],
+						"0.125": [-15, 0, 0],
+						"1.5": [0, 0, 0]
+					}
+				},
+				"mouth_open": {
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.125": [0, 0, -1],
+						"1.25": [0, 0, -1],
+						"1.5": [0, 0, 0]
+					}
+				},
+				"eyes": {
+					"scale": {
+						"0.0": [1, 1, 1],
+						"0.125": [1, 0.625, 1],
+						"1.5": [1, 1, 1]
+					}
+				}
+			},
+			"sound_effects": {
+				"0.125": {
+					"effect": "pokemon.rinastyr.cry"
+				}
+			}
+		},
+		"animation.rinastyr.blink": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 0.125,
+			"bones": {
+				"eye_left_pupil": {
+					"scale": {
+						"0.0": [0, 0, 0],
+						"0.125": [1, 1, 1]
+					}
+				},
+				"eye_right_pupil": {
+					"scale": {
+						"0.0": [0, 0, 0],
+						"0.125": [1, 1, 1]
+					}
+				}
+			}
+		}
+	}
+}

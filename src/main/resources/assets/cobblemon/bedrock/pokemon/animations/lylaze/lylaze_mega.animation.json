@@ -30,23 +30,6 @@
 				},
 				"bone": {
 					"position": [0, "-0.5+2.5*(1.5+math.sin(q.anim_time*90*2-90)*5)", 0]
-				}
-			},
-			"particle_effects": {
-				"0.0": {
-					"effect": "campfire_smoke",
-					"locator": "smoke"
-				}
-			}
-		},
-		"animation.lylaze_mega.ground_idle": {
-			"loop": true,
-			"bones": {
-				"tail": {
-					"rotation": [0, "30*math.sin(2*(q.anim_time*270*2-90))", 0]
-				},
-				"bone": {
-					"position": [0, "-0.5+1.25*(1.5+math.sin(q.anim_time*90*2-90)*5)", 0]
 				},
 				"locator_smoke": {
 					"scale": "0.25*(math.random(1.25,5)*math.pow((1.5+math.sin(q.anim_time*90*2-90)*5),1.25))"
@@ -121,6 +104,15 @@
 						"1.75": [0, 0, 5],
 						"2.0": [0, 0, 0]
 					}
+				},
+				"locator_smoke": {
+					"scale": "0.25*(math.random(1.25,5)*math.pow((1.5+math.sin(q.anim_time*90*2-90)*5),1.25))"
+				}
+			},
+			"particle_effects": {
+				"0.0": {
+					"effect": "campfire_smoke",
+					"locator": "smoke"
 				}
 			}
 		},
@@ -145,7 +137,22 @@
 				},
 				"tail": {
 					"rotation": [0, "30*math.sin(2*(q.anim_time*270*2-90))", 0]
+				},
+				"locator_smoke": {
+					"scale": "0.25*(math.random(1.25,5)*math.pow((1.5+math.sin(q.anim_time*90*2-90)*5),1.25))"
 				}
+			},
+			"particle_effects": {
+				"0.0": [
+					{
+						"effect": "campfire_smoke",
+						"locator": "smoke"
+					},
+					{
+						"effect": "campfire_smoke",
+						"locator": "seat_1"
+					}
+				]
 			}
 		},
 		"animation.lylaze_mega.cry": {
@@ -237,6 +244,26 @@
 						"0.0": [0, 0, 0],
 						"1.0": [0, -11, 0]
 					}
+				}
+			}
+		},
+		"animation.lylaze_mega.ground_idle": {
+			"loop": true,
+			"bones": {
+				"tail": {
+					"rotation": [0, "30*math.sin(2*(q.anim_time*270*2-90))", 0]
+				},
+				"bone": {
+					"position": [0, "-0.5+1.25*(1.5+math.sin(q.anim_time*90*2-90)*5)", 0]
+				},
+				"locator_smoke": {
+					"scale": "0.25*(math.random(1.25,5)*math.pow((1.5+math.sin(q.anim_time*90*2-90)*5),1.25))"
+				}
+			},
+			"particle_effects": {
+				"0.0": {
+					"effect": "campfire_smoke",
+					"locator": "smoke"
 				}
 			}
 		}

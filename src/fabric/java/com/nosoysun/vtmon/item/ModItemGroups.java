@@ -50,6 +50,7 @@ public class ModItemGroups {
                         entries.add(ModItems.CROWN);
                         entries.add(Items.CLOCK);
                         entries.add(ModItems.GEM_FOSSIL);
+                        entries.add(ModItems.HORN_FOSSIL);
                     }).build());
 
     public static final ItemGroup VTMON_BLOCKS = Registry.register(Registries.ITEM_GROUP,

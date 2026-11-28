@@ -1,0 +1,85 @@
+{
+  "implemented": true,
+  "name": "Rinastyr",
+  "nationalPokedexNumber": 4140,
+  "primaryType": "rock",
+  "secondaryType": "dragon",
+  "abilities": [
+    "rockhead",
+    "sturdy",
+    "h:reckless"
+  ],
+  "baseStats": {
+    "hp": 95,
+    "attack": 120,
+    "defence": 130,
+    "special_attack": 65,
+    "special_defence": 95,
+    "speed": 70
+  },
+  "catchRate": 45,
+  "maleRatio": 0.5,
+  "height": 18,
+  "weight": 620,
+  "baseExperienceYield": 170,
+  "experienceGroup": "slow",
+  "eggCycles": 35,
+  "eggGroups": [
+    "monster",
+    "dragon"
+  ],
+  "baseFriendship": 50,
+  "baseScale": 1.0,
+  "hitbox": {
+    "width": 1.45,
+    "height": 1.7,
+    "fixed": false
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 2,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "moves": [
+    "1:tackle",
+    "1:leer",
+    "1:rockthrow",
+    "1:hornattack",
+    "12:ancientpower",
+    "20:dragonbreath",
+    "28:rockslide",
+    "36:dragonclaw",
+    "44:ironhead",
+    "52:headsmash",
+    "60:megahorn",
+    "tm:earthquake",
+    "tm:stoneedge",
+    "tm:earthpower",
+    "tm:dragonpulse",
+    "tm:protect",
+    "tm:rest",
+    "tm:sleeptalk",
+    "tm:bodypress",
+    "tm:bulldoze",
+    "tm:crunch",
+    "tm:roar",
+    "tm:stealthrock",
+    "tm:terablast"
+  ],
+  "labels": [
+    "custom",
+    "fossil"
+  ],
+  "pokedex": [
+    "cobblemon.species.rinastyr.desc1",
+    "cobblemon.species.rinastyr.desc2"
+  ],
+  "behaviour": {
+    "moving": {
+      "canLook": true
+    }
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "species": "cobblemon:rinastyr",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:rinastyr",
+      "model": "cobblemon:rinastyr.geo",
+      "texture": "cobblemon:textures/pokemon/rinastyr/rinastyr.png",
+      "layers": []
+    },
+    {
+      "aspects": ["shiny"],
+      "texture": "cobblemon:textures/pokemon/rinastyr/rinastyr_shiny.png",
+      "layers": []
+    }
+  ]
+}

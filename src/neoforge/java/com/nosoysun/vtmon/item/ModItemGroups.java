@@ -38,6 +38,7 @@ public class ModItemGroups {
 						entries.accept(ModItems.KURPERORITE.get());
 						entries.accept(ModItems.OCHRE.get());
 						entries.accept(ModItems.GEM_FOSSIL.get());
+						entries.accept(ModItems.HORN_FOSSIL.get());
 						entries.accept(ModItems.EMERALD_HELMET.get());
 						entries.accept(ModItems.EMERALD_CHESTPLATE.get());
 						entries.accept(ModItems.EMERALD_LEGGINGS.get());

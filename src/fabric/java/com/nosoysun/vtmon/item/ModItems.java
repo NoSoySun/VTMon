@@ -427,6 +427,11 @@ public class ModItems {
             }
     );
 
+       public static final Item HORN_FOSSIL = registerItem(
+            "horn_fossil",
+            new Item(new Item.Settings().rarity(Rarity.UNCOMMON))
+    );
+
     // =========================
     // 🧩 REGISTRO
     // =========================

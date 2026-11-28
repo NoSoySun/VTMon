@@ -439,6 +439,11 @@ public class ModItems {
 			}
 	);
 
+	public static final DeferredItem<Item> HORN_FOSSIL = registerItem(
+			"horn_fossil",
+			() -> new Item(new Item.Properties().rarity(Rarity.UNCOMMON))
+	);
+
 	public static final DeferredItem<Item> EMERALD_HELMET = registerItem(
 			"emerald_helmet",
 			() -> new ArmorItem(ModArmorMaterials.EMERALD_ARMOR_MATERIAL,

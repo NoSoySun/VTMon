@@ -1,0 +1,13 @@
+{
+  "name": "cobblemon:rinastyr_fetus",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:rinastyr_fetus",
+      "model": "cobblemon:rinastyr_fetus.geo",
+      "texture": "cobblemon:textures/fossils/rinastyr.png",
+      "layers": []
+    }
+  ]
+}
