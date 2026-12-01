@@ -1,0 +1,48 @@
+{
+  "portraitScale": 0.95,
+  "portraitTranslation": [0, 0.35, 0],
+  "profileScale": 0.85,
+  "profileTranslation": [0, 0.25, 0],
+  "rootBone": "body",
+  "animations": {
+    "cry": "q.bedrock_stateful('byght', 'cry')"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('byght', 'ground_idle')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_primary('byght', 'cry', q.curve('one'))"
+      },
+      "quirks": [
+        "q.bedrock_quirk('byght', 'paws')",
+        "q.bedrock_quirk('byght', 'minimize')"
+      ]
+    },
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('byght', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('byght', 'paws')",
+        "q.bedrock_quirk('byght', 'minimize')"
+      ]
+    },
+    "walking": {
+      "poseTypes": ["WALK"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('byght', 'ground_walk')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('byght', 'paws')"
+      ]
+    }
+  }
+}

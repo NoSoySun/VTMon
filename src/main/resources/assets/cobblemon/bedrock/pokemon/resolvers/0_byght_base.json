@@ -1,0 +1,13 @@
+{
+  "species": "cobblemon:byght",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:byght",
+      "model": "cobblemon:byght.geo",
+      "texture": "cobblemon:textures/pokemon/byght/byght.png",
+      "layers": []
+    }
+  ]
+}

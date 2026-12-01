@@ -363,9 +363,12 @@
   "cobblemon.move.emeraldwyrmslash": "輝くエメラルド",
   "cobblemon.move.emeraldwyrmslash.desc": "「輝くエメラルド」は威力150のドラゴンタイプの技で、18タイプすべての相性を組み合わせる。必ず急所に当たり、防御側の能力上昇、「まもる」、「みがわり」を無視し、与えたダメージの75%を吸収する。相手の特防が防御より低ければ特殊技、防御が低ければ物理技となり、同値なら物理技となる。使用者の攻撃と特攻を1段階上げる。",
   "cobblemon.ability.eternalflame": "永遠の炎",
-  "cobblemon.ability.eternalflame.desc": "自分にかかる能力変化をすべて反転する。ほのおタイプの技を受けると吸収し、最大HPの25%を回復してほのお技の威力を50%上げる。ほのお技はゴーストタイプの相性も適用され、使用者がゴーストタイプならSTABがさらに強化される。",
+  "cobblemon.ability.eternalflame.desc": "自分の能力低下を能力上昇に変える。ほのおタイプの技を受けると吸収し、最大HPの25%を回復してほのお技の威力を50%上げる。ほのお技はゴーストタイプの相性も適用され、使用者がゴーストタイプならSTABがさらに強化される。",
   "cobblemon.ability.absoluteprecision": "絶対精度",
   "cobblemon.ability.absoluteprecision.desc": "連続技は必ず最大回数命中し、急所に当たる。一部の単発技は3回攻撃になり、追加の攻撃は威力が20%になるが必ず急所に当たる。",
   "cobblemon.ability.imperialpresence": "帝王の威圧",
+  "cobblemon.species.byght.name": "バイト",
+  "cobblemon.species.byght.desc1": "大きな耳で、ほかのポケモンには聞こえないほどかすかな音も聞き取る。",
+  "cobblemon.species.byght.desc2": "静かな夜を好み、休むときは自分の体にしっぽを巻きつける。",
   "cobblemon.ability.imperialpresence.desc": "登場時、相手の攻撃と特攻を1段階下げ、始まりの海を発生させる。この強い雨は通常の天候で上書きできず、相手の優先度がプラスの技を妨げることがある。"
 }

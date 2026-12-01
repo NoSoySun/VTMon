@@ -17,8 +17,7 @@
         ],
         "namedAnimations": {
             "cry": "q.bedrock_primary('okamorph', 'cry', q.curve('one'))"
-          },
-        "quirks": ["q.bedrock_quirk('okamorph', 'blink')"]
+          }
       },
     "standing": {
       "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
@@ -26,16 +25,14 @@
       "animations": [
         "q.look('head')",
         "q.bedrock('okamorph', 'ground_idle')"
-      ],
-      "quirks": ["q.bedrock_quirk('okamorph', 'blink')"]
+      ]
     },
     "walking": {
       "poseTypes": ["WALK"],
       "animations": [
         "q.look('head')",
         "q.bedrock('okamorph', 'ground_walk')"
-      ],
-      "quirks": ["q.bedrock_quirk('okamorph', 'blink')"]
+      ]
     }
   }
 }

@@ -1,0 +1,82 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.byght.ground_idle": {
+			"loop": true,
+			"bones": {
+				"tail": {
+					"rotation": [0, "-0-math.sin(q.anim_time*90*8-45)*50", 0]
+				}
+			}
+		},
+		"animation.byght.ground_walk": {
+			"loop": true,
+			"bones": {
+				"front_paws": {
+					"rotation": ["25*math.sin(q.anim_time*90*8)", 0, 0]
+				},
+				"back_paws": {
+					"rotation": ["-25*math.sin(q.anim_time*90*8)", 0, 0]
+				},
+				"body": {
+					"position": [0, "math.abs(math.sin(q.anim_time*90*8))*0.2", 0]
+				}
+			}
+		},
+		"animation.byght.quirk_paws": {
+			"loop": true,
+			"bones": {
+				"front_paws": {
+					"rotation": ["-math.sin(q.anim_time*90*4-120)", "-q.anim_time*90*4+120", "math.cos(q.anim_time*90*4-120)"]
+				},
+				"back_paws": {
+					"rotation": ["-math.sin(q.anim_time*90*4-120)", "-q.anim_time*90*4+120", "math.cos(q.anim_time*90*4-120)"]
+				}
+			}
+		},
+		"animation.byght.quirk_minimize": {
+			"animation_length": 1,
+			"bones": {
+				"body": {
+					"scale": "(0.5*(0.25+q.anim_time))*math.abs(math.sin(q.anim_time*90*8-45)*math.random(1,1.5))"
+				}
+			}
+		},
+		"animation.byght.cry": {
+			"animation_length": 0.5833,
+			"bones": {
+				"head": {
+					"rotation": {
+						"0.0": [-10, 0, 0],
+						"0.0833": [10, 0, 0],
+						"0.5833": [0, 0, 0]
+					}
+				},
+				"jaw": {
+					"rotation": {
+						"0.0417": [0, 0, 0],
+						"0.0833": [-60, 0, 0],
+						"0.5833": [0, 0, 0]
+					}
+				},
+				"ears": {
+					"rotation": {
+						"0.0417": [0, 0, 0],
+						"0.0833": [55, 0, 0],
+						"0.5833": [0, 0, 0]
+					},
+					"position": {
+						"0.0417": [0, 0, 0],
+						"0.0833": [0, -2, -4],
+						"0.5833": [0, 0, 0]
+					}
+				}
+			},
+			"sound_effects": {
+				"0.0833": {
+					"effect": "pokemon.byght.cry"
+				}
+			}
+		}
+	}
+}

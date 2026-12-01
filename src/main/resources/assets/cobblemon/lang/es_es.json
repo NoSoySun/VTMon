@@ -359,9 +359,12 @@
   "cobblemon.species.nenevamp_mega.desc1": "Sus alas se separan de sus brazos, lo que le permite cazar con más agilidad y volar sin fatigarse.",
   "cobblemon.species.nenevamp_mega.desc2": "La corona que crece sobre su cabeza lleva sus poderes vampíricos más allá de todo límite. Incluso puede absorber la energía vital de su propio Entrenador.",
   "cobblemon.ability.eternalflame": "Llama Eterna",
-  "cobblemon.ability.eternalflame.desc": "Invierte todos los cambios de estadísticas que le afecten. Absorbe movimientos de tipo Fuego para recuperar un 25% de sus PS máximos y potencia sus ataques de Fuego un 50%. Estos ataques también usan la efectividad del tipo Fantasma y reciben un STAB mayor si el usuario es de tipo Fantasma.",
+  "cobblemon.ability.eternalflame.desc": "Convierte en subidas las bajadas de estadísticas que le afecten. Absorbe movimientos de tipo Fuego para recuperar un 25% de sus PS máximos y potencia sus ataques de Fuego un 50%. Estos ataques también usan la efectividad del tipo Fantasma y reciben un STAB mayor si el usuario es de tipo Fantasma.",
   "cobblemon.ability.absoluteprecision": "Precisión Absoluta",
   "cobblemon.ability.absoluteprecision.desc": "Los movimientos de varios golpes siempre golpean el máximo de veces y asestan golpes críticos. Algunos movimientos de un solo golpe atacan tres veces; los golpes adicionales causan un 20% de daño y siempre son críticos.",
   "cobblemon.ability.imperialpresence": "Presencia Imperial",
+  "cobblemon.species.byght.name": "Byght",
+  "cobblemon.species.byght.desc1": "Sus grandes orejas perciben sonidos tan tenues que otros Pokémon no pueden oírlos.",
+  "cobblemon.species.byght.desc2": "Byght prefiere las noches tranquilas y se enrolla la cola alrededor del cuerpo mientras descansa.",
   "cobblemon.ability.imperialpresence.desc": "Al entrar en combate, reduce un nivel el Ataque y el Ataque Especial de los rivales y desata un Diluvio Primigenio. Este clima extremo no puede ser reemplazado por el clima común y puede bloquear movimientos rivales con prioridad positiva."
 }

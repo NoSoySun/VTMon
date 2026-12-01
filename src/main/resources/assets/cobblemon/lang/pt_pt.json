@@ -363,9 +363,12 @@
   "cobblemon.move.emeraldwyrmslash": "Esmeralda Radiante",
   "cobblemon.move.emeraldwyrmslash.desc": "Esmeralda Radiante tem 150 de potência, é do tipo Dragão e combina a efetividade dos 18 tipos. Sempre acerta um golpe crítico, ignora aumentos defensivos, Proteção e Substituto, e recupera 75% do dano causado. É especial se a Defesa Especial do alvo for menor que sua Defesa, e físico se sua Defesa for menor; em caso de empate, é físico. Aumenta o Ataque e o Ataque Especial do usuário em um estágio.",
   "cobblemon.ability.eternalflame": "Chama Eterna",
-  "cobblemon.ability.eternalflame.desc": "Inverte todas as alterações aos atributos que o afetam. Absorve golpes do tipo Fogo para recuperar 25% dos seus PS máximos e aumenta em 50% o poder dos ataques de Fogo. Estes ataques também usam a eficácia do tipo Fantasma e recebem um bónus STAB maior se o utilizador for do tipo Fantasma.",
+  "cobblemon.ability.eternalflame.desc": "Transforma descidas aos atributos que a afetam em subidas. Absorve golpes do tipo Fogo para recuperar 25% dos seus PS máximos e aumenta em 50% o poder dos ataques de Fogo. Estes ataques também usam a eficácia do tipo Fantasma e recebem um bónus STAB maior se o utilizador for do tipo Fantasma.",
   "cobblemon.ability.absoluteprecision": "Precisão Absoluta",
   "cobblemon.ability.absoluteprecision.desc": "Movimentos que acertam vários golpes sempre atingem o número máximo de vezes e causam golpes críticos. Alguns movimentos de um único golpe atingem três vezes; os golpes adicionais causam 20% de dano e sempre são críticos.",
   "cobblemon.ability.imperialpresence": "Presença Imperial",
+  "cobblemon.species.byght.name": "Byght",
+  "cobblemon.species.byght.desc1": "As suas orelhas grandes detetam sons tão ténues que outros Pokémon não conseguem ouvir.",
+  "cobblemon.species.byght.desc2": "Byght prefere noites tranquilas e enrola a cauda à volta do corpo enquanto descansa.",
   "cobblemon.ability.imperialpresence.desc": "Ao entrar em batalha, reduz em um estágio o Ataque e o Ataque Especial dos oponentes e invoca Mar Primordial. Essa chuva intensa não pode ser substituída por clima comum e pode bloquear movimentos adversários com prioridade positiva."
 }

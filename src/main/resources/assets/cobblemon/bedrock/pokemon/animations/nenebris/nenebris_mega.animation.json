@@ -12,6 +12,9 @@
 				},
 				"hair4": {
 					"rotation": ["-0.25*math.sin(q.anim_time*90*2-90)*35", "0.25*math.sin(q.anim_time*90*2-90)*35", 0]
+				},
+				"feathers_down": {
+					"position": [1, -1, 0]
 				}
 			}
 		},
@@ -200,6 +203,9 @@
 				},
 				"head": {
 					"rotation": [22.5, 0, 0]
+				},
+				"wings_open": {
+					"scale": 0
 				}
 			}
 		}

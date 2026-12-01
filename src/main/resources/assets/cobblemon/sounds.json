@@ -127,6 +127,9 @@
   },
   "pokemon.rinastyr.cry": {
     "sounds": [{"name": "cobblemon:pokemon/rinastyr/rinastyr_cry", "volume": 1.0}]
+  },
+  "pokemon.byght.cry": {
+    "sounds": [{"name": "cobblemon:pokemon/byght/byght_cry", "volume": 1.0}]
   }
 
 }

@@ -359,9 +359,12 @@
   "cobblemon.species.nenevamp_mega.desc1": "Her wings separate from her arms, letting her hunt with greater agility without tiring herself out by flying.",
   "cobblemon.species.nenevamp_mega.desc2": "The crown growing above her head pushes her vampiric powers beyond their limits. She can even drain the life force of her own Trainer.",
   "cobblemon.ability.eternalflame": "Eternal Flame",
-  "cobblemon.ability.eternalflame.desc": "Reverses all stat changes affecting it. Absorbs Fire-type moves to restore 25% of its maximum HP and boost its Fire attacks by 50%. Fire attacks also use Ghost-type effectiveness and receive a stronger STAB bonus if the user is Ghost-type.",
+  "cobblemon.ability.eternalflame.desc": "Turns stat drops affecting it into boosts. Absorbs Fire-type moves to restore 25% of its maximum HP and boost its Fire attacks by 50%. Fire attacks also use Ghost-type effectiveness and receive a stronger STAB bonus if the user is Ghost-type.",
   "cobblemon.ability.absoluteprecision": "Absolute Precision",
   "cobblemon.ability.absoluteprecision.desc": "Multi-hit moves always strike the maximum number of times and critically hit. Eligible single-hit moves strike three times; the additional hits deal 20% damage and always critically hit.",
   "cobblemon.ability.imperialpresence": "Imperial Presence",
+  "cobblemon.species.byght.name": "Byght",
+  "cobblemon.species.byght.desc1": "Its large ears twitch at sounds too faint for other Pokémon to hear.",
+  "cobblemon.species.byght.desc2": "Byght prefers quiet nights and curls its tail around itself while resting.",
   "cobblemon.ability.imperialpresence.desc": "Lowers opposing Pokémon’s Attack and Special Attack by one stage when entering battle and summons Primordial Sea. This intense rain cannot be replaced by ordinary weather and can block opposing moves with positive priority."
 }

@@ -3,7 +3,7 @@
   isNonstandard: null,
   name: "Eternal Flame",
 
-  shortDesc: "Reverses all stat changes affecting it. Absorbs Fire moves to restore 1/4 max HP and boost Fire attacks by 50%. Fire attacks use Ghost-type effectiveness; Ghost-types boost their STAB.",
+  shortDesc: "Turns stat drops affecting it into boosts. Absorbs Fire moves to restore 1/4 max HP and boost Fire attacks by 50%. Fire attacks use Ghost-type effectiveness; Ghost-types boost their STAB.",
 
   onTryHit(target, source, move) {
     if (target !== source && move.type === 'Fire') {
@@ -42,7 +42,9 @@
     if (effect && effect.id === 'zpower') return;
 
     for (const stat in boost) {
-      boost[stat] *= -1;
+      if (boost[stat] < 0) {
+        boost[stat] *= -1;
+      }
     }
   },
 
