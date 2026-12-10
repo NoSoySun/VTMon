@@ -1,0 +1,18 @@
+{
+  "species": "cobblemon:tsukubunn",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:tsukubunn",
+      "model": "cobblemon:tsukubunn.geo",
+      "texture": "cobblemon:textures/pokemon/tsukubunn/tsukubunn.png",
+      "layers": []
+    },
+    {
+      "aspects": ["shiny"],
+      "texture": "cobblemon:textures/pokemon/tsukubunn/tsukubunn_shiny.png",
+      "layers": []
+    }
+  ]
+}

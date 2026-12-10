@@ -1,0 +1,87 @@
+{
+  "implemented": true,
+  "nationalPokedexNumber": 4144,
+  "name": "Mashidol",
+  "primaryType": "fairy",
+  "secondaryType": "dark",
+  "abilities": [
+    "cutecharm",
+    "frisk",
+    "h:prankster"
+  ],
+  "baseStats": {
+    "hp": 85,
+    "attack": 75,
+    "defence": 70,
+    "special_attack": 120,
+    "special_defence": 90,
+    "speed": 115
+  },
+  "catchRate": 45,
+  "maleRatio": 0,
+  "height": 19,
+  "weight": 700,
+  "baseExperienceYield": 190,
+  "experienceGroup": "medium_fast",
+  "eggCycles": 20,
+  "eggGroups": [
+    "field",
+    "fairy",
+    "human_like"
+  ],
+  "baseFriendship": 50,
+  "baseScale": 0.95,
+  "hitbox": {
+    "width": 0.9,
+    "height": 2.1,
+    "fixed": false
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 1,
+    "special_defence": 0,
+    "speed": 2
+  },
+  "moves": [
+    "1:sing",
+    "1:charm",
+    "1:astonish",
+    "1:quickattack",
+    "5:bite",
+    "9:sweetkiss",
+    "13:snarl",
+    "17:drainingkiss",
+    "21:suckerpunch",
+    "25:playrough",
+    "29:darkpulse",
+    "33:moonblast",
+    "37:nastyplot",
+    "41:alluringvoice",
+    "45:hypervoice",
+    "49:perishsong",
+    "tm:protect",
+    "tm:facade",
+    "tm:rest",
+    "tm:sleeptalk",
+    "tm:shadowball",
+    "tm:swift",
+    "tm:terablast",
+    "tm:dazzlinggleam",
+    "tm:darkpulse",
+    "tm:hypervoice"
+  ],
+  "labels": [
+    "custom"
+  ],
+  "pokedex": [
+    "cobblemon.species.mashidol.desc1",
+    "cobblemon.species.mashidol.desc2"
+  ],
+  "behaviour": {
+    "moving": {
+      "canLook": true
+    }
+  }
+}

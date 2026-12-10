@@ -1,0 +1,88 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.mashidol.ground_idle": {
+			"loop": true,
+			"override_previous_animation": true,
+			"bones": {
+				"ear_left": {
+					"rotation": [0, 0, "-45*(1+1.75*math.cos((0.5+q.anim_time)*90-60*30))"]
+				},
+				"ear_left2": {
+					"rotation": [0, 0, "60*(1+1.25*math.sin(q.anim_time*90-60*15))"]
+				},
+				"arm_left": {
+					"rotation": [0, 0, 45]
+				},
+				"arm_right": {
+					"rotation": [0, 0, -45]
+				},
+				"ear_right": {
+					"rotation": [0, 0, "45*(1+1.75*math.cos((0.5+q.anim_time)*90-60*30))"]
+				},
+				"ear_right2": {
+					"rotation": [0, 0, "-60*(1+1.25*math.sin(q.anim_time*90-60*15))"]
+				}
+			}
+		},
+		"animation.mashidol.cry": {
+			"animation_length": 1.1667,
+			"bones": {
+				"arm_right": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.1667": [22.5, 45, -22.5],
+						"1.1667": [0, 0, 0]
+					}
+				},
+				"arm_left": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.1667": [22.5, -45, 22.5],
+						"1.1667": [0, 0, 0]
+					}
+				},
+				"neck": {
+					"rotation": {
+						"0.0": [10, 0, 0],
+						"0.125": [0, 0, 0],
+						"1.1667": [0, 0, 0]
+					}
+				},
+				"head": {
+					"rotation": {
+						"0.0": [5, 0, 0],
+						"0.125": [-10, 0, 0],
+						"1.1667": [0, 0, 0]
+					}
+				},
+				"mouth_open": {
+					"position": {
+						"0.0": [0, 0, 0],
+						"0.1667": [0, 0, -1],
+						"1.0833": [0, 0, -1],
+						"1.1667": [0, 0, 0]
+					}
+				}
+			},
+			"sound_effects": {
+				"0.1667": {
+					"effect": "pokemon.mashidol.cry"
+				}
+			}
+		},
+		"animation.mashidol.blink": {
+			"loop": "hold_on_last_frame",
+			"animation_length": 0.125,
+			"bones": {
+				"eyes": {
+					"position": {
+						"0.0": [0, 0, 1],
+						"0.0833": [0, 0, 1],
+						"0.125": [0, 0, 0]
+					}
+				}
+			}
+		}
+	}
+}

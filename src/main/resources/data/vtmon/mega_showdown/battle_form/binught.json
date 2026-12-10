@@ -1,0 +1,13 @@
+{
+  "pokemons": ["Binught"],
+  "showdown_form_change_id": "corrupted",
+  "aspect_conditions": {
+    "apply": {
+      "aspects": ["corrupted_forme=corrupted"]
+    },
+    "revert": {
+      "aspects": ["corrupted_forme=normal"]
+    }
+  },
+  "effect": "mega_showdown:arceus_bug"
+}

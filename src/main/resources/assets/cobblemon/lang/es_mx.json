@@ -358,7 +358,8 @@
   "cobblemon.species.sunther.name": "Sunther",
   "cobblemon.species.sunther.desc1": "Sunther nació de experimentos de resurrección fósil que usaron el ADN estable de un entrenador legendario de tiempos antiguos. Esto le otorgó un poder excepcional que, según se cree, le permite dominar todos los tipos elementales.",
   "cobblemon.species.sunther.desc2": "El ADN latente de Sunther despertó en él un espíritu de justicia extraordinariamente fuerte. Por eso protege a cualquiera que esté en peligro, incluso si debe dar la vida en combate.",
-  "cobblemon.species.sunther.desc3": "Se dice que puede crear y destruir mundos enteros con solo pensarlo, lo que ha puesto en duda el verdadero origen de su poder.",
+  "cobblemon.species.sunther.desc3": "Se dice que puede crear y destruir mundos enteros con solo pensarlo, lo que ha puesto en duda el verdadero origen de su poder.",
+
   "cobblemon.species.rinastyr.name": "Rinastyr",
   "cobblemon.species.rinastyr.desc1": "El Fósil Cuerno conserva rastros de la robusta coraza y el poderoso cuerno de Rinastyr, que lo protegían de sus depredadores.",
   "cobblemon.species.rinastyr.desc2": "Al revivir, Rinastyr afirma su cabeza acorazada y embiste con fuerza suficiente para partir la roca.",
@@ -370,5 +371,18 @@
   "cobblemon.species.byght.name": "Byght",
   "cobblemon.species.byght.desc1": "Sus grandes orejas perciben sonidos tan tenues que otros Pokémon no pueden oírlos.",
   "cobblemon.species.byght.desc2": "Byght prefiere las noches tranquilas y se enrolla la cola alrededor del cuerpo mientras descansa.",
-  "cobblemon.ability.imperialpresence.desc": "Al entrar en combate, reduce un nivel el Ataque y el Ataque Especial de los rivales y desata un Diluvio Primigenio. Este clima extremo no puede ser reemplazado por el clima común y puede bloquear movimientos rivales con prioridad positiva."
+  "cobblemon.species.binught.name": "Binught",
+  "cobblemon.species.binught.desc1": "Al evolucionar, desarrolla una resistente coraza metálica que lo protege del peligro.",
+  "cobblemon.species.binught.desc2": "Sus pasos precisos y su oído agudo le permiten vigilar en silencio, incluso sobre piedras sueltas.",
+  "cobblemon.ability.imperialpresence.desc": "Al entrar en combate, reduce un nivel el Ataque y el Ataque Especial de los rivales y desata un Diluvio Primigenio. Este clima extremo no puede ser reemplazado por el clima común y puede bloquear movimientos rivales con prioridad positiva.",
+  "cobblemon.species.mashidol.name": "Mashidol",
+  "cobblemon.species.mashidol.desc1": "Su canto mezcla dos voces. Cuando coinciden bajo la luna, hasta sus rivales se detienen a escuchar.",
+  "cobblemon.species.mashidol.desc2": "Levanta las orejas al recibir aplausos. Si alguien interrumpe su actuación, lo despista entre las sombras del escenario.",
+  "cobblemon.species.tsukubunn.name": "Tsukubunn",
+  "cobblemon.species.tsukubunn.desc1": "Sus largas orejas se levantan cada vez que escucha una melodía.",
+  "cobblemon.species.tsukubunn.desc2": "Por la noche, baila bajo la luna y cautiva a quienes pasan con una sonrisa traviesa.",
+  "cobblemon.move.layer8": "Capa 8",
+  "cobblemon.move.layer8.desc": "El usuario libera una capa de datos corruptos que alterna a Binught entre su forma Normal y Corrupta.",
+  "cobblemon.species.binught_corrupted.desc": "Una capa de datos corruptos transforma su coraza de acero. Su cuerpo adquiere rasgos de insecto y se mueve con mayor velocidad.",
+  "cobblemon.species.binught_corrupted.name": "Corrupto"
 }

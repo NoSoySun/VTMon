@@ -3,7 +3,7 @@
   "pattern": [ " # ", "OWO", " S " ],
   "key": {
     "#": { "item": "cobblemon:grass_gem" },
-    "O": { "item": "minecraft:gold_ingot" },
+    "O": { "item": "cobblemon:fighting_gem" },
     "W": { "item": "mega_showdown:mega_stone" },
     "S": { "item": "minecraft:diamond" }
   },

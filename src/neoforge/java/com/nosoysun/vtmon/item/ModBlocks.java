@@ -24,6 +24,7 @@ import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.util.valueproviders.UniformInt;
 import net.neoforged.bus.api.IEventBus;
+import net.neoforged.fml.ModList;
 import net.neoforged.neoforge.registries.DeferredBlock;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
@@ -170,6 +171,9 @@ public final class ModBlocks {
 			"corroded_ancient_debris",
 			() -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.ANCIENT_DEBRIS))
 	);
+	public static final DeferredBlock<Block> INTERWORLD_GRILL = ModList.get().isLoaded("farmersdelight")
+			? BLOCKS.register("interworld_grill", () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.BLAST_FURNACE)))
+			: null;
 
 	public static final List<DeferredBlock<Block>> ADDITIONAL_VARIANT_BLOCKS = new ArrayList<>();
 	public static final DeferredBlock<Block> DISTORTED_GLASS = registerVariant("distorted_glass", () -> new ConnectedGlassBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS).lightLevel(state -> 14)));

@@ -1,0 +1,84 @@
+{
+  "implemented": true,
+  "nationalPokedexNumber": 4143,
+  "name": "Tsukubunn",
+  "primaryType": "fairy",
+  "secondaryType": "dark",
+  "abilities": ["cutecharm", "frisk", "h:prankster"],
+  "baseStats": {
+    "hp": 75,
+    "attack": 70,
+    "defence": 65,
+    "special_attack": 105,
+    "special_defence": 80,
+    "speed": 110
+  },
+  "catchRate": 90,
+  "maleRatio": 0,
+  "height": 12,
+  "weight": 380,
+  "baseExperienceYield": 165,
+  "experienceGroup": "medium_fast",
+  "eggCycles": 20,
+  "eggGroups": ["field", "fairy", "human_like"],
+  "baseFriendship": 50,
+  "baseScale": 0.9,
+  "hitbox": {
+    "width": 0.8,
+    "height": 1.8,
+    "fixed": false
+  },
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 0,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 2
+  },
+  "moves": [
+    "1:charm",
+    "1:astonish",
+    "1:quickattack",
+    "5:bite",
+    "9:sweetkiss",
+    "13:snarl",
+    "17:drainingkiss",
+    "21:suckerpunch",
+    "25:playrough",
+    "29:darkpulse",
+    "33:moonblast",
+    "37:nastyplot",
+    "tm:protect",
+    "tm:facade",
+    "tm:rest",
+    "tm:sleeptalk",
+    "tm:shadowball",
+    "tm:swift",
+    "tm:terablast"
+  ],
+  "labels": ["custom"],
+  "pokedex": [
+    "cobblemon.species.tsukubunn.desc1",
+    "cobblemon.species.tsukubunn.desc2"
+  ],
+  "evolutions": [
+    {
+      "id": "tsukubunn_mashidol",
+      "variant": "level_up",
+      "result": "mashidol",
+      "consumeHeldItem": false,
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 36
+        }
+      ]
+    }
+  ],
+  "behaviour": {
+    "moving": {
+      "canLook": true
+    }
+  }
+}

@@ -11,6 +11,7 @@
 	isMax: "Kurperor",
 	ignoreAbility: true,
 	ignoreDefensive: true,
+	volatileStatus: "partiallytrapped",
 	secondary: null,
 	target: "allAdjacentFoes",
 	type: "Water",
@@ -26,12 +27,5 @@
 	onTry(source, target, move) {
 		this.field.setWeather('raindance');
 		source.addVolatile('aquaring');
-	},
-
-	onHit(target, source, move) {
-		if (!target.volatiles['whirlpool']) {
-			target.addVolatile('whirlpool');
-			this.add('-activate', target, 'move: Whirlpool');
-		}
 	},
 }

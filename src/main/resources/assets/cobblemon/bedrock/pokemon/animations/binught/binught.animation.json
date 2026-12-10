@@ -1,0 +1,59 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.binught.ground_idle": {
+			"loop": true,
+			"bones": {
+				"tail16": {
+					"rotation": [0, "-0-math.sin(q.anim_time*90*8-45)*50", 0]
+				}
+			}
+		},
+		"animation.binught.cry": {
+			"animation_length": 2,
+			"bones": {
+				"bone7": {
+					"rotation": {
+						"0.5": [0, 0, 0],
+						"0.625": [60, 0, 0],
+						"1.5": [0, 0, 0]
+					}
+				},
+				"head": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.25": [10, 0, 0],
+						"0.5": [-10, 0, 0],
+						"1.5": [0, 0, 0]
+					}
+				},
+				"bone9": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.5": [-80, 0, 0],
+						"1.5": [0, 0, 0]
+					}
+				},
+				"bone2": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.5": [-80, 0, 0],
+						"1.5": [0, 0, 0]
+					}
+				},
+				"bone11": {
+					"rotation": {
+						"0.5": [0, 0, 0],
+						"0.625": [60, 0, 0],
+						"1.5": [0, 0, 0]
+					}
+				}
+			},
+			"sound_effects": {
+				"0.6667": {
+					"effect": "pokemon.binught.cry"
+				}
+			}
+		}
+	}
+}

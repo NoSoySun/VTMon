@@ -1,0 +1,13 @@
+{
+  "id": "cobblemon:mashidol",
+  "speciesId": "cobblemon:mashidol",
+  "displayAspects": [],
+  "conditionAspects": [],
+  "forms": [
+    {
+      "displayForm": "Normal",
+      "unlockForms": ["Normal"]
+    }
+  ],
+  "variations": []
+}

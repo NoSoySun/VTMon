@@ -4,6 +4,7 @@ import com.nosoysun.vtmon.VTMon;
 import com.nosoysun.vtmon.world.InterworldFrameBlock;
 import com.nosoysun.vtmon.world.InterworldPortalBlock;
 import net.fabricmc.fabric.api.itemgroup.v1.ItemGroupEvents;
+import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.block.AbstractBlock;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
@@ -35,6 +36,7 @@ import java.util.Map;
 
 public final class ModBlocks {
 	public static final List<Item> ADDITIONAL_VARIANT_ITEMS = new ArrayList<>();
+	private static final boolean FARMERS_DELIGHT_LOADED = FabricLoader.getInstance().isModLoaded("farmersdelight");
 	public static final Block DISTORTED_SAND = Registry.register(
 			Registries.BLOCK,
 			Identifier.of(VTMon.MOD_ID, "distorted_sand"),
@@ -272,6 +274,12 @@ public final class ModBlocks {
 	public static final Item CORRODED_ANCIENT_DEBRIS_ITEM = registerBlockItem(
 			"corroded_ancient_debris", CORRODED_ANCIENT_DEBRIS
 	);
+	public static final Block INTERWORLD_GRILL = FARMERS_DELIGHT_LOADED
+			? registerBlock("interworld_grill", new Block(AbstractBlock.Settings.copy(Blocks.BLAST_FURNACE)))
+			: null;
+	public static final Item INTERWORLD_GRILL_ITEM = INTERWORLD_GRILL == null
+			? null
+			: registerBlockItem("interworld_grill", INTERWORLD_GRILL);
 
 	public static final Block DISTORTED_GLASS = registerVariant("distorted_glass", new ConnectedGlassBlock(AbstractBlock.Settings.copy(Blocks.GLASS).luminance(state -> 14)));
 	public static final Block DISTORTED_GLASS_PANE = registerVariant("distorted_glass_pane", new InterworldPaneBlock(AbstractBlock.Settings.copy(Blocks.GLASS_PANE).luminance(state -> 14)));
@@ -446,6 +454,7 @@ public final class ModBlocks {
 			entries.add(CORRODED_EMERALD_ORE_ITEM);
 			entries.add(CORRODED_NETHER_QUARTZ_ORE_ITEM);
 			entries.add(CORRODED_ANCIENT_DEBRIS_ITEM);
+			if (INTERWORLD_GRILL_ITEM != null) entries.add(INTERWORLD_GRILL_ITEM);
 			ADDITIONAL_VARIANT_ITEMS.forEach(entries::add);
 		});
 		VTMon.LOGGER.info("Registering Mod Blocks for " + VTMon.MOD_ID);

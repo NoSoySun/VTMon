@@ -174,13 +174,19 @@
       "aspects": ["gmax"],
       "dynamaxBlocked": true,
       "evolutions": [],
-      "battleOnly": true
+      "battleOnly": true,
+      "baseScale": 0.75,
+      "hitbox": {
+        "width": 1.84,
+        "height": 2.96,
+        "fixed": false
+      }
     }
   ],
   "baseScale": 1.3,
   "hitbox": {
-    "width": 1.625,
-    "height": 1.96875,
+    "width": 0.92,
+    "height": 1.48,
     "fixed": false
   },
   "behaviour": {
@@ -193,9 +199,11 @@
       "wanderSpeed": 1.875,
       "fly": {
         "canFly": true,
-        "flySpeedHorizontal": 0.75},
+        "flySpeedHorizontal": 0.75
+      },
       "walk": {
-        "walkSpeed": 0.65},
+        "walkSpeed": 0.65
+      },
       "swim": {
         "avoidsWater": true,
         "canSwimInLava": true,

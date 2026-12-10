@@ -1,0 +1,162 @@
+{
+  "implemented": true,
+  "nationalPokedexNumber": 4142,
+  "name": "Binught",
+  "primaryType": "normal",
+  "secondaryType": "steel",
+  "abilities": [
+    "keeneye",
+    "sturdy",
+    "h:pickup"
+  ],
+  "baseStats": {
+    "hp": 75,
+    "attack": 55,
+    "defence": 75,
+    "special_attack": 110,
+    "special_defence": 70,
+    "speed": 90
+  },
+  "forms": [
+    {
+      "name": "Corrupted",
+      "primaryType": "normal",
+      "secondaryType": "bug",
+      "pokedex": [
+        "cobblemon.species.binught_corrupted.desc"
+      ],
+      "labels": [
+        "custom"
+      ],
+      "abilities": [
+        "keeneye",
+        "sturdy",
+        "h:pickup"
+      ],
+      "aspects": [
+        "corrupted-forme"
+      ],
+      "baseStats": {
+        "hp": 75,
+        "attack": 105,
+        "defence": 65,
+        "special_attack": 105,
+        "special_defence": 65,
+        "speed": 110
+      },
+      "evolutions": [],
+      "dynamaxBlocked": false,
+      "battleOnly": true
+    }
+  ],
+  "aspects": [
+    "normal-forme"
+  ],
+  "features": [
+    "corrupted_forme"
+  ],
+  "moves": [
+    "1:tackle",
+    "1:growl",
+    "1:scratch",
+    "1:tailwhip",
+    "1:bite",
+    "1:swift",
+    "1:crunch",
+    "1:retaliate",
+    "1:playrough",
+    "1:ironhead",
+    "1:doubleedge",
+    "1:lastresort",
+    "1:layer8",
+    "1:bugbuzz",
+    "5:quickattack",
+    "8:metalclaw",
+    "12:swift",
+    "16:irondefense",
+    "20:slam",
+    "24:bugbuzz",
+    "28:crunch",
+    "32:retaliate",
+    "36:ironhead",
+    "40:xscissor",
+    "44:uturn",
+    "48:flashcannon",
+    "52:lastresort",
+    "tm:facade",
+    "tm:rest",
+    "tm:sleeptalk",
+    "tm:protect",
+    "tm:workup",
+    "tm:swift",
+    "tm:shadowclaw",
+    "tm:snarl",
+    "tm:bugbuzz",
+    "tm:xscissor",
+    "tm:uturn",
+    "tm:flashcannon",
+    "tm:hypervoice",
+    "tm:terablast"
+  ],
+  "evYield": {
+    "hp": 0,
+    "attack": 0,
+    "defence": 2,
+    "special_attack": 0,
+    "special_defence": 0,
+    "speed": 0
+  },
+  "catchRate": 90,
+  "maleRatio": 0.5,
+  "height": 9,
+  "weight": 280,
+  "baseExperienceYield": 150,
+  "experienceGroup": "medium_fast",
+  "eggCycles": 20,
+  "eggGroups": ["field"],
+  "baseFriendship": 50,
+  "baseScale": 0.85,
+  "hitbox": {
+    "width": 0.9,
+    "height": 0.9,
+    "fixed": false
+  },
+  "riding": {
+    "behaviours": {
+      "LAND": {
+        "key": "cobblemon:land/horse",
+        "rideSounds": [],
+        "canJump": true,
+        "canSprint": true,
+        "stats": {
+          "ACCELERATION": "35-60",
+          "JUMP": "25-45",
+          "SKILL": "60-80",
+          "SPEED": "40-65",
+          "STAMINA": "70-90"
+        },
+        "speed": "Math.clamp(q.entity.velocity.horizontal_magnitude + 0.33, 0, 1)"
+      }
+    },
+    "seats": [
+      {
+        "locator": "seat_1",
+        "offset": {
+          "x": 0.0,
+          "y": 0.0,
+          "z": 0.0
+        }
+      }
+    ]
+  },
+  "labels": ["custom"],
+  "pokedex": [
+    "cobblemon.species.binught.desc1",
+    "cobblemon.species.binught.desc2"
+  ],
+  "behaviour": {
+    "moving": {
+      "canLook": true
+    }
+  }
+}

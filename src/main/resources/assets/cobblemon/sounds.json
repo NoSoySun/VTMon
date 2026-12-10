@@ -130,6 +130,15 @@
   },
   "pokemon.byght.cry": {
     "sounds": [{"name": "cobblemon:pokemon/byght/byght_cry", "volume": 1.0}]
+  },
+  "pokemon.binught.cry": {
+    "sounds": [{"name": "cobblemon:pokemon/byght/byght_cry", "volume": 1.0}]
+  },
+  "pokemon.mashidol.cry": {
+    "sounds": [{"name": "cobblemon:pokemon/tsukubunn/tsukubunn_cry", "volume": 1.0, "pitch": 0.9}]
+  },
+  "pokemon.tsukubunn.cry": {
+    "sounds": [{"name": "cobblemon:pokemon/tsukubunn/tsukubunn_cry", "volume": 1.0}]
   }
 
 }

@@ -1,0 +1,13 @@
+{
+  "type": "choice",
+  "keys": [
+    "corrupted_forme"
+  ],
+  "default": "normal",
+  "choices": [
+    "normal",
+    "corrupted"
+  ],
+  "isAspect": true,
+  "aspectFormat": "{{choice}}-forme"
+}

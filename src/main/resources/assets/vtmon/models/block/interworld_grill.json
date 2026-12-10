@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "particle": "vtmon:block/interworld_grill_front",
+    "down": "vtmon:block/interworld_grill_bottom",
+    "up": "vtmon:block/interworld_grill_top",
+    "north": "vtmon:block/interworld_grill_front",
+    "south": "vtmon:block/interworld_grill_front",
+    "east": "vtmon:block/interworld_grill_side",
+    "west": "vtmon:block/interworld_grill_side"
+  }
+}

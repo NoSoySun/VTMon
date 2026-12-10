@@ -1,0 +1,9 @@
+{
+  "pokemons": ["Binught"],
+  "showdown_form_change_id": "binught",
+  "aspect_conditions": {
+    "apply": {
+      "aspects": ["corrupted_forme=normal"]
+    }
+  }
+}

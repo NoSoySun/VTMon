@@ -14,14 +14,13 @@ import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.Items;
+import net.neoforged.neoforge.event.ModifyDefaultComponentsEvent;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
 import net.neoforged.fml.ModList;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.fml.loading.FMLEnvironment;
 import net.neoforged.fml.event.lifecycle.FMLClientSetupEvent;
-import net.neoforged.neoforge.event.ModifyDefaultComponentsEvent;
-import net.neoforged.neoforge.common.NeoForge;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
 
@@ -38,6 +37,7 @@ public class VTMon {
 		ModEntities.register(modEventBus);
 		ModParticles.register(modEventBus);
 		modEventBus.addListener(this::clientSetup);
+		modEventBus.addListener(this::modifyDefaultComponents);
 		if (FMLEnvironment.dist == Dist.CLIENT) {
 			modEventBus.addListener(InterworldClient::registerPortalEntityRenderer);
 			modEventBus.addListener(InterworldClient::registerParticleProviders);
@@ -48,22 +48,13 @@ public class VTMon {
 		}
 
 		Registry.register(BuiltInRegistries.LOOT_CONDITION_TYPE, GemFossilOncePerWorldCondition.ID, GemFossilOncePerWorldCondition.TYPE);
-
-		modEventBus.addListener(this::modifyDefaultComponents);
 	}
 
 	private void modifyDefaultComponents(ModifyDefaultComponentsEvent event) {
-		event.modify(Items.CLOCK, builder -> {
-			builder.set(
-					MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(),
-					"showdown_item"
-			);
-
-			builder.set(
-					MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
-					ResourceLocation.fromNamespaceAndPath(MOD_ID, "clock")
-			);
-		});
+		event.modify(Items.CLOCK, builder -> builder
+				.set(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "showdown_item")
+				.set(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
+						ResourceLocation.fromNamespaceAndPath(MOD_ID, "clock")));
 	}
 
 	private void clientSetup(FMLClientSetupEvent event) {

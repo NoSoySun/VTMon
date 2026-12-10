@@ -356,7 +356,8 @@
   "cobblemon.species.sunther.name": "Sunther",
   "cobblemon.species.sunther.desc1": "Suntherは、古代の伝説のトレーナーの安定したDNAを用いた化石復元実験から生まれた。その並外れた力は、あらゆるタイプを支配できるほどだといわれている。",
   "cobblemon.species.sunther.desc2": "Suntherの中に眠るDNAは、非常に強い正義感を呼び覚ました。危険にさらされた者を守るためなら、戦いで命を捧げることもいとわない。",
-  "cobblemon.species.sunther.desc3": "ひとつの思念で世界を創造し、破壊する力を持つといわれ、その力の本当の起源には謎が残されている。",
+  "cobblemon.species.sunther.desc3": "ひとつの思念で世界を創造し、破壊する力を持つといわれ、その力の本当の起源には謎が残されている。",
+
   "cobblemon.species.rinastyr.name": "リナスティル",
   "cobblemon.species.rinastyr.desc1": "ツノのカセキには、かつて天敵から身を守っていたリンナスティルの頑丈な鎧と強力な角の痕跡が残されている。",
   "cobblemon.species.rinastyr.desc2": "復元されたリンナスティルは盾のような頭を構え、岩を砕くほどの勢いで突進する。",
@@ -370,5 +371,18 @@
   "cobblemon.species.byght.name": "バイト",
   "cobblemon.species.byght.desc1": "大きな耳で、ほかのポケモンには聞こえないほどかすかな音も聞き取る。",
   "cobblemon.species.byght.desc2": "静かな夜を好み、休むときは自分の体にしっぽを巻きつける。",
-  "cobblemon.ability.imperialpresence.desc": "登場時、相手の攻撃と特攻を1段階下げ、始まりの海を発生させる。この強い雨は通常の天候で上書きできず、相手の優先度がプラスの技を妨げることがある。"
+  "cobblemon.species.binught.name": "ビナフト",
+  "cobblemon.species.binught.desc1": "進化すると、危険から身を守る頑丈な金属の外殻が体に形成される。",
+  "cobblemon.species.binught.desc2": "正確な足取りと鋭い聴覚で、石ころの上でも静かに見回りを続ける。",
+  "cobblemon.ability.imperialpresence.desc": "登場時、相手の攻撃と特攻を1段階下げ、始まりの海を発生させる。この強い雨は通常の天候で上書きできず、相手の優先度がプラスの技を妨げることがある。",
+  "cobblemon.species.mashidol.name": "マシドル",
+  "cobblemon.species.mashidol.desc1": "二つの声を重ねて歌う。月明かりの下で声が響き合うと、ライバルも足を止めて聞き入る。",
+  "cobblemon.species.mashidol.desc2": "拍手を聞くと耳をぴんと立てる。歌の邪魔をする者は、ステージの影に誘い込んで惑わせる。",
+  "cobblemon.species.tsukubunn.name": "ツクブン",
+  "cobblemon.species.tsukubunn.desc1": "メロディーが聞こえるたびに、長い耳をぴんと立てる。",
+  "cobblemon.species.tsukubunn.desc2": "夜になると月明かりの下で踊り、いたずらっぽい笑顔で通りかかる者を魅了する。",
+  "cobblemon.move.layer8": "\u30EC\u30A4\u30E4\u30FC8",
+  "cobblemon.move.layer8.desc": "\u30E6\u30FC\u30B6\u30FC\u306F\u7834\u640D\u3057\u305F\u30C7\u30FC\u30BF\u5C64\u3092\u653E\u3061\u3001Binught\u3092\u901A\u5E38\u5F62\u614B\u3068\u6C5A\u67D3\u5F62\u614B\u306E\u9593\u3067\u5207\u308A\u66FF\u3048\u308B\u3002",
+  "cobblemon.species.binught_corrupted.desc": "\u7834\u640D\u3057\u305F\u30C7\u30FC\u30BF\u5C64\u304C\u92FC\u306E\u5916\u6BBB\u3092\u8986\u3046\u3002\u866B\u306E\u7279\u5FB4\u3092\u5F97\u305F\u4F53\u306F\u3001\u3055\u3089\u306B\u901F\u304F\u52D5\u304F\u3002",
+  "cobblemon.species.binught_corrupted.name": "\u6C5A\u67D3"
 }

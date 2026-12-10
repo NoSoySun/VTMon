@@ -1,0 +1,13 @@
+{
+  "id": "cobblemon:tsukubunn",
+  "speciesId": "cobblemon:tsukubunn",
+  "displayAspects": [],
+  "conditionAspects": [],
+  "forms": [
+    {
+      "displayForm": "Normal",
+      "unlockForms": ["Normal"]
+    }
+  ],
+  "variations": []
+}

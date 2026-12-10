@@ -1,0 +1,44 @@
+{
+  "portraitScale": 0.9,
+  "portraitTranslation": [0, 1.05, 0],
+  "profileScale": 0.65,
+  "profileTranslation": [0, 0.75, 0],
+  "rootBone": "body",
+  "animations": {
+    "cry": "q.bedrock_stateful('mashidol', 'cry')"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('mashidol', 'ground_idle')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_primary('mashidol', 'cry', q.curve('one'))"
+      },
+      "quirks": [
+        "q.bedrock_quirk('mashidol', 'blink')"
+      ]
+    },
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('mashidol', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('mashidol', 'blink')"
+      ]
+    },
+    "walking": {
+      "poseTypes": ["WALK", "SWIM"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('mashidol', 'ground_idle')",
+        "q.biped_walk(0.66, 0.6, 'left_thigh', 'right_thigh')"
+      ]
+    }
+  }
+}

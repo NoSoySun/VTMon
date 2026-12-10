@@ -1,0 +1,34 @@
+{
+  "species": "cobblemon:binught",
+  "order": 1,
+  "variations": [
+    {
+      "aspects": ["corrupted-forme"],
+      "poser": "cobblemon:binught_corrupted",
+      "model": "cobblemon:binught_corrupted.geo",
+      "texture": "cobblemon:textures/pokemon/binught/binught_corrupted.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/binught/binught_corrupted_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": ["shiny", "corrupted-forme"],
+      "poser": "cobblemon:binught_corrupted",
+      "model": "cobblemon:binught_corrupted.geo",
+      "texture": "cobblemon:textures/pokemon/binught/binught_corrupted_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/binught/binught_corrupted_shiny_emissive.png",
+          "translucent": true
+        }
+      ]
+    }
+  ]
+}

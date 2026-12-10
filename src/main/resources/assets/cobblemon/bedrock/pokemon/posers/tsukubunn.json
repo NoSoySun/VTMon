@@ -1,0 +1,44 @@
+{
+  "portraitScale": 1.15,
+  "portraitTranslation": [0, 0.8, 0],
+  "profileScale": 0.85,
+  "profileTranslation": [0, 0.65, 0],
+  "rootBone": "tsukubunn",
+  "animations": {
+    "cry": "q.bedrock_stateful('tsukubunn', 'cry')"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('tsukubunn', 'ground_idle')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_primary('tsukubunn', 'cry', q.curve('one'))"
+      },
+      "quirks": [
+        "q.bedrock_quirk('tsukubunn', 'blink')"
+      ]
+    },
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('tsukubunn', 'ground_idle')"
+      ],
+      "quirks": [
+        "q.bedrock_quirk('tsukubunn', 'blink')"
+      ]
+    },
+    "walking": {
+      "poseTypes": ["WALK", "SWIM"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('tsukubunn', 'ground_idle')",
+        "q.biped_walk(0.66, 0.6, 'leg_left_up', 'leg_right_up')"
+      ]
+    }
+  }
+}

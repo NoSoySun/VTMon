@@ -46,14 +46,17 @@
     "1:growl",
     "1:scratch",
     "5:quickattack",
-    "8:bite",
-    "12:swift",
-    "16:tailwhip",
+    "8:tailwhip",
+    "12:bite",
+    "16:swift",
     "20:slam",
-    "24:suckerpunch",
+    "24:crunch",
     "28:retaliate",
     "32:playrough",
-    "36:lastresort",
+    "36:ironhead",
+    "40:suckerpunch",
+    "44:doubleedge",
+    "48:lastresort",
     "tm:facade",
     "tm:rest",
     "tm:sleeptalk",
@@ -62,6 +65,11 @@
     "tm:swift",
     "tm:shadowclaw",
     "tm:snarl",
+    "tm:crunch",
+    "tm:playrough",
+    "tm:ironhead",
+    "tm:doubleedge",
+    "tm:uturn",
     "tm:terablast"
   ],
   "labels": [
@@ -70,6 +78,21 @@
   "pokedex": [
     "cobblemon.species.byght.desc1",
     "cobblemon.species.byght.desc2"
+  ],
+  "evolutions": [
+    {
+      "id": "byght_binught",
+      "variant": "level_up",
+      "result": "binught",
+      "consumeHeldItem": false,
+      "learnableMoves": ["layer8", "bugbuzz"],
+      "requirements": [
+        {
+          "variant": "level",
+          "minLevel": 30
+        }
+      ]
+    }
   ],
   "behaviour": {
     "moving": {

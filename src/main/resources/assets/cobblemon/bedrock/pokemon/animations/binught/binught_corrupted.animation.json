@@ -1,0 +1,72 @@
+{
+	"format_version": "1.8.0",
+	"animations": {
+		"animation.binught_corrupted.ground_idle": {
+			"loop": true,
+			"bones": {
+				"tail16": {
+					"rotation": [0, "-0-math.sin(q.anim_time*90*8-45)*50", 0]
+				},
+				"torso2": {
+					"rotation": [0, "-1.5*q.anim_time*math.random(-2880*q.anim_time*q.anim_time,360*q.anim_time*q.anim_time)", 0],
+					"scale": {
+						"0.0": {
+							"post": [
+								"0.75*(1.5*math.random(0.125,0.75)+0.875*math.random(1.25+0.5*math.sign(2*math.sin(q.anim_time*90*4-45)),1.75))",
+								"0.75*(1.25*math.random(0.125,0.75)+0.875*math.random(1.25+0.5*math.sign(2*math.sin(q.anim_time*90*4-45)),1.75))",
+								"0.75*(1.5*math.random(0.125,0.75)+0.875*math.random(1.25+0.5*math.sign(2*math.sin(q.anim_time*90*4-45)),1.75))"
+							],
+							"lerp_mode": "catmullrom"
+						}
+					}
+				}
+			}
+		},
+		"animation.binught_corrupted.cry": {
+			"animation_length": 2,
+			"bones": {
+				"bone7": {
+					"rotation": {
+						"0.5": [0, 0, 0],
+						"0.625": [60, 0, 0],
+						"1.5": [0, 0, 0]
+					}
+				},
+				"head": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.25": [10, 0, 0],
+						"0.5": [-10, 0, 0],
+						"1.5": [0, 0, 0]
+					}
+				},
+				"bone9": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.5": [-80, 0, 0],
+						"1.5": [0, 0, 0]
+					}
+				},
+				"bone2": {
+					"rotation": {
+						"0.0": [0, 0, 0],
+						"0.5": [-80, 0, 0],
+						"1.5": [0, 0, 0]
+					}
+				},
+				"bone11": {
+					"rotation": {
+						"0.5": [0, 0, 0],
+						"0.625": [60, 0, 0],
+						"1.5": [0, 0, 0]
+					}
+				}
+			},
+			"sound_effects": {
+				"0.6667": {
+					"effect": "pokemon.binught.cry"
+				}
+			}
+		}
+	}
+}

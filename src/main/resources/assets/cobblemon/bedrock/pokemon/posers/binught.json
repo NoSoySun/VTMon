@@ -1,0 +1,38 @@
+{
+  "portraitScale": 0.95,
+  "portraitTranslation": [0, 0.35, 0],
+  "profileScale": 0.85,
+  "profileTranslation": [0, 0.25, 0],
+  "rootBone": "body",
+  "animations": {
+    "cry": "q.bedrock_stateful('binught', 'cry')"
+  },
+  "poses": {
+    "battle-standing": {
+      "poseTypes": ["STAND"],
+      "isBattle": true,
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('binught', 'ground_idle')"
+      ],
+      "namedAnimations": {
+        "cry": "q.bedrock_primary('binught', 'cry', q.curve('one'))"
+      }
+    },
+    "standing": {
+      "poseTypes": ["STAND", "NONE", "PORTRAIT", "PROFILE"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('binught', 'ground_idle')"
+      ]
+    },
+    "walking": {
+      "poseTypes": ["WALK", "SWIM"],
+      "animations": [
+        "q.look('head')",
+        "q.bedrock('binught', 'ground_idle')",
+        "q.biped_walk(0.66, 0.6, 'left_leg_front', 'right_leg_front')"
+      ]
+    }
+  }
+}

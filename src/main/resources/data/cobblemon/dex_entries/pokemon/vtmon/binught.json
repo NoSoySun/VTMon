@@ -1,0 +1,17 @@
+{
+  "id": "cobblemon:binught",
+  "speciesId": "cobblemon:binught",
+  "displayAspects": [],
+  "conditionAspects": [],
+  "forms": [
+    {
+      "displayForm": "Normal",
+      "unlockForms": ["Normal"]
+    },
+    {
+      "displayForm": "Corrupted",
+      "unlockForms": ["Normal", "Corrupted"]
+    }
+  ],
+  "variations": []
+}

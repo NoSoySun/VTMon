@@ -1,0 +1,32 @@
+{
+  "species": "cobblemon:binught",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:binught",
+      "model": "cobblemon:binught.geo",
+      "texture": "cobblemon:textures/pokemon/binught/binught.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/binught/binught_emissive.png",
+          "translucent": true
+        }
+      ]
+    },
+    {
+      "aspects": ["shiny"],
+      "texture": "cobblemon:textures/pokemon/binught/binught_shiny.png",
+      "layers": [
+        {
+          "name": "emissive",
+          "emissive": true,
+          "texture": "cobblemon:textures/pokemon/binught/binught_shiny_emissive.png",
+          "translucent": true
+        }
+      ]
+    }
+  ]
+}

@@ -11,6 +11,7 @@
 	isMax: "Lylaze",
 	ignoreAbility: true,
 	ignoreDefensive: true,
+	volatileStatus: "partiallytrapped",
 	secondary: null,
 	target: "allAdjacentFoes",
 	type: "Fire",
@@ -30,16 +31,12 @@
 	},
 
 	onHit(target, source, move) {
-
-		if (target && !target.volatiles['partiallytrapped']) {
-			target.addVolatile('partiallytrapped');
-			this.add('-activate', target, 'move: Fire Spin');
-		}
-
 		if (target) {
 			target.trySetStatus('brn', source, move);
 		}
+	},
 
+	onAfterMoveSecondarySelf(source, target) {
 		if (target && target.side) {
 			target.side.addSideCondition('spikes');
 			target.side.addSideCondition('stealthrock');

@@ -15,6 +15,12 @@
       "unlockForms": [
         "Gmax"
       ]
+    },
+    {
+      "displayForm": "Mega",
+      "unlockForms": [
+        "Mega"
+      ]
     }
   ],
   "variations": []

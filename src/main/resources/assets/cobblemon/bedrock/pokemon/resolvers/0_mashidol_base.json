@@ -1,0 +1,18 @@
+{
+  "species": "cobblemon:mashidol",
+  "order": 0,
+  "variations": [
+    {
+      "aspects": [],
+      "poser": "cobblemon:mashidol",
+      "model": "cobblemon:mashidol.geo",
+      "texture": "cobblemon:textures/pokemon/mashidol/mashidol.png",
+      "layers": []
+    },
+    {
+      "aspects": ["shiny"],
+      "texture": "cobblemon:textures/pokemon/mashidol/mashidol_shiny.png",
+      "layers": []
+    }
+  ]
+}

@@ -37,6 +37,12 @@ import java.util.function.Supplier;
 
 public class ModItems {
 	public static final DeferredRegister.Items ITEMS = DeferredRegister.createItems(VTMon.MOD_ID);
+	private static Item.Properties showdownItemProperties(String registryType, String itemId) {
+		return new Item.Properties()
+				.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), registryType)
+				.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
+						ResourceLocation.fromNamespaceAndPath(VTMon.MOD_ID, itemId));
+	}
 
 	public static final DeferredItem<Item> OCHRE = ITEMS.register(
 			"ochre",
@@ -181,16 +187,16 @@ public class ModItems {
 	public static final DeferredItem<BlockItem> CORRODED_ANCIENT_DEBRIS = ITEMS.register(
 			"corroded_ancient_debris", () -> new BlockItem(ModBlocks.CORRODED_ANCIENT_DEBRIS.get(), new Item.Properties())
 	);
+	public static final DeferredItem<BlockItem> INTERWORLD_GRILL = ModList.get().isLoaded("farmersdelight")
+			? ITEMS.register("interworld_grill", () -> new BlockItem(ModBlocks.INTERWORLD_GRILL.get(), new Item.Properties()))
+			: null;
 
 	public static final List<DeferredItem<BlockItem>> ADDITIONAL_VARIANT_ITEMS = registerAdditionalVariantItems();
 
 	public static final DeferredItem<Item> BYOHMITE = registerItem(
 			"byohmite",
-			() -> new Item(new Item.Properties()
+			() -> new Item(showdownItemProperties("mega", "byohmite")
 					.rarity(Rarity.UNCOMMON)
-					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
-					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
-							ResourceLocation.fromNamespaceAndPath("vtmon", "byohmite"))
 			) {
 				@Override
 				public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
@@ -202,11 +208,8 @@ public class ModItems {
 
 	public static final DeferredItem<Item> BYOHMITE_Z = registerItem(
 			"byohmite_z",
-			() -> new Item(new Item.Properties()
+			() -> new Item(showdownItemProperties("mega", "byohmite_z")
 					.rarity(Rarity.RARE)
-					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
-					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
-							ResourceLocation.fromNamespaceAndPath("vtmon", "byohmite_z"))
 			) {
 				@Override
 				public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
@@ -224,11 +227,8 @@ public class ModItems {
 
 	public static final DeferredItem<Item> KEIRIDOLITE = registerItem(
 			"keiridolite",
-			() -> new Item(new Item.Properties()
+			() -> new Item(showdownItemProperties("mega", "keiridolite")
 					.rarity(Rarity.UNCOMMON)
-					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
-					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
-							ResourceLocation.fromNamespaceAndPath("vtmon", "keiridolite"))
 			) {
 				@Override
 				public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
@@ -251,11 +251,8 @@ public class ModItems {
 
 	public static final DeferredItem<Item> KRETSUNITE = registerItem(
 			"kretsunite",
-			() -> new Item(new Item.Properties()
+			() -> new Item(showdownItemProperties("mega", "kretsunite")
 					.rarity(Rarity.UNCOMMON)
-					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
-					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
-							ResourceLocation.fromNamespaceAndPath("vtmon", "kretsunite"))
 			) {
 				@Override
 				public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
@@ -267,11 +264,8 @@ public class ModItems {
 
 	public static final DeferredItem<Item> CROWN = registerItem(
 			"crown",
-			() -> new Item(new Item.Properties()
+			() -> new Item(showdownItemProperties("showdown_item", "crown")
 					.rarity(Rarity.EPIC)
-					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "showdown_item")
-					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
-							ResourceLocation.fromNamespaceAndPath("vtmon", "crown"))
 			) {
 				@Override
 				public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
@@ -283,11 +277,8 @@ public class ModItems {
 
 	public static final DeferredItem<Item> SCHLANGHITE = registerItem(
 			"schlanghite",
-			() -> new Item(new Item.Properties()
+			() -> new Item(showdownItemProperties("mega", "schlanghite")
 					.rarity(Rarity.EPIC)
-					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
-					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
-							ResourceLocation.fromNamespaceAndPath("vtmon", "schlanghite"))
 			) {
 				@Override
 				public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
@@ -304,11 +295,8 @@ public class ModItems {
 
 	public static final DeferredItem<Item> SUNTHERITE = registerItem(
 			"suntherite",
-			() -> new Item(new Item.Properties()
+			() -> new Item(showdownItemProperties("mega", "suntherite")
 					.rarity(Rarity.UNCOMMON)
-					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
-					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
-							ResourceLocation.fromNamespaceAndPath("vtmon", "suntherite"))
 			) {
 				@Override
 				public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
@@ -320,11 +308,8 @@ public class ModItems {
 
 	public static final DeferredItem<Item> NENEVAMPITE = registerItem(
 			"nenevampite",
-			() -> new Item(new Item.Properties()
+			() -> new Item(showdownItemProperties("mega", "nenevampite")
 					.rarity(Rarity.UNCOMMON)
-					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
-					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
-							ResourceLocation.fromNamespaceAndPath("vtmon", "nenevampite"))
 			) {
 				@Override
 				public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
@@ -336,11 +321,8 @@ public class ModItems {
 
 	public static final DeferredItem<Item> NENEBRISITE = registerItem(
 			"nenebrisite",
-			() -> new Item(new Item.Properties()
+			() -> new Item(showdownItemProperties("mega", "nenebrisite")
 					.rarity(Rarity.UNCOMMON)
-					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
-					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
-							ResourceLocation.fromNamespaceAndPath("vtmon", "nenebrisite"))
 			) {
 				@Override
 				public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
@@ -352,11 +334,8 @@ public class ModItems {
 
 	public static final DeferredItem<Item> BRAWLONITE = registerItem(
 			"brawlonite",
-			() -> new Item(new Item.Properties()
+			() -> new Item(showdownItemProperties("mega", "brawlonite")
 					.rarity(Rarity.UNCOMMON)
-					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
-					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
-							ResourceLocation.fromNamespaceAndPath("vtmon", "brawlonite"))
 			) {
 				@Override
 				public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
@@ -368,11 +347,8 @@ public class ModItems {
 
 	public static final DeferredItem<Item> CRETAGITE = registerItem(
 			"cretagite",
-			() -> new Item(new Item.Properties()
+			() -> new Item(showdownItemProperties("mega", "cretagite")
 					.rarity(Rarity.UNCOMMON)
-					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
-					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
-							ResourceLocation.fromNamespaceAndPath("vtmon", "cretagite"))
 			) {
 				@Override
 				public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
@@ -384,41 +360,35 @@ public class ModItems {
 
 	public static final DeferredItem<Item> LYLAZITE = registerItem(
 			"lylazite",
-			() -> new Item(new Item.Properties()
+			() -> new Item(showdownItemProperties("mega", "lylazite")
 					.rarity(Rarity.UNCOMMON)
-					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
-					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
-							ResourceLocation.fromNamespaceAndPath("vtmon", "lylazite"))
 			)
 	);
 
 	public static final DeferredItem<Item> ZARINANJITE = registerItem(
 			"zarinanjite",
-			() -> new Item(new Item.Properties()
+			() -> new Item(showdownItemProperties("mega", "zarinanjite")
 					.rarity(Rarity.UNCOMMON)
-					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
-					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
-							ResourceLocation.fromNamespaceAndPath("vtmon", "zarinanjite"))
 			)
 	);
 
 	public static final DeferredItem<Item> KURPERORITE = registerItem(
 			"kurperorite",
-			() -> new Item(new Item.Properties()
+			() -> new Item(showdownItemProperties("mega", "kurperorite")
 					.rarity(Rarity.UNCOMMON)
-					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "mega")
-					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
-							ResourceLocation.fromNamespaceAndPath("vtmon", "kurperorite"))
-			)
+			) {
+				@Override
+				public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
+					tooltip.add(Component.translatable("tooltip.vtmon.kurperorite.tooltip"));
+					super.appendHoverText(stack, context, tooltip, flag);
+				}
+			}
 	);
 
 	public static final DeferredItem<Item> MEIKIUM_Z = registerItem(
 			"meikium_z",
-			() -> new Item(new Item.Properties()
+			() -> new Item(showdownItemProperties("z_crystal_item", "meikium_z")
 					.rarity(Rarity.UNCOMMON)
-					.component(MegaShowdownDataComponents.REGISTRY_TYPE_COMPONENT.get(), "z_crystal_item")
-					.component(MegaShowdownDataComponents.RESOURCE_LOCATION_COMPONENT.get(),
-							ResourceLocation.fromNamespaceAndPath("vtmon", "meikium_z"))
 			) {
 				@Override
 				public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
@@ -707,6 +677,7 @@ public class ModItems {
 				event.accept(CORRODED_EMERALD_ORE.get());
 				event.accept(CORRODED_NETHER_QUARTZ_ORE.get());
 				event.accept(CORRODED_ANCIENT_DEBRIS.get());
+			if (INTERWORLD_GRILL != null) event.accept(INTERWORLD_GRILL.get());
 			ADDITIONAL_VARIANT_ITEMS.forEach(event::accept);
 		}
 
